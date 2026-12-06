@@ -1,0 +1,21 @@
+{
+  "_help": "Add or remove sources here. type is 'news' or 'artist'. 'keywords' is optional: if set, only stories whose title or summary contain one of the words are kept (useful for general news sites).",
+  "sources": [
+    { "name": "DancehallMag", "url": "https://www.dancehallmag.com/feed", "site": "https://www.dancehallmag.com", "type": "news" },
+    { "name": "Dancehallarena", "url": "https://dancehallarena.com/feed", "site": "https://dancehallarena.com", "type": "news" },
+    { "name": "Daily Reggae", "url": "https://dailyreggae.com/news?format=rss", "site": "https://dailyreggae.com", "type": "news" },
+    { "name": "Reggae Festival Guide", "url": "https://reggaefestivalguide.com/feed", "site": "https://reggaefestivalguide.com", "type": "news" },
+    { "name": "The Pier", "url": "https://thepier.org/feed", "site": "https://thepier.org", "type": "news" },
+    { "name": "IRIE Magazine", "url": "https://iriemag.com/feed", "site": "https://iriemag.com", "type": "news" },
+    {
+      "name": "Jamaica Observer",
+      "url": "https://www.jamaicaobserver.com/category/entertainment/feed/",
+      "site": "https://www.jamaicaobserver.com",
+      "type": "news",
+      "keywords": ["reggae", "dancehall", "riddim", "sound system", "soundsystem", "ska", "rocksteady", "dub", "artiste", "single", "album", "selector", "sting", "sumfest", "rebel salute"]
+    }
+  ],
+  "artists": [
+    { "_example": "Artist websites with an RSS feed go here, e.g. a WordPress site's /feed. YouTube channels work too: https://www.youtube.com/feeds/videos.xml?channel_id=CHANNEL_ID" }
+  ]
+}
