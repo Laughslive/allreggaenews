@@ -47,14 +47,14 @@ function truncate(s, n) {
 }
 function findImage(block) {
   const candidates = [
-    attr(block, "media:content", "url"),
     attr(block, "media:thumbnail", "url"),
+    attr(block, "media:content", "url"),
     /<enclosure[^>]+type=["']image/i.test(block) ? attr(block, "enclosure", "url") : "",
   ];
   const html = decode(tag(block, "content:encoded") || tag(block, "description") || tag(block, "content") || tag(block, "summary"));
   const img = html.match(/<img[^>]+src=["']([^"']+)["']/i);
   if (img) candidates.push(img[1]);
-  return candidates.find((u) => /^https?:\/\//.test(u) && !/feedburner|pixel|gravatar|emoji/i.test(u)) || "";
+  return candidates.find((u) => /^https?:\/\//.test(u) && !/feedburner|pixel|gravatar|emoji|youtube\.com\/v\//i.test(u)) || "";
 }
 
 export function parseFeed(xml, source) {
