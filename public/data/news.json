@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T23:01:35.181Z",
+ "updated": "2026-12-06T23:05:03.813Z",
  "failed": [],
  "items": [
   {
@@ -597,6 +597,17 @@
    "type": "artist"
   },
   {
+   "id": "https://www.youtube.com/watch?v=LoxpHvlRgBI",
+   "title": "Alpha Blondy - God is One ( Official Video )",
+   "link": "https://www.youtube.com/watch?v=LoxpHvlRgBI",
+   "summary": "ALPHA BLONDY — GOD IS ONE Album : Masada - 1992 This video was shot in the beautiful Santo Amaro do Maranhão and Lençóis Maranhenses, Maranhão, Brazil I wanted to thanks GOD for my Life & OBRIGADO BRASIL for the Love…",
+   "image": "https://i1.ytimg.com/vi/LoxpHvlRgBI/hqdefault.jpg",
+   "date": "2026-11-29T03:30:08.000Z",
+   "source": "Alpha Blondy",
+   "sourceUrl": "https://www.youtube.com/channel/UCjMXU4xk8Zmhr2ePTkcn7dA",
+   "type": "artist"
+  },
+  {
    "id": "https://www.dailyreggae.com/news/song-of-the-week-lifetime-by-suckarie-and-dj-jahmar",
    "title": "Song of the Week: “LifeTime” by Suckarie and Dj Jahmar",
    "link": "https://www.dailyreggae.com/news/song-of-the-week-lifetime-by-suckarie-and-dj-jahmar",
@@ -606,6 +617,17 @@
    "source": "Daily Reggae",
    "sourceUrl": "https://dailyreggae.com",
    "type": "news"
+  },
+  {
+   "id": "https://www.youtube.com/shorts/gdNKvDHKcPM",
+   "title": "A timeless #riddim never loses its fire #reggae #reggaemusic #rootsreggae #promisedland #dubfire",
+   "link": "https://www.youtube.com/shorts/gdNKvDHKcPM",
+   "summary": "",
+   "image": "https://i4.ytimg.com/vi/gdNKvDHKcPM/hqdefault.jpg",
+   "date": "2026-11-27T21:35:16.000Z",
+   "source": "Romain Virgo",
+   "sourceUrl": "https://www.youtube.com/channel/UCNXGIGg0Ta2YGGjXKFgBFbg",
+   "type": "artist"
   },
   {
    "id": "https://www.youtube.com/shorts/pVBHEinw7fE",
@@ -674,6 +696,17 @@
    "type": "artist"
   },
   {
+   "id": "https://www.youtube.com/shorts/v24z-rpm9rU",
+   "title": "The hard parts are parts of the story too #love #relationship #reggae #reggaemusic #romainvirgo",
+   "link": "https://www.youtube.com/shorts/v24z-rpm9rU",
+   "summary": "",
+   "image": "https://i3.ytimg.com/vi/v24z-rpm9rU/hqdefault.jpg",
+   "date": "2026-11-25T19:23:05.000Z",
+   "source": "Romain Virgo",
+   "sourceUrl": "https://www.youtube.com/channel/UCNXGIGg0Ta2YGGjXKFgBFbg",
+   "type": "artist"
+  },
+  {
    "id": "https://www.youtube.com/shorts/uzgc3Qg-fKk",
    "title": "Mission Bayfest 2026",
    "link": "https://www.youtube.com/shorts/uzgc3Qg-fKk",
@@ -727,6 +760,17 @@
    "source": "Daily Reggae",
    "sourceUrl": "https://dailyreggae.com",
    "type": "news"
+  },
+  {
+   "id": "https://www.youtube.com/shorts/XgbEq_2gL14",
+   "title": "Classic foundation. New story music 🎶 #reggae #reggaemusic #dennisbrown #promisedland #rootsreggae",
+   "link": "https://www.youtube.com/shorts/XgbEq_2gL14",
+   "summary": "",
+   "image": "https://i1.ytimg.com/vi/XgbEq_2gL14/hqdefault.jpg",
+   "date": "2026-11-24T21:11:34.000Z",
+   "source": "Romain Virgo",
+   "sourceUrl": "https://www.youtube.com/channel/UCNXGIGg0Ta2YGGjXKFgBFbg",
+   "type": "artist"
   },
   {
    "id": "https://thepier.org/mynd-reader-make-tv-debut-on-cbs-saturday-mornings-sessions/?utm_source=rss&utm_medium=rss&utm_campaign=mynd-reader-make-tv-debut-on-cbs-saturday-mornings-sessions",
@@ -784,6 +828,28 @@
    "type": "news"
   },
   {
+   "id": "https://www.youtube.com/shorts/Sz9pEFDPfBs",
+   "title": "Love isn’t perfect. It’s persistent. #reggae #reggaemusic #loversrock #rootsreggae #thevirgos",
+   "link": "https://www.youtube.com/shorts/Sz9pEFDPfBs",
+   "summary": "",
+   "image": "https://i4.ytimg.com/vi/Sz9pEFDPfBs/hqdefault.jpg",
+   "date": "2026-11-23T18:23:07.000Z",
+   "source": "Romain Virgo",
+   "sourceUrl": "https://www.youtube.com/channel/UCNXGIGg0Ta2YGGjXKFgBFbg",
+   "type": "artist"
+  },
+  {
+   "id": "https://www.youtube.com/shorts/wKVap0inAn0",
+   "title": "Much love ‘Ohana ❤️🙏 Black Friday sale is here & we’ve got some special things to share with you! 🎶",
+   "link": "https://www.youtube.com/shorts/wKVap0inAn0",
+   "summary": "",
+   "image": "https://i4.ytimg.com/vi/wKVap0inAn0/hqdefault.jpg",
+   "date": "2026-11-23T17:59:11.000Z",
+   "source": "Mike Love",
+   "sourceUrl": "https://www.youtube.com/channel/UCf3r4Ti2ezy9yW0MFoCgLfQ",
+   "type": "artist"
+  },
+  {
    "id": "https://www.youtube.com/shorts/a1wU-2ZI80M",
    "title": "Strength to Survive - SOJA",
    "link": "https://www.youtube.com/shorts/a1wU-2ZI80M",
@@ -826,6 +892,17 @@
    "source": "Reggae Festival Guide",
    "sourceUrl": "https://reggaefestivalguide.com",
    "type": "news"
+  },
+  {
+   "id": "https://www.youtube.com/shorts/mnFhW3TtZP8",
+   "title": "When the first note takes you back! #reggae #reggaemusic #rootsreggae #promisedland #dennisbrown",
+   "link": "https://www.youtube.com/shorts/mnFhW3TtZP8",
+   "summary": "",
+   "image": "https://i2.ytimg.com/vi/mnFhW3TtZP8/hqdefault.jpg",
+   "date": "2026-11-21T20:03:19.000Z",
+   "source": "Romain Virgo",
+   "sourceUrl": "https://www.youtube.com/channel/UCNXGIGg0Ta2YGGjXKFgBFbg",
+   "type": "artist"
   },
   {
    "id": "https://www.dailyreggae.com/news/rome-reminds-us-that-it-aint-too-late-to-follow-our-dreams",
@@ -881,6 +958,17 @@
    "source": "Daily Reggae",
    "sourceUrl": "https://dailyreggae.com",
    "type": "news"
+  },
+  {
+   "id": "https://www.youtube.com/shorts/gZgs_WNDx7k",
+   "title": "If you grew up on classic #reggae turn this one up! #promisedland #reggaemusic #rootsreggae",
+   "link": "https://www.youtube.com/shorts/gZgs_WNDx7k",
+   "summary": "",
+   "image": "https://i4.ytimg.com/vi/gZgs_WNDx7k/hqdefault.jpg",
+   "date": "2026-11-19T19:53:53.000Z",
+   "source": "Romain Virgo",
+   "sourceUrl": "https://www.youtube.com/channel/UCNXGIGg0Ta2YGGjXKFgBFbg",
+   "type": "artist"
   },
   {
    "id": "https://www.youtube.com/shorts/ZvFbleneA8U",
@@ -1323,6 +1411,17 @@
    "type": "news"
   },
   {
+   "id": "https://www.youtube.com/watch?v=bGlL9gSMOyQ",
+   "title": "Alpha Blondy - Sebe Allah Yé - LIVE in Abidjan 2026",
+   "link": "https://www.youtube.com/watch?v=bGlL9gSMOyQ",
+   "summary": "Titre : SEBE ALLAH YE - Artiste : ALPHA BLONDY Album : Apartheid is nazism , 1985 LIVE in Parc des Expositions, Abidjan Côte d'Ivoire, October 2026 Subscribe to Alpha Blondy channel…",
+   "image": "https://i3.ytimg.com/vi/bGlL9gSMOyQ/hqdefault.jpg",
+   "date": "2026-11-06T13:00:57.000Z",
+   "source": "Alpha Blondy",
+   "sourceUrl": "https://www.youtube.com/channel/UCjMXU4xk8Zmhr2ePTkcn7dA",
+   "type": "artist"
+  },
+  {
    "id": "https://www.youtube.com/shorts/Tvdoi24fvOI",
    "title": "CHRONIXX LIVE IN BROOKLYN -- NOV 25TH 2026",
    "link": "https://www.youtube.com/shorts/Tvdoi24fvOI",
@@ -1389,6 +1488,28 @@
    "type": "artist"
   },
   {
+   "id": "https://www.youtube.com/shorts/Ldf0JA94EeQ",
+   "title": "« Sebe Allah Y’é » Live in Abidjan - There is no God but Allah… All the Power to God 🙏✨",
+   "link": "https://www.youtube.com/shorts/Ldf0JA94EeQ",
+   "summary": "",
+   "image": "https://i1.ytimg.com/vi/Ldf0JA94EeQ/hqdefault.jpg",
+   "date": "2026-10-31T15:02:42.000Z",
+   "source": "Alpha Blondy",
+   "sourceUrl": "https://www.youtube.com/channel/UCjMXU4xk8Zmhr2ePTkcn7dA",
+   "type": "artist"
+  },
+  {
+   "id": "https://www.youtube.com/shorts/hAC9NVbXhlE",
+   "title": "Enjoy « Sebe Allah Y’é » Live in Abidjan - Parc des expositions 2026 ❤️💛💚",
+   "link": "https://www.youtube.com/shorts/hAC9NVbXhlE",
+   "summary": "",
+   "image": "https://i1.ytimg.com/vi/hAC9NVbXhlE/hqdefault.jpg",
+   "date": "2026-10-31T14:48:42.000Z",
+   "source": "Alpha Blondy",
+   "sourceUrl": "https://www.youtube.com/channel/UCjMXU4xk8Zmhr2ePTkcn7dA",
+   "type": "artist"
+  },
+  {
    "id": "https://www.youtube.com/watch?v=4FNOk-hoosU",
    "title": "Gyptian - Bad Gyal Party (Official Lyric Video)",
    "link": "https://www.youtube.com/watch?v=4FNOk-hoosU",
@@ -1411,6 +1532,17 @@
    "type": "artist"
   },
   {
+   "id": "https://www.youtube.com/shorts/p0GAwZM7oeM",
+   "title": "Enjoy «No brain no headache» Live in Abidjan, Parc des expositions 2026 ❤️💛💚",
+   "link": "https://www.youtube.com/shorts/p0GAwZM7oeM",
+   "summary": "",
+   "image": "https://i1.ytimg.com/vi/p0GAwZM7oeM/hqdefault.jpg",
+   "date": "2026-10-29T13:44:39.000Z",
+   "source": "Alpha Blondy",
+   "sourceUrl": "https://www.youtube.com/channel/UCjMXU4xk8Zmhr2ePTkcn7dA",
+   "type": "artist"
+  },
+  {
    "id": "https://www.dailyreggae.com/news/the-mesmerizing-mike-love-has-released-his-music-is-the-cure-tour-dates",
    "title": "The mesmerizing Mike Love has released his “Music Is The Cure” Tour dates",
    "link": "https://www.dailyreggae.com/news/the-mesmerizing-mike-love-has-released-his-music-is-the-cure-tour-dates",
@@ -1420,6 +1552,39 @@
    "source": "Daily Reggae",
    "sourceUrl": "https://dailyreggae.com",
    "type": "news"
+  },
+  {
+   "id": "https://www.youtube.com/shorts/0rFzOM7irjk",
+   "title": "Beautiful in Airlie Beach, Aus. No going in though🪼😬 Also, ignore the lady asking to touch my hair 🤪",
+   "link": "https://www.youtube.com/shorts/0rFzOM7irjk",
+   "summary": "",
+   "image": "https://i1.ytimg.com/vi/0rFzOM7irjk/hqdefault.jpg",
+   "date": "2026-10-28T15:11:16.000Z",
+   "source": "Mike Love",
+   "sourceUrl": "https://www.youtube.com/channel/UCf3r4Ti2ezy9yW0MFoCgLfQ",
+   "type": "artist"
+  },
+  {
+   "id": "https://www.youtube.com/watch?v=1tMhv8Y7TRA",
+   "title": "L’AFRIQUE DOIT AVANCER, UNIE ET SOUDÉE !!!!ARRÊTONS DE NOUS DIVISER !!!",
+   "link": "https://www.youtube.com/watch?v=1tMhv8Y7TRA",
+   "summary": "L’AFRIQUE DOIT AVANCER, UNIE ET SOUDÉE !!!! Ne laissons rien ni personne nous diviser !!! Nous avons trop longtemps laissé nos différences prendre le dessus sur ce qui nous rassemble. L’HOMME AFRICAIN DOIT SE…",
+   "image": "https://i2.ytimg.com/vi/1tMhv8Y7TRA/hqdefault.jpg",
+   "date": "2026-10-28T13:46:41.000Z",
+   "source": "Alpha Blondy",
+   "sourceUrl": "https://www.youtube.com/channel/UCjMXU4xk8Zmhr2ePTkcn7dA",
+   "type": "artist"
+  },
+  {
+   "id": "https://www.youtube.com/shorts/Q7-itrIqe8E",
+   "title": "Song letter to my son from the album revelation #reggae #music #world #rootsreggae #explore",
+   "link": "https://www.youtube.com/shorts/Q7-itrIqe8E",
+   "summary": "",
+   "image": "https://i2.ytimg.com/vi/Q7-itrIqe8E/hqdefault.jpg",
+   "date": "2026-10-28T03:07:43.000Z",
+   "source": "Samory I",
+   "sourceUrl": "https://www.youtube.com/channel/UCbyFcmMhokqzsUE5UscLX0w",
+   "type": "artist"
   },
   {
    "id": "https://www.youtube.com/shorts/WAsGDiJy8Wo",
