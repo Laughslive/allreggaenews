@@ -4,6 +4,9 @@ on:
   schedule:
     # every 2 hours (keeps Cloudflare Pages under its free 500 builds/month)
     - cron: "17 */2 * * *"
+  push:
+    branches: [main]
+    paths: ["content/**", "scripts/build-pages.mjs"]
   workflow_dispatch: {}   # lets you run it by hand from the Actions tab
 
 permissions:
@@ -22,15 +25,19 @@ jobs:
         with:
           node-version: 22
       - name: Fetch feeds
+        if: github.event_name != 'push'
         run: node scripts/fetch-feeds.mjs
+      - name: Build pages, stories and sitemap
+        run: node scripts/build-pages.mjs
       - name: Commit if anything changed
         run: |
-          if git diff --quiet -- public/data/news.json; then
-            echo "No new stories."
+          git add public
+          if git diff --cached --quiet; then
+            echo "Nothing changed."
             exit 0
           fi
           git config user.name "allreggaenews-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add public/data/news.json
-          git commit -m "Update news $(date -u +'%Y-%m-%d %H:%M UTC')"
+          git commit -m "Update site $(date -u +'%Y-%m-%d %H:%M UTC')"
+          git pull --rebase
           git push
