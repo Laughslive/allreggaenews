@@ -1,0 +1,4 @@
+{
+  "_help": "Paste links to public Instagram or Facebook posts here. Newest first. 'artist' is the name shown above the post. Example: { \"url\": \"https://www.instagram.com/p/ABC123/\", \"artist\": \"Koffee\" }",
+  "posts": []
+}
