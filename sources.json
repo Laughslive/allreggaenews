@@ -24,6 +24,34 @@
     }
   ],
   "artists": [
-    { "_example": "Artist websites with an RSS feed go here, e.g. a WordPress site's /feed. YouTube channels work too: https://www.youtube.com/feeds/videos.xml?channel_id=CHANNEL_ID" }
+    { "name": "Vybz Kartel", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCZZx2Uaheeu1OGUBbWSbnPg", "site": "https://www.youtube.com/channel/UCZZx2Uaheeu1OGUBbWSbnPg" },
+    { "name": "Popcaan", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCYGHSw2kacL589nNX4l0fMg", "site": "https://www.youtube.com/channel/UCYGHSw2kacL589nNX4l0fMg" },
+    { "name": "Mavado", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCgF4x1ZWVpDP1Msr0iXu7sw", "site": "https://www.youtube.com/channel/UCgF4x1ZWVpDP1Msr0iXu7sw" },
+    { "name": "I-Octane", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCtCOn-QM3qV5Akn_5dXM3Uw", "site": "https://www.youtube.com/channel/UCtCOn-QM3qV5Akn_5dXM3Uw" },
+    { "name": "Tarrus Riley", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCS0hFRNPTRx7KRhQnxgml9Q", "site": "https://www.youtube.com/channel/UCS0hFRNPTRx7KRhQnxgml9Q" },
+    { "name": "Sizzla", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCscEjt7KYx9a1in-OUMZOKw", "site": "https://www.youtube.com/channel/UCscEjt7KYx9a1in-OUMZOKw" },
+    { "name": "Capleton", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC-N0xFLnqpbufzwWI43-vmw", "site": "https://www.youtube.com/channel/UC-N0xFLnqpbufzwWI43-vmw" },
+    { "name": "Ziggy Marley", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCyWgTmPWR1WTpXdUYYIDYQA", "site": "https://www.youtube.com/channel/UCyWgTmPWR1WTpXdUYYIDYQA" },
+    { "name": "Stephen Marley", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC3TjpVgIwQQ_YCViABi-Gag", "site": "https://www.youtube.com/channel/UC3TjpVgIwQQ_YCViABi-Gag" },
+    { "name": "Sean Paul", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCkdc7gHpavxpgGalxKbgSHA", "site": "https://www.youtube.com/channel/UCkdc7gHpavxpgGalxKbgSHA" },
+    { "name": "Damian Marley", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCV0TnBGv6txr79Oiwtmsm-g", "site": "https://www.youtube.com/channel/UCV0TnBGv6txr79Oiwtmsm-g" },
+    { "name": "Masicka", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCOSJVk71utzoCmRxzcfhM-A", "site": "https://www.youtube.com/channel/UCOSJVk71utzoCmRxzcfhM-A" },
+    { "name": "Protoje", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCYZo7CbLJjjfEOqYwknzzow", "site": "https://www.youtube.com/channel/UCYZo7CbLJjjfEOqYwknzzow" },
+    { "name": "Chronixx", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCJnYM0A1ec_yqU3vpNGWyAw", "site": "https://www.youtube.com/channel/UCJnYM0A1ec_yqU3vpNGWyAw" },
+    { "name": "Gyptian", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCFEsiDV6G2OIlcTU-jA5BIA", "site": "https://www.youtube.com/channel/UCFEsiDV6G2OIlcTU-jA5BIA" },
+    { "name": "Buju Banton", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXK-9A18XicGzKLHN5gf-1Q", "site": "https://www.youtube.com/channel/UCXK-9A18XicGzKLHN5gf-1Q" },
+    { "name": "Busy Signal", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UClNCIJZI3zfnuL7MD_q75Fg", "site": "https://www.youtube.com/channel/UClNCIJZI3zfnuL7MD_q75Fg" },
+    { "name": "Lila Iké", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCvRaWMU2MGNC5lO85sdf7eA", "site": "https://www.youtube.com/channel/UCvRaWMU2MGNC5lO85sdf7eA" },
+    { "name": "Spragga Benz", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCT-T1kVVqWrPNnwR47lIS1g", "site": "https://www.youtube.com/channel/UCT-T1kVVqWrPNnwR47lIS1g" },
+    { "name": "Anthony B", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCc092qY41UneCEyt0MVLFjg", "site": "https://www.youtube.com/channel/UCc092qY41UneCEyt0MVLFjg" },
+    { "name": "Gentleman", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC8yFk-lV3yOXffwFASl8u3A", "site": "https://www.youtube.com/channel/UC8yFk-lV3yOXffwFASl8u3A" },
+    { "name": "SOJA", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCgddxQLG00q-4z_0sjGNQxw", "site": "https://www.youtube.com/channel/UCgddxQLG00q-4z_0sjGNQxw" },
+    { "name": "Groundation", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCh13sXRfyUHCSzfi97KgkXQ", "site": "https://www.youtube.com/channel/UCh13sXRfyUHCSzfi97KgkXQ" },
+    { "name": "Ky-Mani Marley", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCETWmg5zYgnG2nFrRrl5R4g", "site": "https://www.youtube.com/channel/UCETWmg5zYgnG2nFrRrl5R4g" },
+    { "name": "Luciano", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UClRLwmd-XG_zSV6ZaK6JyMQ", "site": "https://www.youtube.com/channel/UClRLwmd-XG_zSV6ZaK6JyMQ" },
+    { "name": "Yaadcore", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCWcHEDndoD9D3gKvyGWhAvQ", "site": "https://www.youtube.com/channel/UCWcHEDndoD9D3gKvyGWhAvQ" },
+    { "name": "Kabaka Pyramid", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCI4ftkrt4-lX__8PS5afdaQ", "site": "https://www.youtube.com/channel/UCI4ftkrt4-lX__8PS5afdaQ" },
+    { "name": "Beenie Man", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UChDRv4ypJFxPf4-Ca1FGCuA", "site": "https://www.youtube.com/channel/UChDRv4ypJFxPf4-Ca1FGCuA" },
+    { "name": "Koffee", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCUUNMri9GAoH2PiXCQJ6aWw", "site": "https://www.youtube.com/channel/UCUUNMri9GAoH2PiXCQJ6aWw" }
   ]
 }
