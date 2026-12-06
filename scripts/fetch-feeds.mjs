@@ -7,7 +7,7 @@ import { fileURLToPath } from "node:url";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const OUT = join(ROOT, "public", "data", "news.json");
-const MAX_ITEMS = 400;          // total stories kept on the site
+const MAX_ITEMS = 500;          // total stories kept on the site
 const PER_SOURCE = 30;          // newest N stories taken from each feed per run
 const MAX_AGE_DAYS = 60;        // drop stories older than this
 const SUMMARY_LEN = 220;        // characters of excerpt shown (keep it short: headline + teaser + link)
@@ -60,7 +60,7 @@ function findImage(block) {
 export function parseFeed(xml, source) {
   const isAtom = /<feed[\s>]/i.test(xml) && !/<rss[\s>]/i.test(xml);
   const blocks = xml.match(isAtom ? /<entry[\s>][\s\S]*?<\/entry>/gi : /<item[\s>][\s\S]*?<\/item>/gi) || [];
-  return blocks.slice(0, PER_SOURCE).map((b) => {
+  return blocks.slice(0, source.type === "artist" ? 6 : PER_SOURCE).map((b) => {
     const title = stripHtml(tag(b, "title"));
     let link = isAtom
       ? attr(b, 'link[^>]*rel=["\']alternate["\']', "href") || attr(b, "link", "href")
