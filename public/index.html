@@ -19,6 +19,7 @@
 <meta property="og:description" content="Reggae and dancehall headlines from across the web, in one place.">
 <meta property="og:url" content="https://allreggaenews.com">
 <meta name="theme-color" content="#000000">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Archivo:wght@400;600;800&display=swap" rel="stylesheet">
@@ -100,16 +101,18 @@
   .empty-state { padding: 40px 0; color: var(--muted); }
   .empty-state strong { color: var(--ink); display: block; font-size: 19px; margin-bottom: 4px; }
 
-  /* social column */
-  aside .stack { display: grid; gap: 18px; }
-  aside .note { font-size: 14px; color: var(--muted); margin: -6px 0 16px; }
-  .embed { border: 2px solid var(--line); border-radius: 10px; padding: 10px; background: #fff; color: #111; }
-  .embed .who { font-weight: 600; font-size: 15px; margin: 0 0 8px; }
-  .embed iframe { width: 100%; border: 0; min-height: 520px; }
-  .embed .instagram-media { min-width: 0 !important; width: 100% !important; margin: 0 !important; }
-  .social-empty { background: var(--mist); border-radius: 10px; padding: 18px; font-size: 15px; }
-  .social-empty code { background: #000; padding: 1px 5px; border-radius: 4px; font-size: 14px; }
-  aside { position: relative; }
+  /* our stories column (shown once there are stories) */
+  main.solo { grid-template-columns: minmax(0, 1fr); max-width: 980px; }
+  aside .stack { list-style: none; margin: 0; padding: 0; }
+  aside .stack li { padding: 14px 0; border-bottom: 1px solid var(--line); }
+  aside .stack a { color: var(--ink); text-decoration: none; font-weight: 600; font-size: 17px; line-height: 1.3; }
+  aside .stack a:hover { color: var(--yellow); }
+  aside .stack time { display: block; color: var(--muted); font-size: 13px; margin-top: 4px; }
+  aside .all { display: inline-block; margin-top: 14px; color: var(--yellow); font-weight: 600; }
+  .toplinks { border-bottom: 1px solid var(--line); font-size: 14px; }
+  .toplinks .wrap { display: flex; gap: 18px; justify-content: flex-end; padding-top: 8px; padding-bottom: 8px; }
+  .toplinks a { color: var(--ink); text-decoration: none; font-weight: 600; }
+  .toplinks a:hover { color: var(--yellow); }
 
   footer { background: #0D0D0D; border-top: 1px solid var(--line); color: #C8C8C2; font-size: 14px; }
   footer .wrap { padding-top: 26px; padding-bottom: 34px; display: grid; gap: 8px; }
@@ -137,12 +140,13 @@
 </style>
 </head>
 <body>
+<nav class="toplinks" aria-label="Site"><div class="wrap"><a href="/stories/">Stories</a><a href="/about">About</a><a href="/contact">Contact</a></div></nav>
 
 <header class="mast">
   <div class="wrap">
     <h1><a class="logo" href="/" aria-label="All Reggae News, home"><span class="a">All</span><span class="r">Reggae</span><span class="n">News</span></a></h1>
     <div class="mast-side">
-      <p>Reggae and dancehall headlines from across the web, plus posts from the artists.</p>
+      <p>Reggae and dancehall headlines from across the web, plus our own stories.</p>
       <p class="updated" id="updated"></p>
     </div>
   </div>
@@ -162,7 +166,7 @@
   </div>
 </nav>
 
-<main class="wrap">
+<main class="wrap solo" id="main">
   <section aria-labelledby="latest">
     <h2 class="section" id="latest" hidden>Latest</h2>
     <div id="lead"></div>
@@ -170,10 +174,10 @@
     <button class="more" id="more" hidden>Show more stories</button>
   </section>
 
-  <aside aria-labelledby="social-h">
-    <h2 class="section" id="social-h">From the artists' socials</h2>
-    <p class="note">Posts from Instagram and Facebook, picked by our editors.</p>
-    <div class="stack" id="social"></div>
+  <aside aria-labelledby="stories-h" id="stories-aside" hidden>
+    <h2 class="section" id="stories-h">Our stories</h2>
+    <ul class="stack" id="stories"></ul>
+    <a class="all" href="/stories/">All stories</a>
   </aside>
 </main>
 
@@ -181,7 +185,8 @@
   <div class="wrap">
     <strong>All Reggae News</strong>
     <span>Every headline links to the publisher that reported it. Read the full story on their site.</span>
-    <span>Want your site or music listed? Email <a href="mailto:hello@allreggaenews.com">hello@allreggaenews.com</a></span>
+    <span>Want your site or music listed? See our <a href="/contact">Contact</a> page.</span>
+    <span><a href="/stories/">Stories</a> · <a href="/about">About</a> · <a href="/contact">Contact</a> · <a href="/privacy">Privacy policy</a></span>
   </div>
 </footer>
 
@@ -266,27 +271,12 @@ $("sources").addEventListener("click", (e) => {
 $("q").addEventListener("input", (e) => { state.q = e.target.value; state.shown = PAGE; render(); });
 $("more").addEventListener("click", () => { state.shown += PAGE; render(); });
 
-// ---------- social embeds (Instagram / Facebook) ----------
-function embedHtml(p) {
-  const url = safeUrl(p.url);
-  const who = p.artist ? `<p class="who">${esc(p.artist)}</p>` : "";
-  if (/instagram\.com\//i.test(url)) {
-    return `<div class="embed">${who}<blockquote class="instagram-media" data-instgrm-permalink="${esc(url)}" data-instgrm-version="14"><a href="${esc(url)}" target="_blank" rel="noopener">View this post on Instagram</a></blockquote></div>`;
-  }
-  if (/facebook\.com\//i.test(url)) {
-    const isVideo = /\/videos?\/|\/watch|\/reel\//i.test(url);
-    const src = `https://www.facebook.com/plugins/${isVideo ? "video" : "post"}.php?href=${encodeURIComponent(url)}&show_text=true&width=340`;
-    return `<div class="embed">${who}<iframe src="${esc(src)}" title="Facebook post${p.artist ? " from " + esc(p.artist) : ""}" loading="lazy" scrolling="no" allow="encrypted-media; picture-in-picture; web-share"></iframe></div>`;
-  }
-  return "";
-}
-function renderSocial(posts) {
-  const html = posts.map(embedHtml).filter(Boolean).join("");
-  $("social").innerHTML = html || `<div class="social-empty">No artist posts yet. Add Instagram or Facebook post links to <code>public/data/social.json</code> and they'll show here.</div>`;
-  if (/instagram-media/.test(html)) {
-    if (window.instgrm) window.instgrm.Embeds.process();
-    else { const s = document.createElement("script"); s.async = true; s.src = "https://www.instagram.com/embed.js"; document.body.appendChild(s); }
-  }
+// ---------- our stories ----------
+function renderStories(list) {
+  if (!list.length) return;
+  $("stories").innerHTML = list.map((s) => `<li><a href="/stories/${encodeURIComponent(s.slug)}">${esc(s.title)}</a><time datetime="${esc(s.date)}">${new Date(s.date + "T12:00:00Z").toLocaleDateString(undefined, { month: "short", day: "numeric", timeZone: "UTC" })}</time></li>`).join("");
+  $("stories-aside").hidden = false;
+  $("main").classList.remove("solo");
 }
 
 // ---------- load data ----------
@@ -296,13 +286,13 @@ async function load() {
     catch { return fallback; }
   };
   const news = window.__NEWS__ || await get("data/news.json", { items: [] });
-  const social = window.__SOCIAL__ || await get("data/social.json", { posts: [] });
+  const stories = window.__STORIES__ || await get("data/stories.json", { stories: [] });
   state.items = news.items || [];
   if (news.updated) $("updated").textContent = `Updated ${ago(news.updated)}`;
   if (!state.items.length) {
     $("lead").innerHTML = `<div class="empty-state"><strong>The first headlines are on their way.</strong>Stories appear here after the next scheduled update.</div>`;
   } else { renderSources(); render(); }
-  renderSocial(social.posts || []);
+  renderStories(stories.stories || []);
 }
 load();
 </script>
