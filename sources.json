@@ -52,6 +52,15 @@
     { "name": "Yaadcore", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCWcHEDndoD9D3gKvyGWhAvQ", "site": "https://www.youtube.com/channel/UCWcHEDndoD9D3gKvyGWhAvQ" },
     { "name": "Kabaka Pyramid", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCI4ftkrt4-lX__8PS5afdaQ", "site": "https://www.youtube.com/channel/UCI4ftkrt4-lX__8PS5afdaQ" },
     { "name": "Beenie Man", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UChDRv4ypJFxPf4-Ca1FGCuA", "site": "https://www.youtube.com/channel/UChDRv4ypJFxPf4-Ca1FGCuA" },
-    { "name": "Koffee", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCUUNMri9GAoH2PiXCQJ6aWw", "site": "https://www.youtube.com/channel/UCUUNMri9GAoH2PiXCQJ6aWw" }
+    { "name": "Koffee", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCUUNMri9GAoH2PiXCQJ6aWw", "site": "https://www.youtube.com/channel/UCUUNMri9GAoH2PiXCQJ6aWw" },
+    { "name": "Burning Spear", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCSyCVJxXkCTtbxfpUn29vPw", "site": "https://www.youtube.com/channel/UCSyCVJxXkCTtbxfpUn29vPw" },
+    { "name": "Steel Pulse", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC03Lkvcs07JBeLLz_6Q0N8g", "site": "https://www.youtube.com/channel/UC03Lkvcs07JBeLLz_6Q0N8g" },
+    { "name": "Jesse Royal", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC0CohPJt1XAP0sAKazrsxIQ", "site": "https://www.youtube.com/channel/UC0CohPJt1XAP0sAKazrsxIQ" },
+    { "name": "Alborosie", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCzZGi6BwoyCcyeBHzHnT0nQ", "site": "https://www.youtube.com/channel/UCzZGi6BwoyCcyeBHzHnT0nQ" },
+    { "name": "Queen Ifrica", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCuMxt1YA8TCFsO3gRPBC88w", "site": "https://www.youtube.com/channel/UCuMxt1YA8TCFsO3gRPBC88w" },
+    { "name": "Alpha Blondy", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCjMXU4xk8Zmhr2ePTkcn7dA", "site": "https://www.youtube.com/channel/UCjMXU4xk8Zmhr2ePTkcn7dA" },
+    { "name": "Romain Virgo", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCNXGIGg0Ta2YGGjXKFgBFbg", "site": "https://www.youtube.com/channel/UCNXGIGg0Ta2YGGjXKFgBFbg" },
+    { "name": "Mike Love", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCf3r4Ti2ezy9yW0MFoCgLfQ", "site": "https://www.youtube.com/channel/UCf3r4Ti2ezy9yW0MFoCgLfQ" },
+    { "name": "Samory I", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCbyFcmMhokqzsUE5UscLX0w", "site": "https://www.youtube.com/channel/UCbyFcmMhokqzsUE5UscLX0w" }
   ]
 }
