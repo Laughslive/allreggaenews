@@ -2,17 +2,25 @@
   "_help": "Add or remove sources here. type is 'news' or 'artist'. 'keywords' is optional: if set, only stories whose title or summary contain one of the words are kept (useful for general news sites).",
   "sources": [
     { "name": "DancehallMag", "url": "https://www.dancehallmag.com/feed", "site": "https://www.dancehallmag.com", "type": "news" },
-    { "name": "Dancehallarena", "url": "https://dancehallarena.com/feed", "site": "https://dancehallarena.com", "type": "news" },
     { "name": "Daily Reggae", "url": "https://dailyreggae.com/news?format=rss", "site": "https://dailyreggae.com", "type": "news" },
     { "name": "Reggae Festival Guide", "url": "https://reggaefestivalguide.com/feed", "site": "https://reggaefestivalguide.com", "type": "news" },
     { "name": "The Pier", "url": "https://thepier.org/feed", "site": "https://thepier.org", "type": "news" },
     { "name": "IRIE Magazine", "url": "https://iriemag.com/feed", "site": "https://iriemag.com", "type": "news" },
+    { "name": "World A Reggae", "url": "https://worldareggae.com/feed", "site": "https://worldareggae.com", "type": "news" },
+    { "name": "Jamworld876", "url": "https://jamworld876.net/feed", "site": "https://jamworld876.net", "type": "news" },
     {
       "name": "Jamaica Observer",
       "url": "https://www.jamaicaobserver.com/category/entertainment/feed/",
       "site": "https://www.jamaicaobserver.com",
       "type": "news",
       "keywords": ["reggae", "dancehall", "riddim", "sound system", "soundsystem", "ska", "rocksteady", "dub", "artiste", "single", "album", "selector", "sting", "sumfest", "rebel salute"]
+    },
+    {
+      "name": "Jamaica Gleaner",
+      "url": "https://jamaica-gleaner.com/feed/rss.xml",
+      "site": "https://jamaica-gleaner.com",
+      "type": "news",
+      "keywords": ["reggae", "dancehall", "riddim", "sound system", "soundsystem", "rocksteady", "artiste", "sumfest", "rebel salute", "sting"]
     }
   ],
   "artists": [
