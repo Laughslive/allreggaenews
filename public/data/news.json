@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T22:53:38.246Z",
+ "updated": "2026-12-06T23:00:48.859Z",
  "failed": [],
  "items": [
   {
@@ -12,6 +12,17 @@
    "source": "DancehallMag",
    "sourceUrl": "https://www.dancehallmag.com",
    "type": "news"
+  },
+  {
+   "id": "https://www.youtube.com/shorts/46EUaTwV8tQ",
+   "title": "Wen di #Temperature hits.. Doe sleep pon mi moves dem 🤣 🤣",
+   "link": "https://www.youtube.com/shorts/46EUaTwV8tQ",
+   "summary": "",
+   "image": "https://www.youtube.com/v/46EUaTwV8tQ?version=3",
+   "date": "2026-12-06T15:32:59.000Z",
+   "source": "Sean Paul",
+   "sourceUrl": "https://www.youtube.com/channel/UCkdc7gHpavxpgGalxKbgSHA",
+   "type": "artist"
   },
   {
    "id": "https://www.dancehallmag.com/2026/12/06/news/mr-vegas-accuses-individual-of-trading-money-without-license-calls-on-fbi-and-jcf.html",
@@ -223,6 +234,28 @@
    "type": "news"
   },
   {
+   "id": "https://www.youtube.com/shorts/re7SKvZQmoo",
+   "title": "Capleton - Babylon So Evil (LIVE) at Irie Jam radio New York City",
+   "link": "https://www.youtube.com/shorts/re7SKvZQmoo",
+   "summary": "Capleton - Babylon So Evil (LIVE) 📍@iriejamradio #Itcc morning show with @syntycheclarke @djmadout @dahvedlevy New York City 🔥🔥🔥 Listen 🔈Babylon so Evil featuring @stephenmarley & @damianmarley on 💿 HEIGHTS OF…",
+   "image": "https://www.youtube.com/v/re7SKvZQmoo?version=3",
+   "date": "2026-12-05T23:52:18.000Z",
+   "source": "Capleton",
+   "sourceUrl": "https://www.youtube.com/channel/UC-N0xFLnqpbufzwWI43-vmw",
+   "type": "artist"
+  },
+  {
+   "id": "https://www.youtube.com/shorts/loL4WkVockk",
+   "title": "What is significance of Capleton nickname “KING SHANGO”?",
+   "link": "https://www.youtube.com/shorts/loL4WkVockk",
+   "summary": "What is significance of Capleton nickname “KING SHANGO”?",
+   "image": "https://www.youtube.com/v/loL4WkVockk?version=3",
+   "date": "2026-12-05T23:14:40.000Z",
+   "source": "Capleton",
+   "sourceUrl": "https://www.youtube.com/channel/UC-N0xFLnqpbufzwWI43-vmw",
+   "type": "artist"
+  },
+  {
    "id": "https://reggaefestivalguide.com/berkeley-ca-new-years-eve-steel-pulse-nye-26-27-reggae-against-racism-tour/",
    "title": "Berkeley, CA – New Year’s Eve: Steel Pulse NYE 26/27 Reggae Against Racism Tour",
    "link": "https://reggaefestivalguide.com/berkeley-ca-new-years-eve-steel-pulse-nye-26-27-reggae-against-racism-tour/",
@@ -234,6 +267,17 @@
    "type": "news"
   },
   {
+   "id": "https://www.youtube.com/shorts/c7YoxMKNNmA",
+   "title": "New Lila Ike Alert 🚨 #lilaike #reggae #newmusic #treasureselflove #deluxealbum",
+   "link": "https://www.youtube.com/shorts/c7YoxMKNNmA",
+   "summary": "",
+   "image": "https://www.youtube.com/v/c7YoxMKNNmA?version=3",
+   "date": "2026-12-05T08:55:27.000Z",
+   "source": "Lila Iké",
+   "sourceUrl": "https://www.youtube.com/channel/UCvRaWMU2MGNC5lO85sdf7eA",
+   "type": "artist"
+  },
+  {
    "id": "http://jamaica-gleaner.com/article/news/20261205/shot-crown-confident-reggae-girlz-ready-tackle-canada-hunt-first-concacaf",
    "title": "SHOT AT CROWN - Confident Reggae Girlz ready to tackle Canada in hunt for first Concacaf title",
    "link": "http://jamaica-gleaner.com/article/news/20261205/shot-crown-confident-reggae-girlz-ready-tackle-canada-hunt-first-concacaf",
@@ -243,6 +287,72 @@
    "source": "Jamaica Gleaner",
    "sourceUrl": "https://jamaica-gleaner.com",
    "type": "news"
+  },
+  {
+   "id": "https://www.youtube.com/shorts/FJc-dsNqLGU",
+   "title": "Capleton - Heights of Fire album available on cd, vinyl, cassette & all digital stores",
+   "link": "https://www.youtube.com/shorts/FJc-dsNqLGU",
+   "summary": "",
+   "image": "https://www.youtube.com/v/FJc-dsNqLGU?version=3",
+   "date": "2026-12-04T21:10:08.000Z",
+   "source": "Capleton",
+   "sourceUrl": "https://www.youtube.com/channel/UC-N0xFLnqpbufzwWI43-vmw",
+   "type": "artist"
+  },
+  {
+   "id": "https://www.youtube.com/shorts/X70tkRawFzg",
+   "title": "Capleton - Happy Time",
+   "link": "https://www.youtube.com/shorts/X70tkRawFzg",
+   "summary": "",
+   "image": "https://www.youtube.com/v/X70tkRawFzg?version=3",
+   "date": "2026-12-04T21:02:57.000Z",
+   "source": "Capleton",
+   "sourceUrl": "https://www.youtube.com/channel/UC-N0xFLnqpbufzwWI43-vmw",
+   "type": "artist"
+  },
+  {
+   "id": "https://www.youtube.com/shorts/ALPD1BDFmRs",
+   "title": "Capleton - That Day Will Come (Acapella) - OKAY AFRICA",
+   "link": "https://www.youtube.com/shorts/ALPD1BDFmRs",
+   "summary": "",
+   "image": "https://www.youtube.com/v/ALPD1BDFmRs?version=3",
+   "date": "2026-12-04T21:00:42.000Z",
+   "source": "Capleton",
+   "sourceUrl": "https://www.youtube.com/channel/UC-N0xFLnqpbufzwWI43-vmw",
+   "type": "artist"
+  },
+  {
+   "id": "https://www.youtube.com/shorts/QacbTprMfKY",
+   "title": "Capleton message to the world",
+   "link": "https://www.youtube.com/shorts/QacbTprMfKY",
+   "summary": "",
+   "image": "https://www.youtube.com/v/QacbTprMfKY?version=3",
+   "date": "2026-12-04T20:55:43.000Z",
+   "source": "Capleton",
+   "sourceUrl": "https://www.youtube.com/channel/UC-N0xFLnqpbufzwWI43-vmw",
+   "type": "artist"
+  },
+  {
+   "id": "https://www.youtube.com/shorts/0gyl_6xeyOA",
+   "title": "From weh day no regga enah spin 🔥🔥🔥 #fromwehday #newmusic #rebelmusic",
+   "link": "https://www.youtube.com/shorts/0gyl_6xeyOA",
+   "summary": "",
+   "image": "https://www.youtube.com/v/0gyl_6xeyOA?version=3",
+   "date": "2026-12-04T17:00:17.000Z",
+   "source": "Kabaka Pyramid",
+   "sourceUrl": "https://www.youtube.com/channel/UCI4ftkrt4-lX__8PS5afdaQ",
+   "type": "artist"
+  },
+  {
+   "id": "https://www.youtube.com/watch?v=Dk9KL3oZrbk",
+   "title": "Lila Iké - Simple (Official Video)",
+   "link": "https://www.youtube.com/watch?v=Dk9KL3oZrbk",
+   "summary": "Lila Iké - Simple (Official Audio) From the album Treasure Self Love Deluxe Listen now: https://ineffable.to/treasureselflovedeluxe Produced by Ziah .Push In.Digg.Nation Collective & Wurl Iké Records under exclusive…",
+   "image": "https://www.youtube.com/v/Dk9KL3oZrbk?version=3",
+   "date": "2026-12-04T15:00:08.000Z",
+   "source": "Lila Iké",
+   "sourceUrl": "https://www.youtube.com/channel/UCvRaWMU2MGNC5lO85sdf7eA",
+   "type": "artist"
   },
   {
    "id": "https://thepier.org/stick-figure-in-the-studio-working-on-eighth-album/?utm_source=rss&utm_medium=rss&utm_campaign=stick-figure-in-the-studio-working-on-eighth-album",
@@ -259,12 +369,100 @@
    "id": "https://www.jamaicaobserver.com/2026/12/04/spices-perpetual-promise-queens-commitment-female-unity-dancehall/",
    "title": "Spice’s Perpetual promise: A queen’s commitment to female unity in dancehall",
    "link": "https://www.jamaicaobserver.com/2026/12/04/spices-perpetual-promise-queens-commitment-female-unity-dancehall/",
-   "summary": "Spice’s",
+   "summary": "",
    "image": "https://www.jamaicaobserver.com/jamaicaobserver/news/wp-content/uploads/sites/4/2026/12/image_2-33-1024x683.jpg",
    "date": "2026-12-04T05:26:00.000Z",
    "source": "Jamaica Observer",
    "sourceUrl": "https://www.jamaicaobserver.com",
    "type": "news"
+  },
+  {
+   "id": "https://www.youtube.com/watch?v=w_Byh7G2APE",
+   "title": "Lila Iké - Simple (Official Audio)",
+   "link": "https://www.youtube.com/watch?v=w_Byh7G2APE",
+   "summary": "Lila Iké - Simple (Official Audio) From the album Treasure Self Love Deluxe Listen now: https://ineffable.to/treasureselflovedeluxe Produced by Ziah .Push In.Digg.Nation Collective & Wurl Iké Records under exclusive…",
+   "image": "https://www.youtube.com/v/w_Byh7G2APE?version=3",
+   "date": "2026-12-04T05:15:07.000Z",
+   "source": "Lila Iké",
+   "sourceUrl": "https://www.youtube.com/channel/UCvRaWMU2MGNC5lO85sdf7eA",
+   "type": "artist"
+  },
+  {
+   "id": "https://www.youtube.com/watch?v=evPCl21HIvU",
+   "title": "Masicka - Claat It (Audio)",
+   "link": "https://www.youtube.com/watch?v=evPCl21HIvU",
+   "summary": "Stream/Download https://masicka.lnk.to/ForeverReignDeluxe Text Masicka Now At (917) 909-4995🥇📝 Follow Masicka ▶ Stream: https://ONErpm.lnk.to/masickaID ▶ Facebook: https://www.facebook.com/masickamusic ▶ Instagram…",
+   "image": "https://www.youtube.com/v/evPCl21HIvU?version=3",
+   "date": "2026-12-04T05:00:27.000Z",
+   "source": "Masicka",
+   "sourceUrl": "https://www.youtube.com/channel/UCOSJVk71utzoCmRxzcfhM-A",
+   "type": "artist"
+  },
+  {
+   "id": "https://www.youtube.com/watch?v=68nbW-YC8l4",
+   "title": "Masicka - Dangerous (feat. Stalk Ashley) (Audio)",
+   "link": "https://www.youtube.com/watch?v=68nbW-YC8l4",
+   "summary": "Stream/Download https://masicka.lnk.to/ForeverReignDeluxe Text Masicka Now At (917) 909-4995🥇📝 Follow Masicka ▶ Stream: https://ONErpm.lnk.to/masickaID ▶ Facebook: https://www.facebook.com/masickamusic ▶ Instagram…",
+   "image": "https://www.youtube.com/v/68nbW-YC8l4?version=3",
+   "date": "2026-12-04T05:00:24.000Z",
+   "source": "Masicka",
+   "sourceUrl": "https://www.youtube.com/channel/UCOSJVk71utzoCmRxzcfhM-A",
+   "type": "artist"
+  },
+  {
+   "id": "https://www.youtube.com/watch?v=CYvXireCPCk",
+   "title": "Masicka - From This World (Audio)",
+   "link": "https://www.youtube.com/watch?v=CYvXireCPCk",
+   "summary": "Stream/Download https://masicka.lnk.to/ForeverReignDeluxe Text Masicka Now At (917) 909-4995🥇📝 Follow Masicka ▶ Stream: https://ONErpm.lnk.to/masickaID ▶ Facebook: https://www.facebook.com/masickamusic ▶ Instagram…",
+   "image": "https://www.youtube.com/v/CYvXireCPCk?version=3",
+   "date": "2026-12-04T05:00:23.000Z",
+   "source": "Masicka",
+   "sourceUrl": "https://www.youtube.com/channel/UCOSJVk71utzoCmRxzcfhM-A",
+   "type": "artist"
+  },
+  {
+   "id": "https://www.youtube.com/watch?v=UuyUyMv5dyc",
+   "title": "Masicka - Tesla (Audio)",
+   "link": "https://www.youtube.com/watch?v=UuyUyMv5dyc",
+   "summary": "Stream/Download https://masicka.lnk.to/ForeverReignDeluxe Text Masicka Now At (917) 909-4995🥇📝 Follow Masicka ▶ Stream: https://ONErpm.lnk.to/masickaID ▶ Facebook: https://www.facebook.com/masickamusic ▶ Instagram…",
+   "image": "https://www.youtube.com/v/UuyUyMv5dyc?version=3",
+   "date": "2026-12-04T05:00:21.000Z",
+   "source": "Masicka",
+   "sourceUrl": "https://www.youtube.com/channel/UCOSJVk71utzoCmRxzcfhM-A",
+   "type": "artist"
+  },
+  {
+   "id": "https://www.youtube.com/watch?v=mtWmv5f4grs",
+   "title": "Masicka - Front Runner (Audio)",
+   "link": "https://www.youtube.com/watch?v=mtWmv5f4grs",
+   "summary": "Stream/Download https://masicka.lnk.to/ForeverReignDeluxe Text Masicka Now At (917) 909-4995🥇📝 Follow Masicka ▶ Stream: https://ONErpm.lnk.to/masickaID ▶ Facebook: https://www.facebook.com/masickamusic ▶ Instagram…",
+   "image": "https://www.youtube.com/v/mtWmv5f4grs?version=3",
+   "date": "2026-12-04T05:00:20.000Z",
+   "source": "Masicka",
+   "sourceUrl": "https://www.youtube.com/channel/UCOSJVk71utzoCmRxzcfhM-A",
+   "type": "artist"
+  },
+  {
+   "id": "https://www.youtube.com/watch?v=U9yFaTZQ5_E",
+   "title": "Masicka - Rise (Audio)",
+   "link": "https://www.youtube.com/watch?v=U9yFaTZQ5_E",
+   "summary": "Stream/Download https://masicka.lnk.to/ForeverReignDeluxe Text Masicka Now At (917) 909-4995🥇📝 Follow Masicka ▶ Stream: https://ONErpm.lnk.to/masickaID ▶ Facebook: https://www.facebook.com/masickamusic ▶ Instagram…",
+   "image": "https://www.youtube.com/v/U9yFaTZQ5_E?version=3",
+   "date": "2026-12-04T05:00:17.000Z",
+   "source": "Masicka",
+   "sourceUrl": "https://www.youtube.com/channel/UCOSJVk71utzoCmRxzcfhM-A",
+   "type": "artist"
+  },
+  {
+   "id": "https://www.youtube.com/watch?v=T6WWE4fN8dQ",
+   "title": "Lila Iké - Too Late to Lie (Tippy I Dub) (Official Audio)",
+   "link": "https://www.youtube.com/watch?v=T6WWE4fN8dQ",
+   "summary": "Lila Iké - Too Late to Lie (Tippy I Dub) (Official Audio) Listen/stream here: https://ineffable.to/treasureselflovedeluxe Produced by Winta James Dub Mix by: Laurent \"Tippy I\" Alfred In.Digg.Nation Collective & Wurl Iké…",
+   "image": "https://www.youtube.com/v/T6WWE4fN8dQ?version=3",
+   "date": "2026-12-04T05:00:09.000Z",
+   "source": "Lila Iké",
+   "sourceUrl": "https://www.youtube.com/channel/UCvRaWMU2MGNC5lO85sdf7eA",
+   "type": "artist"
   },
   {
    "id": "https://thepier.org/pepper-bring-their-skullconut-mascot-to-life-with-limited-edition-collectible-figurines/?utm_source=rss&utm_medium=rss&utm_campaign=pepper-bring-their-skullconut-mascot-to-life-with-limited-edition-collectible-figurines",
@@ -322,6 +520,39 @@
    "type": "news"
   },
   {
+   "id": "https://www.youtube.com/shorts/ee9k_0ay4Sk",
+   "title": "Kabaka Pyramid - Red Gold & Green",
+   "link": "https://www.youtube.com/shorts/ee9k_0ay4Sk",
+   "summary": "Kabaka sings reggae music anthem Red Gold and Green featuring Damian Marley",
+   "image": "https://www.youtube.com/v/ee9k_0ay4Sk?version=3",
+   "date": "2026-12-02T10:56:56.000Z",
+   "source": "Kabaka Pyramid",
+   "sourceUrl": "https://www.youtube.com/channel/UCI4ftkrt4-lX__8PS5afdaQ",
+   "type": "artist"
+  },
+  {
+   "id": "https://www.youtube.com/shorts/0ojHzKU7UQ8",
+   "title": "VIBES ⚡️❤️🇧🇷",
+   "link": "https://www.youtube.com/shorts/0ojHzKU7UQ8",
+   "summary": "Groundation live in Salvador, Brazil November 28, 2026 @republicadoreggaeoficial “Guiltiness” written by Bob Marley & The Wailers #groundation #bobmarley #morilloondrums #professor #collectiveimprovisation",
+   "image": "https://www.youtube.com/v/0ojHzKU7UQ8?version=3",
+   "date": "2026-12-01T17:30:22.000Z",
+   "source": "Groundation",
+   "sourceUrl": "https://www.youtube.com/channel/UCh13sXRfyUHCSzfi97KgkXQ",
+   "type": "artist"
+  },
+  {
+   "id": "https://www.youtube.com/shorts/mjceCUH2C9Q",
+   "title": "Pure facts 🔊🔥 Yuh know di vibes when these chunes drop 🔥🔥🔥",
+   "link": "https://www.youtube.com/shorts/mjceCUH2C9Q",
+   "summary": "",
+   "image": "https://www.youtube.com/v/mjceCUH2C9Q?version=3",
+   "date": "2026-12-01T16:59:35.000Z",
+   "source": "Sean Paul",
+   "sourceUrl": "https://www.youtube.com/channel/UCkdc7gHpavxpgGalxKbgSHA",
+   "type": "artist"
+  },
+  {
    "id": "https://thepier.org/stick-figure-slightly-stoopid-rebelution-and-dirty-heads-to-headline-reggae-rise-up-florida-2027/?utm_source=rss&utm_medium=rss&utm_campaign=stick-figure-slightly-stoopid-rebelution-and-dirty-heads-to-headline-reggae-rise-up-florida-2027",
    "title": "Stick Figure, Slightly Stoopid, Rebelution and Dirty Heads to Headline Reggae Rise Up Florida 2027",
    "link": "https://thepier.org/stick-figure-slightly-stoopid-rebelution-and-dirty-heads-to-headline-reggae-rise-up-florida-2027/?utm_source=rss&utm_medium=rss&utm_campaign=stick-figure-slightly-stoopid-rebelution-and-dirty-heads-to-headline-reggae-rise-up-florida-2027",
@@ -331,6 +562,17 @@
    "source": "The Pier",
    "sourceUrl": "https://thepier.org",
    "type": "news"
+  },
+  {
+   "id": "https://www.youtube.com/shorts/85LbsQoFjyw",
+   "title": "SOJA’s Go-Go Outro 🔥",
+   "link": "https://www.youtube.com/shorts/85LbsQoFjyw",
+   "summary": "That go-go outro with Byrd and Kenny Bongos 🔥 Idea by Hellman!",
+   "image": "https://www.youtube.com/v/85LbsQoFjyw?version=3",
+   "date": "2026-11-30T16:21:21.000Z",
+   "source": "SOJA",
+   "sourceUrl": "https://www.youtube.com/channel/UCgddxQLG00q-4z_0sjGNQxw",
+   "type": "artist"
   },
   {
    "id": "https://thepier.org/tessellated-and-s-a-m-bring-a-jamaican-twist-to-christmas-classic-sleigh-ride/?utm_source=rss&utm_medium=rss&utm_campaign=tessellated-and-s-a-m-bring-a-jamaican-twist-to-christmas-classic-sleigh-ride",
@@ -344,6 +586,17 @@
    "type": "news"
   },
   {
+   "id": "https://www.youtube.com/watch?v=_8CrFXEHMUg",
+   "title": "Anthony B ft. LEPRINCE, MANORA - Light It Up (Official Music Video)",
+   "link": "https://www.youtube.com/watch?v=_8CrFXEHMUg",
+   "summary": "",
+   "image": "https://www.youtube.com/v/_8CrFXEHMUg?version=3",
+   "date": "2026-11-29T18:25:51.000Z",
+   "source": "Anthony B",
+   "sourceUrl": "https://www.youtube.com/channel/UCc092qY41UneCEyt0MVLFjg",
+   "type": "artist"
+  },
+  {
    "id": "https://www.dailyreggae.com/news/song-of-the-week-lifetime-by-suckarie-and-dj-jahmar",
    "title": "Song of the Week: “LifeTime” by Suckarie and Dj Jahmar",
    "link": "https://www.dailyreggae.com/news/song-of-the-week-lifetime-by-suckarie-and-dj-jahmar",
@@ -353,6 +606,17 @@
    "source": "Daily Reggae",
    "sourceUrl": "https://dailyreggae.com",
    "type": "news"
+  },
+  {
+   "id": "https://www.youtube.com/shorts/pVBHEinw7fE",
+   "title": "Stream Without Surrender anywhere you listen to music!",
+   "link": "https://www.youtube.com/shorts/pVBHEinw7fE",
+   "summary": "Kenny Bongos talks about our latest studio album, 𝑊𝑖𝑡ℎ𝑜𝑢𝑡 𝑆𝑢𝑟𝑟𝑒𝑛𝑑𝑒𝑟. Released in August, 𝑊𝑖𝑡ℎ𝑜𝑢𝑡 𝑆𝑢𝑟𝑟𝑒𝑛𝑑𝑒𝑟 marks the latest chapter for SOJA. Here’s what Kenny has to say about the record -…",
+   "image": "https://www.youtube.com/v/pVBHEinw7fE?version=3",
+   "date": "2026-11-27T16:24:46.000Z",
+   "source": "SOJA",
+   "sourceUrl": "https://www.youtube.com/channel/UCgddxQLG00q-4z_0sjGNQxw",
+   "type": "artist"
   },
   {
    "id": "https://www.dailyreggae.com/news/embrace-who-you-are-with-roots-of-creation-and-space-kamps-i-am-who-i-am",
@@ -366,6 +630,28 @@
    "type": "news"
   },
   {
+   "id": "https://www.youtube.com/watch?v=U4caVUyu6xQ",
+   "title": "Anthony B, Dj Mac & CrashDummy - Clean EveryDay (Official Music Video) Money Walk Riddim",
+   "link": "https://www.youtube.com/watch?v=U4caVUyu6xQ",
+   "summary": "#anthonyb #moneywalkriddim #cleaneveryday #dance Follow Anthony B www.anthonybmusic.net Facebook - https://www.facebook.com/share/1J37KVjDsr/?mibextid=wwXIfr Instrgram -…",
+   "image": "https://www.youtube.com/v/U4caVUyu6xQ?version=3",
+   "date": "2026-11-27T05:03:02.000Z",
+   "source": "Anthony B",
+   "sourceUrl": "https://www.youtube.com/channel/UCc092qY41UneCEyt0MVLFjg",
+   "type": "artist"
+  },
+  {
+   "id": "https://www.youtube.com/watch?v=acfE__aYEbo",
+   "title": "Popcaan - Where Would I Be (Official Video)",
+   "link": "https://www.youtube.com/watch?v=acfE__aYEbo",
+   "summary": "#wherewouldibe #popcaan #unruly",
+   "image": "https://www.youtube.com/v/acfE__aYEbo?version=3",
+   "date": "2026-11-25T23:00:39.000Z",
+   "source": "Popcaan",
+   "sourceUrl": "https://www.youtube.com/channel/UCYGHSw2kacL589nNX4l0fMg",
+   "type": "artist"
+  },
+  {
    "id": "https://thepier.org/mudkings-featuring-aloe-blacc-robert-randolph-g-love-sam-hollander-and-johnny-black-release-debut-track-use-it/?utm_source=rss&utm_medium=rss&utm_campaign=mudkings-featuring-aloe-blacc-robert-randolph-g-love-sam-hollander-and-johnny-black-release-debut-track-use-it",
    "title": "MudKings, featuring Aloe Blacc, Robert Randolph, G. Love, Sam Hollander and Johnny Black, Release Debut Track “Use It”",
    "link": "https://thepier.org/mudkings-featuring-aloe-blacc-robert-randolph-g-love-sam-hollander-and-johnny-black-release-debut-track-use-it/?utm_source=rss&utm_medium=rss&utm_campaign=mudkings-featuring-aloe-blacc-robert-randolph-g-love-sam-hollander-and-johnny-black-release-debut-track-use-it",
@@ -375,6 +661,28 @@
    "source": "The Pier",
    "sourceUrl": "https://thepier.org",
    "type": "news"
+  },
+  {
+   "id": "https://www.youtube.com/shorts/0KpM4cMDX1E",
+   "title": "Got moves on di stage and on di court 🔥🎾",
+   "link": "https://www.youtube.com/shorts/0KpM4cMDX1E",
+   "summary": "",
+   "image": "https://www.youtube.com/v/0KpM4cMDX1E?version=3",
+   "date": "2026-11-25T20:57:56.000Z",
+   "source": "Sean Paul",
+   "sourceUrl": "https://www.youtube.com/channel/UCkdc7gHpavxpgGalxKbgSHA",
+   "type": "artist"
+  },
+  {
+   "id": "https://www.youtube.com/shorts/uzgc3Qg-fKk",
+   "title": "Mission Bayfest 2026",
+   "link": "https://www.youtube.com/shorts/uzgc3Qg-fKk",
+   "summary": "Sunset in San Diego @bayfestsd 🌅",
+   "image": "https://www.youtube.com/v/uzgc3Qg-fKk?version=3",
+   "date": "2026-11-25T16:21:11.000Z",
+   "source": "SOJA",
+   "sourceUrl": "https://www.youtube.com/channel/UCgddxQLG00q-4z_0sjGNQxw",
+   "type": "artist"
   },
   {
    "id": "https://thepier.org/15-highlights-from-sublimes-inaugural-reef-madness-cruise/?utm_source=rss&utm_medium=rss&utm_campaign=15-highlights-from-sublimes-inaugural-reef-madness-cruise",
@@ -476,6 +784,28 @@
    "type": "news"
   },
   {
+   "id": "https://www.youtube.com/shorts/a1wU-2ZI80M",
+   "title": "Strength to Survive - SOJA",
+   "link": "https://www.youtube.com/shorts/a1wU-2ZI80M",
+   "summary": "Looking back at 𝑆𝑡𝑟𝑒𝑛𝑔𝑡ℎ 𝑡𝑜 𝑆𝑢𝑟𝑣𝑖𝑣𝑒 with Jacob. Hear him talk about the album, the songs, and what went into making it. What’s your favorite track from 𝑆𝑡𝑟𝑒𝑛𝑔𝑡ℎ 𝑡𝑜 𝑆𝑢𝑟𝑣𝑖𝑣𝑒?",
+   "image": "https://www.youtube.com/v/a1wU-2ZI80M?version=3",
+   "date": "2026-11-23T16:21:18.000Z",
+   "source": "SOJA",
+   "sourceUrl": "https://www.youtube.com/channel/UCgddxQLG00q-4z_0sjGNQxw",
+   "type": "artist"
+  },
+  {
+   "id": "https://www.youtube.com/watch?v=4fpK9ujfzYg",
+   "title": "Yaadcore - Mari Matrimony (Official Visualizer)",
+   "link": "https://www.youtube.com/watch?v=4fpK9ujfzYg",
+   "summary": "Yaadcore expresses his deep love for the sacred plant Mari-juana on the Tangie Riddim in celebration of 420. Produced By @donrogmusic x @brevelationz_music Beat By @sosdynamikz x @flownifacientbeatz Harmonies By…",
+   "image": "https://www.youtube.com/v/4fpK9ujfzYg?version=3",
+   "date": "2026-11-22T20:04:03.000Z",
+   "source": "Yaadcore",
+   "sourceUrl": "https://www.youtube.com/channel/UCWcHEDndoD9D3gKvyGWhAvQ",
+   "type": "artist"
+  },
+  {
    "id": "https://www.dailyreggae.com/news/song-of-the-week-down-in-it-by-kes-travis-world-and-madlypso",
    "title": "Song of the Week: “Down In It” by Kes, Travis World and MadLypso",
    "link": "https://www.dailyreggae.com/news/song-of-the-week-down-in-it-by-kes-travis-world-and-madlypso",
@@ -509,6 +839,39 @@
    "type": "news"
   },
   {
+   "id": "https://www.youtube.com/shorts/kwKuVfrGTxA",
+   "title": "MAD TING!!! Nuff respect to everybody who put dis together 🔥🔥 🇯🇲",
+   "link": "https://www.youtube.com/shorts/kwKuVfrGTxA",
+   "summary": "",
+   "image": "https://www.youtube.com/v/kwKuVfrGTxA?version=3",
+   "date": "2026-11-20T20:12:47.000Z",
+   "source": "Sean Paul",
+   "sourceUrl": "https://www.youtube.com/channel/UCkdc7gHpavxpgGalxKbgSHA",
+   "type": "artist"
+  },
+  {
+   "id": "https://www.youtube.com/watch?v=YIptDhUe0oI",
+   "title": "LBV ( Low Budget Vagina ) Vybz Kartel",
+   "link": "https://www.youtube.com/watch?v=YIptDhUe0oI",
+   "summary": "",
+   "image": "https://www.youtube.com/v/YIptDhUe0oI?version=3",
+   "date": "2026-11-20T18:07:59.000Z",
+   "source": "Vybz Kartel",
+   "sourceUrl": "https://www.youtube.com/channel/UCZZx2Uaheeu1OGUBbWSbnPg",
+   "type": "artist"
+  },
+  {
+   "id": "https://www.youtube.com/watch?v=xROXH6tigmw",
+   "title": "Vybz Kartel - Low Budget Vagina (Official Audio)",
+   "link": "https://www.youtube.com/watch?v=xROXH6tigmw",
+   "summary": "Low Budget Vagina official audio performed by Vybz Kartel ℗ 2026 Vybz Kartel Muzik , Silver Birds Records Purchase/Stream: https://ffm.to/low-budget-vagina-single #vybzkartel #lowbudgetvagina #amanda #dancehall",
+   "image": "https://www.youtube.com/v/xROXH6tigmw?version=3",
+   "date": "2026-11-20T17:30:13.000Z",
+   "source": "Vybz Kartel",
+   "sourceUrl": "https://www.youtube.com/channel/UCZZx2Uaheeu1OGUBbWSbnPg",
+   "type": "artist"
+  },
+  {
    "id": "https://www.dailyreggae.com/news/stop-playing-love-games-and-vibe-to-shenseea-and-digga",
    "title": "Stop playing love games and vibe to Shenseea and Digga",
    "link": "https://www.dailyreggae.com/news/stop-playing-love-games-and-vibe-to-shenseea-and-digga",
@@ -518,6 +881,39 @@
    "source": "Daily Reggae",
    "sourceUrl": "https://dailyreggae.com",
    "type": "news"
+  },
+  {
+   "id": "https://www.youtube.com/shorts/ZvFbleneA8U",
+   "title": "Di gyal dem know what fi do when #DIP come on 🔥🔥",
+   "link": "https://www.youtube.com/shorts/ZvFbleneA8U",
+   "summary": "",
+   "image": "https://www.youtube.com/v/ZvFbleneA8U?version=3",
+   "date": "2026-11-19T17:03:16.000Z",
+   "source": "Sean Paul",
+   "sourceUrl": "https://www.youtube.com/channel/UCkdc7gHpavxpgGalxKbgSHA",
+   "type": "artist"
+  },
+  {
+   "id": "https://www.youtube.com/shorts/6oGrGLw-hyQ",
+   "title": "From 2012 - Mentality | AudioTree",
+   "link": "https://www.youtube.com/shorts/6oGrGLw-hyQ",
+   "summary": "2012. AudioTree. “Mentality.” Who’s been with us since this era?",
+   "image": "https://www.youtube.com/v/6oGrGLw-hyQ?version=3",
+   "date": "2026-11-19T16:21:25.000Z",
+   "source": "SOJA",
+   "sourceUrl": "https://www.youtube.com/channel/UCgddxQLG00q-4z_0sjGNQxw",
+   "type": "artist"
+  },
+  {
+   "id": "https://www.youtube.com/shorts/Mw4JaC-Nexo",
+   "title": "Busy Signal - GTA (OUT NOW)",
+   "link": "https://www.youtube.com/shorts/Mw4JaC-Nexo",
+   "summary": "🚨 “Been so long, we don’t play! Try don’t run up…..it’s GTA!” 🎮🔥 “GTA” OUT NOW! 💥 The full audio is now on YouTube! Go check it out and turn it UP! 🔊 🎥 FULL AUDIO ON YOUTUBE Reel by: @fw_aivideos #BusySignal #GTA…",
+   "image": "https://www.youtube.com/v/Mw4JaC-Nexo?version=3",
+   "date": "2026-11-19T02:11:47.000Z",
+   "source": "Busy Signal",
+   "sourceUrl": "https://www.youtube.com/channel/UClNCIJZI3zfnuL7MD_q75Fg",
+   "type": "artist"
   },
   {
    "id": "https://www.dailyreggae.com/news/take-a-trip-to-kingston-city-with-dalwayne-and-rik-jam",
@@ -542,6 +938,17 @@
    "type": "news"
   },
   {
+   "id": "https://www.youtube.com/watch?v=Uh59RXbmAcw",
+   "title": "Busy Signal - GTA (Official Audio)",
+   "link": "https://www.youtube.com/watch?v=Uh59RXbmAcw",
+   "summary": "Listen to the official audio for Busy Signal GTA. Experience the latest freestyle from the dancehall icon. Subscribe for more music releases and let us know your favorite Busy Signal song in the comments.",
+   "image": "https://www.youtube.com/v/Uh59RXbmAcw?version=3",
+   "date": "2026-11-19T00:54:11.000Z",
+   "source": "Busy Signal",
+   "sourceUrl": "https://www.youtube.com/channel/UClNCIJZI3zfnuL7MD_q75Fg",
+   "type": "artist"
+  },
+  {
    "id": "https://reggaefestivalguide.com/reggae-on-fire-naga-han-live-at-rootd-510-in-oakland/",
    "title": "REGGAE ON FIRE: NAGA HAN LIVE AT ROOT’D 510 in OAKLAND November 28",
    "link": "https://reggaefestivalguide.com/reggae-on-fire-naga-han-live-at-rootd-510-in-oakland/",
@@ -551,6 +958,50 @@
    "source": "Reggae Festival Guide",
    "sourceUrl": "https://reggaefestivalguide.com",
    "type": "news"
+  },
+  {
+   "id": "https://www.youtube.com/shorts/yOaPKtDdU68",
+   "title": "TIPPY I, SPECIAL GUEST AT CHRONIXX LIVE",
+   "link": "https://www.youtube.com/shorts/yOaPKtDdU68",
+   "summary": "get your tickets at www.chronixx.com",
+   "image": "https://www.youtube.com/v/yOaPKtDdU68?version=3",
+   "date": "2026-11-18T13:17:08.000Z",
+   "source": "Chronixx",
+   "sourceUrl": "https://www.youtube.com/channel/UCJnYM0A1ec_yqU3vpNGWyAw",
+   "type": "artist"
+  },
+  {
+   "id": "https://www.youtube.com/shorts/hIGUqBo8uJ8",
+   "title": "KELISSA SPECIAL GUEST AT CHRONIXX LIVE",
+   "link": "https://www.youtube.com/shorts/hIGUqBo8uJ8",
+   "summary": "www.chronixx.com for tickets!",
+   "image": "https://www.youtube.com/v/hIGUqBo8uJ8?version=3",
+   "date": "2026-11-18T13:02:35.000Z",
+   "source": "Chronixx",
+   "sourceUrl": "https://www.youtube.com/channel/UCJnYM0A1ec_yqU3vpNGWyAw",
+   "type": "artist"
+  },
+  {
+   "id": "https://www.youtube.com/shorts/taN0aG5lUYE",
+   "title": "CHRONIXX IN NYC NEXT WEEK",
+   "link": "https://www.youtube.com/shorts/taN0aG5lUYE",
+   "summary": "WWW.CHRONIXX.COM FOR TICKETS",
+   "image": "https://www.youtube.com/v/taN0aG5lUYE?version=3",
+   "date": "2026-11-18T12:59:09.000Z",
+   "source": "Chronixx",
+   "sourceUrl": "https://www.youtube.com/channel/UCJnYM0A1ec_yqU3vpNGWyAw",
+   "type": "artist"
+  },
+  {
+   "id": "https://www.youtube.com/shorts/F1gZo3ewBWw",
+   "title": "São Paulo Moments",
+   "link": "https://www.youtube.com/shorts/F1gZo3ewBWw",
+   "summary": "Thank you to everyone who keeps showing up, singing along, and sharing these moments with us. ❤️ 📹 (IG) @monkey.zika",
+   "image": "https://www.youtube.com/v/F1gZo3ewBWw?version=3",
+   "date": "2026-11-17T16:21:12.000Z",
+   "source": "SOJA",
+   "sourceUrl": "https://www.youtube.com/channel/UCgddxQLG00q-4z_0sjGNQxw",
+   "type": "artist"
   },
   {
    "id": "https://reggaefestivalguide.com/congratulations-to-the-2027-grammy-reggae-nominees/",
@@ -575,6 +1026,17 @@
    "type": "news"
   },
   {
+   "id": "https://www.youtube.com/shorts/QH3e6tfy-Ws",
+   "title": "Di setup vs di final shot 🔥🔥🔥 Pree di visuals pon mi YouTube 🎥💥",
+   "link": "https://www.youtube.com/shorts/QH3e6tfy-Ws",
+   "summary": "",
+   "image": "https://www.youtube.com/v/QH3e6tfy-Ws?version=3",
+   "date": "2026-11-16T22:44:00.000Z",
+   "source": "Sean Paul",
+   "sourceUrl": "https://www.youtube.com/channel/UCkdc7gHpavxpgGalxKbgSHA",
+   "type": "artist"
+  },
+  {
    "id": "https://www.dailyreggae.com/news/algorhythm-delivers-pure-musical-magic-with-i-can-hear-the-earth-breathe",
    "title": "Algorhythm delivers pure musical magic with “I Can Hear The Earth Breathe”",
    "link": "https://www.dailyreggae.com/news/algorhythm-delivers-pure-musical-magic-with-i-can-hear-the-earth-breathe",
@@ -584,6 +1046,17 @@
    "source": "Daily Reggae",
    "sourceUrl": "https://dailyreggae.com",
    "type": "news"
+  },
+  {
+   "id": "https://www.youtube.com/shorts/toz83xH_5PY",
+   "title": "Make Banger Official Dance Challenge!",
+   "link": "https://www.youtube.com/shorts/toz83xH_5PY",
+   "summary": "Egypt’s Dancehall pioneer @yaramsaleh and her crew @tuffra.eg, Egypt’s first Dancehall crew, pulling up with the vybz! 🔫🔥 MAKE BANGER Official Dance Challenge Choreography by @yaramsaleh Run up the challenge! Let’s…",
+   "image": "https://www.youtube.com/v/toz83xH_5PY?version=3",
+   "date": "2026-11-15T17:32:52.000Z",
+   "source": "Busy Signal",
+   "sourceUrl": "https://www.youtube.com/channel/UClNCIJZI3zfnuL7MD_q75Fg",
+   "type": "artist"
   },
   {
    "id": "https://reggaefestivalguide.com/bloom-festival-announces-first-artists-for-2027-bringing-reggae-dub-sound-system-culture-techno-to-malta/",
@@ -619,6 +1092,39 @@
    "type": "news"
   },
   {
+   "id": "https://www.youtube.com/shorts/HxLbmtxSPzA",
+   "title": "Stuttgart, heute geht’s weiter! ❤️🔥",
+   "link": "https://www.youtube.com/shorts/HxLbmtxSPzA",
+   "summary": "Die vorletzte Show der Gratitude Tour steht an und morgen spielen wir schon das letzte Konzert. Wer noch dabei sein möchte, hat also nicht mehr viele Gelegenheiten, die Songs live mit uns zu erleben. Vielleicht sehen…",
+   "image": "https://www.youtube.com/v/HxLbmtxSPzA?version=3",
+   "date": "2026-11-14T17:31:52.000Z",
+   "source": "Gentleman",
+   "sourceUrl": "https://www.youtube.com/channel/UC8yFk-lV3yOXffwFASl8u3A",
+   "type": "artist"
+  },
+  {
+   "id": "https://www.youtube.com/watch?v=v8Hp6NrAEEk",
+   "title": "Vybz Kartel - Portfolio (Only Human) [Official Audio]",
+   "link": "https://www.youtube.com/watch?v=v8Hp6NrAEEk",
+   "summary": "Portfolio (Only Human) official audio performed by Vybz Kartel ℗2026 ℗2026 Vybz Kartel Muzik ▪ Silver Birds Records Purchase/Stream: https://ffm.to/vk_portfolio-onlyhuman #vybzkartel #portfolio #onlyhuman",
+   "image": "https://www.youtube.com/v/v8Hp6NrAEEk?version=3",
+   "date": "2026-11-14T05:00:05.000Z",
+   "source": "Vybz Kartel",
+   "sourceUrl": "https://www.youtube.com/channel/UCZZx2Uaheeu1OGUBbWSbnPg",
+   "type": "artist"
+  },
+  {
+   "id": "https://www.youtube.com/shorts/_GT63tYRofU",
+   "title": "New Music! Make Banger",
+   "link": "https://www.youtube.com/shorts/_GT63tYRofU",
+   "summary": "NEW MUSIC FRIDAY! 🚨🔥 JAMAICA 🇯🇲 X EGYPT 🇪🇬 BUSY SIGNAL X MOHAMED RAMADAN “MAKE BANGER” OUT NOW! 🌍💥 Two countries. Two cultures. ONE BAD SOUND! ولّعها! 🔥 #NewMusicFriday #MakeBanger #BusySignal #MohamedRamadan…",
+   "image": "https://www.youtube.com/v/_GT63tYRofU?version=3",
+   "date": "2026-11-13T23:22:50.000Z",
+   "source": "Busy Signal",
+   "sourceUrl": "https://www.youtube.com/channel/UClNCIJZI3zfnuL7MD_q75Fg",
+   "type": "artist"
+  },
+  {
    "id": "https://www.dailyreggae.com/news/find-peace-of-mind-with-the-elovaters-tiny-grove",
    "title": "Find peace of mind with The Elovaters’ “Tiny Grove”",
    "link": "https://www.dailyreggae.com/news/find-peace-of-mind-with-the-elovaters-tiny-grove",
@@ -630,6 +1136,50 @@
    "type": "news"
   },
   {
+   "id": "https://www.youtube.com/shorts/u4eIaujIsxk",
+   "title": "Morgen Stuttgart und übermorgen Würzburg! Wer ist dabei? ✌️",
+   "link": "https://www.youtube.com/shorts/u4eIaujIsxk",
+   "summary": "Jetzt noch schnell Tickets sichern, der Link ist in meiner Bio 🔥🔥🔥",
+   "image": "https://www.youtube.com/v/u4eIaujIsxk?version=3",
+   "date": "2026-11-13T17:47:09.000Z",
+   "source": "Gentleman",
+   "sourceUrl": "https://www.youtube.com/channel/UC8yFk-lV3yOXffwFASl8u3A",
+   "type": "artist"
+  },
+  {
+   "id": "https://www.youtube.com/watch?v=cOBS2qGDByE",
+   "title": "Vybz Kartel - Living in Miami (Official Music Video)",
+   "link": "https://www.youtube.com/watch?v=cOBS2qGDByE",
+   "summary": "\"LIVING IN MIAMI\" official video performed by Vybz Kartel ℗2026 Vybz Kartel Muzik ▪ Silver Birds Records Purchase/Stream: https://ffm.to/vk_livinginmiami #vybzkartel #livinginmiami #dancehall",
+   "image": "https://www.youtube.com/v/cOBS2qGDByE?version=3",
+   "date": "2026-11-13T16:00:38.000Z",
+   "source": "Vybz Kartel",
+   "sourceUrl": "https://www.youtube.com/channel/UCZZx2Uaheeu1OGUBbWSbnPg",
+   "type": "artist"
+  },
+  {
+   "id": "https://www.youtube.com/shorts/KGe_hCD4YNs",
+   "title": "#thesun ☀️ Dec 18th Preorder Now",
+   "link": "https://www.youtube.com/shorts/KGe_hCD4YNs",
+   "summary": "",
+   "image": "https://www.youtube.com/v/KGe_hCD4YNs?version=3",
+   "date": "2026-11-13T15:59:57.000Z",
+   "source": "Vybz Kartel",
+   "sourceUrl": "https://www.youtube.com/channel/UCZZx2Uaheeu1OGUBbWSbnPg",
+   "type": "artist"
+  },
+  {
+   "id": "https://www.youtube.com/shorts/D3t5PWGLTps",
+   "title": "Living in Miami",
+   "link": "https://www.youtube.com/shorts/D3t5PWGLTps",
+   "summary": "",
+   "image": "https://www.youtube.com/v/D3t5PWGLTps?version=3",
+   "date": "2026-11-13T15:57:18.000Z",
+   "source": "Vybz Kartel",
+   "sourceUrl": "https://www.youtube.com/channel/UCZZx2Uaheeu1OGUBbWSbnPg",
+   "type": "artist"
+  },
+  {
    "id": "https://reggaefestivalguide.com/don-carlos-and-junior-toots-performing-live-at-the-catalyst-in-santa-cruz-on-november-38/",
    "title": "Don Carlos and Junior Toots Performing Live at The Catalyst in Santa Cruz on November 28",
    "link": "https://reggaefestivalguide.com/don-carlos-and-junior-toots-performing-live-at-the-catalyst-in-santa-cruz-on-november-38/",
@@ -639,6 +1189,39 @@
    "source": "Reggae Festival Guide",
    "sourceUrl": "https://reggaefestivalguide.com",
    "type": "news"
+  },
+  {
+   "id": "https://www.youtube.com/shorts/8BPTYKyW78I",
+   "title": "Die GRATITUDE Tour geht langsam zu Ende! ❤️🔥",
+   "link": "https://www.youtube.com/shorts/8BPTYKyW78I",
+   "summary": "Nur noch drei Städte haben wir vor uns und wir freuen uns auf die letzten gemeinsamen Abende mit euch. Wenn ihr dieses Jahr noch mit uns feiern wollt, kommt vorbei! Alle Termine und Tickets findet ihr über den Link in…",
+   "image": "https://www.youtube.com/v/8BPTYKyW78I?version=3",
+   "date": "2026-11-12T17:55:08.000Z",
+   "source": "Gentleman",
+   "sourceUrl": "https://www.youtube.com/channel/UC8yFk-lV3yOXffwFASl8u3A",
+   "type": "artist"
+  },
+  {
+   "id": "https://www.youtube.com/shorts/RwSElXE1SWk",
+   "title": "Higher Learning (Rebel Music The Lyrics Tape)",
+   "link": "https://www.youtube.com/shorts/RwSElXE1SWk",
+   "summary": "",
+   "image": "https://www.youtube.com/v/RwSElXE1SWk?version=3",
+   "date": "2026-11-12T15:31:28.000Z",
+   "source": "Kabaka Pyramid",
+   "sourceUrl": "https://www.youtube.com/channel/UCI4ftkrt4-lX__8PS5afdaQ",
+   "type": "artist"
+  },
+  {
+   "id": "https://www.youtube.com/shorts/pSbKbLdVtCk",
+   "title": "Now Trending!! Make Banger",
+   "link": "https://www.youtube.com/shorts/pSbKbLdVtCk",
+   "summary": "ALREADY TRENDING IN EGYPT!!! 🇪🇬🔥 “MAKE BANGER” 📈💥 HAVEN’T SEEN THE VIDEO YET? LINK IN BIO! 🚀 JAMAICA TO THE WORLD! 🇯🇲🌍 BUSY SIGNAL X MOHAMED RAMADAN ولّعها! 🔥 #MakeBanger #BusySignal #MohamedRamadan…",
+   "image": "https://www.youtube.com/v/pSbKbLdVtCk?version=3",
+   "date": "2026-11-11T21:58:32.000Z",
+   "source": "Busy Signal",
+   "sourceUrl": "https://www.youtube.com/channel/UClNCIJZI3zfnuL7MD_q75Fg",
+   "type": "artist"
   },
   {
    "id": "https://www.worldareggae.com/releases/new-albums/miriam-simone-releases-seven-track-ep-rise-up/",
@@ -674,6 +1257,28 @@
    "type": "news"
   },
   {
+   "id": "https://www.youtube.com/shorts/KeoFbJvBTfw",
+   "title": "MAKE BANGER OUT NOW",
+   "link": "https://www.youtube.com/shorts/KeoFbJvBTfw",
+   "summary": "🇯🇲🔥 JAMAICA TO EGYPT 🇪🇬 BUSY SIGNAL X MOHAMED RAMADAN “MAKE BANGER” OUT NOW! 🌍💥 Dancehall meets Arabic vibes! THIS ONE BAD! 🔥 🎬 FULL VISUALIZER OUT NOW! ولّعها! 🔥 #MakeBanger #BusySignal #MohamedRamadan…",
+   "image": "https://www.youtube.com/v/KeoFbJvBTfw?version=3",
+   "date": "2026-11-11T05:40:02.000Z",
+   "source": "Busy Signal",
+   "sourceUrl": "https://www.youtube.com/channel/UClNCIJZI3zfnuL7MD_q75Fg",
+   "type": "artist"
+  },
+  {
+   "id": "https://www.youtube.com/shorts/EEbc9czDMic",
+   "title": "Kabaka Pyramid RAPPING on “Rebel Music”",
+   "link": "https://www.youtube.com/shorts/EEbc9czDMic",
+   "summary": "",
+   "image": "https://www.youtube.com/v/EEbc9czDMic?version=3",
+   "date": "2026-11-09T17:05:32.000Z",
+   "source": "Kabaka Pyramid",
+   "sourceUrl": "https://www.youtube.com/channel/UCI4ftkrt4-lX__8PS5afdaQ",
+   "type": "artist"
+  },
+  {
    "id": "https://reggaefestivalguide.com/jamaica-music-countdown-by-richard-richie-b-burgess-0-nov-6-12-2026/",
    "title": "JAMAICA MUSIC COUNTDOWN – By Richard ‘Richie B’ Burgess – Nov 6 – 12, 2026",
    "link": "https://reggaefestivalguide.com/jamaica-music-countdown-by-richard-richie-b-burgess-0-nov-6-12-2026/",
@@ -685,6 +1290,28 @@
    "type": "news"
   },
   {
+   "id": "https://www.youtube.com/shorts/1lcDKsCG40U",
+   "title": "www.chronixx.com",
+   "link": "https://www.youtube.com/shorts/1lcDKsCG40U",
+   "summary": "CHRONIXX IS LIVE IN BROOKLYN NYC --- NOVEMBER 25TH 2026 Get your tickets at www.chronixx.com",
+   "image": "https://www.youtube.com/v/1lcDKsCG40U?version=3",
+   "date": "2026-11-07T20:02:51.000Z",
+   "source": "Chronixx",
+   "sourceUrl": "https://www.youtube.com/channel/UCJnYM0A1ec_yqU3vpNGWyAw",
+   "type": "artist"
+  },
+  {
+   "id": "https://www.youtube.com/watch?v=tA0-9Ua0ax8",
+   "title": "SAVIOUR (Jamaica Rehearsals 2026)",
+   "link": "https://www.youtube.com/watch?v=tA0-9Ua0ax8",
+   "summary": "CHRONIXX IS LIVE IN BROOKLYN NYC --- NOVEMBER 25TH 2026 Get your tickets at www.chronixx.com",
+   "image": "https://www.youtube.com/v/tA0-9Ua0ax8?version=3",
+   "date": "2026-11-07T19:53:51.000Z",
+   "source": "Chronixx",
+   "sourceUrl": "https://www.youtube.com/channel/UCJnYM0A1ec_yqU3vpNGWyAw",
+   "type": "artist"
+  },
+  {
    "id": "https://www.worldareggae.com/releases/videoclips/right-now-mojo-morgan-music-video/",
    "title": "Right Now – Mojo Morgan (Music Video)",
    "link": "https://www.worldareggae.com/releases/videoclips/right-now-mojo-morgan-music-video/",
@@ -694,6 +1321,17 @@
    "source": "World A Reggae",
    "sourceUrl": "https://worldareggae.com",
    "type": "news"
+  },
+  {
+   "id": "https://www.youtube.com/shorts/Tvdoi24fvOI",
+   "title": "CHRONIXX LIVE IN BROOKLYN -- NOV 25TH 2026",
+   "link": "https://www.youtube.com/shorts/Tvdoi24fvOI",
+   "summary": "NOVEMBER 25TH 2026 THE NYC RETURN Get your Tickets at www.chronixx.com",
+   "image": "https://www.youtube.com/v/Tvdoi24fvOI?version=3",
+   "date": "2026-11-05T22:42:49.000Z",
+   "source": "Chronixx",
+   "sourceUrl": "https://www.youtube.com/channel/UCJnYM0A1ec_yqU3vpNGWyAw",
+   "type": "artist"
   },
   {
    "id": "https://www.worldareggae.com/releases/videoclips/jah-jah-disciples-studio-session-azzizi-romeo-guiding-star-orchestra/",
@@ -729,6 +1367,50 @@
    "type": "news"
   },
   {
+   "id": "https://www.youtube.com/shorts/az6mX606TFo",
+   "title": "Too much dunceness, more reggae music now! #FromWehDay #RebelMusic",
+   "link": "https://www.youtube.com/shorts/az6mX606TFo",
+   "summary": "From Weh Day Track 2 from Kabaka Pyramid’s Rebel Music The Lyrics Tape Lyrical song defending the need for more reggae music in a time of banging and molly and dark energy in Jamaican music",
+   "image": "https://www.youtube.com/v/az6mX606TFo?version=3",
+   "date": "2026-11-01T17:58:31.000Z",
+   "source": "Kabaka Pyramid",
+   "sourceUrl": "https://www.youtube.com/channel/UCI4ftkrt4-lX__8PS5afdaQ",
+   "type": "artist"
+  },
+  {
+   "id": "https://www.youtube.com/watch?v=_qaw8vP06CQ",
+   "title": "Anthony B - How Do You Sleep - ( MR.GOLDEN $ MR.HOLNESS )",
+   "link": "https://www.youtube.com/watch?v=_qaw8vP06CQ",
+   "summary": "ℹ question to Mr President - Prime Minister’s - and all world leaders and governments! ??? How do you sleep when the rest of us crr! How ? #anthonyb #message #acoustic #jamaica",
+   "image": "https://www.youtube.com/v/_qaw8vP06CQ?version=3",
+   "date": "2026-11-01T04:05:16.000Z",
+   "source": "Anthony B",
+   "sourceUrl": "https://www.youtube.com/channel/UCc092qY41UneCEyt0MVLFjg",
+   "type": "artist"
+  },
+  {
+   "id": "https://www.youtube.com/watch?v=4FNOk-hoosU",
+   "title": "Gyptian - Bad Gyal Party (Official Lyric Video)",
+   "link": "https://www.youtube.com/watch?v=4FNOk-hoosU",
+   "summary": "Gyptian - Bad Gyal Party (Official Lyric Video) Scikron Entertainment / Yuo101 Music #SuratoRiddim #BadGyalParty",
+   "image": "https://www.youtube.com/v/4FNOk-hoosU?version=3",
+   "date": "2026-10-30T22:38:29.000Z",
+   "source": "Gyptian",
+   "sourceUrl": "https://www.youtube.com/channel/UCFEsiDV6G2OIlcTU-jA5BIA",
+   "type": "artist"
+  },
+  {
+   "id": "https://www.youtube.com/shorts/sc_F8lf2vtE",
+   "title": "GROUNDATION live",
+   "link": "https://www.youtube.com/shorts/sc_F8lf2vtE",
+   "summary": "Love carries on…✨ENERGY Live 2026 🇫🇷 #groundation",
+   "image": "https://www.youtube.com/v/sc_F8lf2vtE?version=3",
+   "date": "2026-10-30T18:00:10.000Z",
+   "source": "Groundation",
+   "sourceUrl": "https://www.youtube.com/channel/UCh13sXRfyUHCSzfi97KgkXQ",
+   "type": "artist"
+  },
+  {
    "id": "https://www.dailyreggae.com/news/the-mesmerizing-mike-love-has-released-his-music-is-the-cure-tour-dates",
    "title": "The mesmerizing Mike Love has released his “Music Is The Cure” Tour dates",
    "link": "https://www.dailyreggae.com/news/the-mesmerizing-mike-love-has-released-his-music-is-the-cure-tour-dates",
@@ -738,6 +1420,28 @@
    "source": "Daily Reggae",
    "sourceUrl": "https://dailyreggae.com",
    "type": "news"
+  },
+  {
+   "id": "https://www.youtube.com/shorts/WAsGDiJy8Wo",
+   "title": "I feel for love inna lovely way!!💕 #lilaike #newmusic #deluxealbum #treasureselflove",
+   "link": "https://www.youtube.com/shorts/WAsGDiJy8Wo",
+   "summary": "",
+   "image": "https://www.youtube.com/v/WAsGDiJy8Wo?version=3",
+   "date": "2026-10-25T18:07:25.000Z",
+   "source": "Lila Iké",
+   "sourceUrl": "https://www.youtube.com/channel/UCvRaWMU2MGNC5lO85sdf7eA",
+   "type": "artist"
+  },
+  {
+   "id": "https://www.youtube.com/shorts/vSwxebAXvq4",
+   "title": "Keep running this one up for me... more music loading!",
+   "link": "https://www.youtube.com/shorts/vSwxebAXvq4",
+   "summary": "",
+   "image": "https://www.youtube.com/v/vSwxebAXvq4?version=3",
+   "date": "2026-10-24T17:00:14.000Z",
+   "source": "Koffee",
+   "sourceUrl": "https://www.youtube.com/channel/UCUUNMri9GAoH2PiXCQJ6aWw",
+   "type": "artist"
   },
   {
    "id": "https://www.dailyreggae.com/news/tori-lattores-mi-nuh-short-a-love-is-a-vibe",
@@ -751,6 +1455,61 @@
    "type": "news"
   },
   {
+   "id": "https://www.youtube.com/shorts/EKFXfkL2vdM",
+   "title": "23. October 2026",
+   "link": "https://www.youtube.com/shorts/EKFXfkL2vdM",
+   "summary": "Interesting ( Move U Body ) Fitness challenge #anthonyb #dance #challenge #fitness #moveubody Follow Anthony-B: links. https://www.tiktok.com/@anthonybmusic?_r=1&_t=ZT-9AnYH5AZ4Fq…",
+   "image": "https://www.youtube.com/v/EKFXfkL2vdM?version=3",
+   "date": "2026-10-23T15:28:42.000Z",
+   "source": "Anthony B",
+   "sourceUrl": "https://www.youtube.com/channel/UCc092qY41UneCEyt0MVLFjg",
+   "type": "artist"
+  },
+  {
+   "id": "https://www.youtube.com/watch?v=JA0K6CYP9bI",
+   "title": "Lila Iké - Love In A Lovely Way (Zion I Kings Version) [Official Video]",
+   "link": "https://www.youtube.com/watch?v=JA0K6CYP9bI",
+   "summary": "Lila Iké - Love In A Lovely Way (Zion I Kings Version) [Official Video] https://ineffable.to/loveinalovelywayzionikings Produced by Zion I Kings In.Digg.Nation Collective & Wurl Iké Records under exclusive license to…",
+   "image": "https://www.youtube.com/v/JA0K6CYP9bI?version=3",
+   "date": "2026-10-23T14:00:09.000Z",
+   "source": "Lila Iké",
+   "sourceUrl": "https://www.youtube.com/channel/UCvRaWMU2MGNC5lO85sdf7eA",
+   "type": "artist"
+  },
+  {
+   "id": "https://www.youtube.com/watch?v=mLjiO8F_8mA",
+   "title": "Tarrus Riley - Red Flags (Official Video) Produced by YoungBlood Records",
+   "link": "https://www.youtube.com/watch?v=mLjiO8F_8mA",
+   "summary": "🚩 Tarrus Riley – Red Flags (Official Music Video) 🚩 Love can be complicated, but sometimes the signs are right in front of us. 🚩 Tarrus Riley delivers another powerful message through music with “Red Flags”…",
+   "image": "https://www.youtube.com/v/mLjiO8F_8mA?version=3",
+   "date": "2026-10-22T18:00:07.000Z",
+   "source": "Tarrus Riley",
+   "sourceUrl": "https://www.youtube.com/channel/UCS0hFRNPTRx7KRhQnxgml9Q",
+   "type": "artist"
+  },
+  {
+   "id": "https://www.youtube.com/shorts/kaiJ4KDGT0k",
+   "title": "It's your turn now, lemme see how you move #OVASO",
+   "link": "https://www.youtube.com/shorts/kaiJ4KDGT0k",
+   "summary": "",
+   "image": "https://www.youtube.com/v/kaiJ4KDGT0k?version=3",
+   "date": "2026-10-22T17:00:22.000Z",
+   "source": "Koffee",
+   "sourceUrl": "https://www.youtube.com/channel/UCUUNMri9GAoH2PiXCQJ6aWw",
+   "type": "artist"
+  },
+  {
+   "id": "https://www.youtube.com/watch?v=zDmYA1V96-w",
+   "title": "Yaadcore x Imeru Tafari - Choppa Dem Official Video",
+   "link": "https://www.youtube.com/watch?v=zDmYA1V96-w",
+   "summary": "“Choppa Dem” takes aim at the epidemic of youth violence in Jamaica, over a provocative sonic mixture of Nyabinghi percussion and digital trap beats from Yaadcore and co-producer Wadadah II. Rising Jamaican artist Imeru…",
+   "image": "https://www.youtube.com/v/zDmYA1V96-w?version=3",
+   "date": "2026-10-22T13:30:13.000Z",
+   "source": "Yaadcore",
+   "sourceUrl": "https://www.youtube.com/channel/UCWcHEDndoD9D3gKvyGWhAvQ",
+   "type": "artist"
+  },
+  {
    "id": "https://www.dailyreggae.com/news/song-of-the-week-let-dub-down-by-easy-star-all-stars-and-toots-the-maytals",
    "title": "Song of the Week: “Let Dub Down” by Easy Star All-Stars and Toots & The Maytals",
    "link": "https://www.dailyreggae.com/news/song-of-the-week-let-dub-down-by-easy-star-all-stars-and-toots-the-maytals",
@@ -760,6 +1519,17 @@
    "source": "Daily Reggae",
    "sourceUrl": "https://dailyreggae.com",
    "type": "news"
+  },
+  {
+   "id": "https://www.youtube.com/shorts/g0pugVirDj0",
+   "title": "JAH JAH GUIDE I THROUGH THE VALLEY ❤️🙏🏼",
+   "link": "https://www.youtube.com/shorts/g0pugVirDj0",
+   "summary": "Song : GROUNDATION Chant Album : A Light In Paris (2026) #groundation #alightinparis #groundationchant #rootsreggae #musicisthemosthigh",
+   "image": "https://www.youtube.com/v/g0pugVirDj0?version=3",
+   "date": "2026-10-18T15:30:27.000Z",
+   "source": "Groundation",
+   "sourceUrl": "https://www.youtube.com/channel/UCh13sXRfyUHCSzfi97KgkXQ",
+   "type": "artist"
   },
   {
    "id": "https://www.jamworld876.net/stories/ibrave-clearance/",
@@ -773,6 +1543,39 @@
    "type": "news"
   },
   {
+   "id": "https://www.youtube.com/shorts/agLEKKNRo8A",
+   "title": "LOVE over MONEY, MONEY over GUN",
+   "link": "https://www.youtube.com/shorts/agLEKKNRo8A",
+   "summary": "",
+   "image": "https://www.youtube.com/v/agLEKKNRo8A?version=3",
+   "date": "2026-10-17T12:39:26.000Z",
+   "source": "Protoje",
+   "sourceUrl": "https://www.youtube.com/channel/UCYZo7CbLJjjfEOqYwknzzow",
+   "type": "artist"
+  },
+  {
+   "id": "https://www.youtube.com/watch?v=eIcM3hRvLi8",
+   "title": "Sizzla - LIFE is the BEST THING (official audio)",
+   "link": "https://www.youtube.com/watch?v=eIcM3hRvLi8",
+   "summary": "\"LIFE is the BEST THING\" official audio performed by Sizzla Kalonji Produced by DJ Barkley ℗ 2026 Barkley Productions Purchase/Stream: https://zojak.link/sizzla_lifeisthebestthing #sizzla #lifeisthebestthing #reggae",
+   "image": "https://www.youtube.com/v/eIcM3hRvLi8?version=3",
+   "date": "2026-10-17T04:44:42.000Z",
+   "source": "Sizzla",
+   "sourceUrl": "https://www.youtube.com/channel/UCscEjt7KYx9a1in-OUMZOKw",
+   "type": "artist"
+  },
+  {
+   "id": "https://www.youtube.com/watch?v=SJNMv68whjU",
+   "title": "Anthony B - Good People (Official Audio) | Samantha's Riddim",
+   "link": "https://www.youtube.com/watch?v=SJNMv68whjU",
+   "summary": "Official Audio for \"GOOD PEOPLE\" by Anthony B from the #SamanthasRiddim Produced by: Quincy Din Records Download/Stream: https://Hapilos.lnk.to/SamanthasRiddim #AnthonyB #GoodPeople #QuincyDin",
+   "image": "https://www.youtube.com/v/SJNMv68whjU?version=3",
+   "date": "2026-10-16T16:00:39.000Z",
+   "source": "Anthony B",
+   "sourceUrl": "https://www.youtube.com/channel/UCc092qY41UneCEyt0MVLFjg",
+   "type": "artist"
+  },
+  {
    "id": "https://www.dailyreggae.com/news/free-up-space-in-your-heart-and-let-it-go-by-jamming-the-new-elementree",
    "title": "Free up space in your heart and “Let It Go” by jamming the new Elementree",
    "link": "https://www.dailyreggae.com/news/free-up-space-in-your-heart-and-let-it-go-by-jamming-the-new-elementree",
@@ -782,6 +1585,39 @@
    "source": "Daily Reggae",
    "sourceUrl": "https://dailyreggae.com",
    "type": "news"
+  },
+  {
+   "id": "https://www.youtube.com/watch?v=MdjQd6v_U6U",
+   "title": "I-Octane – God & I (Official Music Video) | Reggae & Dancehall",
+   "link": "https://www.youtube.com/watch?v=MdjQd6v_U6U",
+   "summary": "I-Octane – God & I (Official Music Video) Experience “God & I” by I-Octane, bringing together the sounds of reggae and dancehall. Watch the official music video and listen to the full album on Spotify. 🎧 Listen to the…",
+   "image": "https://www.youtube.com/v/MdjQd6v_U6U?version=3",
+   "date": "2026-10-14T12:45:36.000Z",
+   "source": "I-Octane",
+   "sourceUrl": "https://www.youtube.com/channel/UCtCOn-QM3qV5Akn_5dXM3Uw",
+   "type": "artist"
+  },
+  {
+   "id": "https://www.youtube.com/shorts/7ZDiC8Mwcyg",
+   "title": "dem can't test the original",
+   "link": "https://www.youtube.com/shorts/7ZDiC8Mwcyg",
+   "summary": "",
+   "image": "https://www.youtube.com/v/7ZDiC8Mwcyg?version=3",
+   "date": "2026-10-11T17:00:28.000Z",
+   "source": "Koffee",
+   "sourceUrl": "https://www.youtube.com/channel/UCUUNMri9GAoH2PiXCQJ6aWw",
+   "type": "artist"
+  },
+  {
+   "id": "https://www.youtube.com/shorts/pgV5gGOfxok",
+   "title": "God & I video is coming 10.14.26 #ioctane #reggae #reggae2026 #fyp",
+   "link": "https://www.youtube.com/shorts/pgV5gGOfxok",
+   "summary": "",
+   "image": "https://www.youtube.com/v/pgV5gGOfxok?version=3",
+   "date": "2026-10-11T00:25:48.000Z",
+   "source": "I-Octane",
+   "sourceUrl": "https://www.youtube.com/channel/UCtCOn-QM3qV5Akn_5dXM3Uw",
+   "type": "artist"
   }
  ]
 }
