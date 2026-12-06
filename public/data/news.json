@@ -1,8 +1,6 @@
 {
- "updated": "2026-12-06T20:08:07.234Z",
- "failed": [
-  "Dancehallarena"
- ],
+ "updated": "2026-12-06T22:53:38.246Z",
+ "failed": [],
  "items": [
   {
    "id": "https://www.dancehallmag.com/2026/12/06/news/man-de-yah-fi-a-reason-shokryme-describes-near-death-experience-at-the-hands-of-the-security-forces-and-the-beauty-of-second-chances.html",
@@ -236,6 +234,17 @@
    "type": "news"
   },
   {
+   "id": "http://jamaica-gleaner.com/article/news/20261205/shot-crown-confident-reggae-girlz-ready-tackle-canada-hunt-first-concacaf",
+   "title": "SHOT AT CROWN - Confident Reggae Girlz ready to tackle Canada in hunt for first Concacaf title",
+   "link": "http://jamaica-gleaner.com/article/news/20261205/shot-crown-confident-reggae-girlz-ready-tackle-canada-hunt-first-concacaf",
+   "summary": "Ninety minutes and a powerhouse Canadian team stand between Jamaica’s Reggae Girlz and their first-ever Concacaf W Championship title today. Having already rewritten the nation’s football history with a statement 3-0…",
+   "image": "",
+   "date": "2026-12-05T06:06:33.000Z",
+   "source": "Jamaica Gleaner",
+   "sourceUrl": "https://jamaica-gleaner.com",
+   "type": "news"
+  },
+  {
    "id": "https://thepier.org/stick-figure-in-the-studio-working-on-eighth-album/?utm_source=rss&utm_medium=rss&utm_campaign=stick-figure-in-the-studio-working-on-eighth-album",
    "title": "Stick Figure In The Studio Working on Eighth Album",
    "link": "https://thepier.org/stick-figure-in-the-studio-working-on-eighth-album/?utm_source=rss&utm_medium=rss&utm_campaign=stick-figure-in-the-studio-working-on-eighth-album",
@@ -288,6 +297,17 @@
    "date": "2026-12-02T21:59:46.000Z",
    "source": "Jamaica Observer",
    "sourceUrl": "https://www.jamaicaobserver.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.worldareggae.com/releases/videoclips/find-a-way-janeel-mills-music-video/",
+   "title": "Find A Way – Janeel Mills (Music Video)",
+   "link": "https://www.worldareggae.com/releases/videoclips/find-a-way-janeel-mills-music-video/",
+   "summary": "One of Jamaica’s strongest current female voices, Janeel Mills delivers an uplifting reggae song of hope, faith, resilience and perseverance with “Find A Way”, reminding listeners that no matter how difficult life…",
+   "image": "",
+   "date": "2026-12-02T17:48:28.000Z",
+   "source": "World A Reggae",
+   "sourceUrl": "https://worldareggae.com",
    "type": "news"
   },
   {
@@ -409,6 +429,50 @@
    "date": "2026-11-24T15:03:13.000Z",
    "source": "The Pier",
    "sourceUrl": "https://thepier.org",
+   "type": "news"
+  },
+  {
+   "id": "https://www.worldareggae.com/releases/videoclips/house-of-dread-dahvid-slur-music-video/",
+   "title": "House Of Dread – Dahvid Slur (Music Video)",
+   "link": "https://www.worldareggae.com/releases/videoclips/house-of-dread-dahvid-slur-music-video/",
+   "summary": "One of the current more authentic roots artists in our humble opinion, Dahvid Slur of Trench Towns New Age Rockaz just dropped another incredible roots tune with “House of Dread, the first Single from his already highly…",
+   "image": "",
+   "date": "2026-11-24T05:38:26.000Z",
+   "source": "World A Reggae",
+   "sourceUrl": "https://worldareggae.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.worldareggae.com/releases/videoclips/my-chalice-roe-summerz-music-video/",
+   "title": "My Chalice – Roe Summerz (Music Video)",
+   "link": "https://www.worldareggae.com/releases/videoclips/my-chalice-roe-summerz-music-video/",
+   "summary": "Roe Summerz presents his official music video for My Chalice, produced by Adaba Entertainment and released through Camp Habitat Records. The video was directed and produced by KINGDIGG (a moniker used by Protoje), shot…",
+   "image": "",
+   "date": "2026-11-24T05:30:06.000Z",
+   "source": "World A Reggae",
+   "sourceUrl": "https://worldareggae.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.worldareggae.com/releases/videoclips/mari-matrimony-yaadcore-visualizer/",
+   "title": "Mari Matrimony – Yaadcore (Visualizer)",
+   "link": "https://www.worldareggae.com/releases/videoclips/mari-matrimony-yaadcore-visualizer/",
+   "summary": "Almost creating his own genre, Herb connoisseur Yaadcore once again shares his love for the sacred herb on the Tangie Riddim, released to celebrate 420. Yaadcore always creates that perfect dubby, woozy vibe to sit…",
+   "image": "",
+   "date": "2026-11-24T05:19:51.000Z",
+   "source": "World A Reggae",
+   "sourceUrl": "https://worldareggae.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.worldareggae.com/releases/new-albums/jah-lil-releases-solid-12-track-in-the-present-album/",
+   "title": "Jah Lil releases solid 12-track ‘In The Present’ album.",
+   "link": "https://www.worldareggae.com/releases/new-albums/jah-lil-releases-solid-12-track-in-the-present-album/",
+   "summary": "Ever since his first live performance in the Netherlands during Duane Stephenson’s Exile to Dreadites European Tour, and with songs like One Wrong One Right (2017), Jah Lil has impressed World A Reggae with his own…",
+   "image": "",
+   "date": "2026-11-24T05:07:38.000Z",
+   "source": "World A Reggae",
+   "sourceUrl": "https://worldareggae.com",
    "type": "news"
   },
   {
@@ -577,6 +641,39 @@
    "type": "news"
   },
   {
+   "id": "https://www.worldareggae.com/releases/new-albums/miriam-simone-releases-seven-track-ep-rise-up/",
+   "title": "Miriam Simone releases seven-track EP Rise Up",
+   "link": "https://www.worldareggae.com/releases/new-albums/miriam-simone-releases-seven-track-ep-rise-up/",
+   "summary": "Surnamese/Dutch artist Miriam Simone released her seven-track EP Rise Up on October 23, 2026. Produced by Sound System Club Ltd. and distributed by VPAL Music, the EP consists of a mix of roots reggae and dub, with…",
+   "image": "",
+   "date": "2026-11-11T14:54:47.000Z",
+   "source": "World A Reggae",
+   "sourceUrl": "https://worldareggae.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.worldareggae.com/releases/videoclips/psalm-35-jalifa-music-video/",
+   "title": "Psalm 35 – Jalifa (Music Video)",
+   "link": "https://www.worldareggae.com/releases/videoclips/psalm-35-jalifa-music-video/",
+   "summary": "Militancy and Rasta Livity in its purest form, Jalifa releases her latest work called “Psalm 35” on House of David Records & Izreal Records. The song is mixed & mastered By Tesla Rein1 and recorded at Kin Sound Studio…",
+   "image": "",
+   "date": "2026-11-11T14:46:08.000Z",
+   "source": "World A Reggae",
+   "sourceUrl": "https://worldareggae.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.worldareggae.com/releases/videoclips/kingston-city-dalwayne-ft-rik-jam-visualizer/",
+   "title": "Kingston City – Dalwayne ft. Rik Jam (Visualizer)",
+   "link": "https://www.worldareggae.com/releases/videoclips/kingston-city-dalwayne-ft-rik-jam-visualizer/",
+   "summary": "We can only applaud this new track by Dalwayne ft. Rik Jam, called “Kingston City”. The next generation of Roots Reggae artists are waiting to be booked and to perform all over the globe. This track is produced & mixed…",
+   "image": "",
+   "date": "2026-11-11T14:36:17.000Z",
+   "source": "World A Reggae",
+   "sourceUrl": "https://worldareggae.com",
+   "type": "news"
+  },
+  {
    "id": "https://reggaefestivalguide.com/jamaica-music-countdown-by-richard-richie-b-burgess-0-nov-6-12-2026/",
    "title": "JAMAICA MUSIC COUNTDOWN – By Richard ‘Richie B’ Burgess – Nov 6 – 12, 2026",
    "link": "https://reggaefestivalguide.com/jamaica-music-countdown-by-richard-richie-b-burgess-0-nov-6-12-2026/",
@@ -585,6 +682,28 @@
    "date": "2026-11-07T23:14:22.000Z",
    "source": "Reggae Festival Guide",
    "sourceUrl": "https://reggaefestivalguide.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.worldareggae.com/releases/videoclips/right-now-mojo-morgan-music-video/",
+   "title": "Right Now – Mojo Morgan (Music Video)",
+   "link": "https://www.worldareggae.com/releases/videoclips/right-now-mojo-morgan-music-video/",
+   "summary": "Morgan Heritage’s Mojo Morgan delivers a strong message with his latest release, Right Now. Inspired by students and young people around the world peacefully standing up for their rights, this dancehall track calls for…",
+   "image": "",
+   "date": "2026-11-07T05:25:48.000Z",
+   "source": "World A Reggae",
+   "sourceUrl": "https://worldareggae.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.worldareggae.com/releases/videoclips/jah-jah-disciples-studio-session-azzizi-romeo-guiding-star-orchestra/",
+   "title": "Jah Jah Disciples Studio Session – Azzizi Romeo & Guiding Star Orchestra",
+   "link": "https://www.worldareggae.com/releases/videoclips/jah-jah-disciples-studio-session-azzizi-romeo-guiding-star-orchestra/",
+   "summary": "Azizzi Romeo‘s “Jah Jah Disciples” was recorded on the last day of his Scandinavian promo tour for the ‘Signs Of The Time‘ LP. It was the first time Guiding Star Orchestra and Azizzi had ever been in the studio…",
+   "image": "",
+   "date": "2026-11-05T18:00:00.000Z",
+   "source": "World A Reggae",
+   "sourceUrl": "https://worldareggae.com",
    "type": "news"
   },
   {
@@ -640,6 +759,17 @@
    "date": "2026-10-20T16:48:23.000Z",
    "source": "Daily Reggae",
    "sourceUrl": "https://dailyreggae.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.jamworld876.net/stories/ibrave-clearance/",
+   "title": "IBrave – Clearance",
+   "link": "https://www.jamworld876.net/stories/ibrave-clearance/",
+   "summary": "Welcome to the world of Reggae and the movement. Today we are looking at an empress who is living her songs via her daily habits and rituals. Her name is Kisha Lattery better known as IBrave. She is a philanthropist, a…",
+   "image": "",
+   "date": "2026-10-17T15:24:20.000Z",
+   "source": "Jamworld876",
+   "sourceUrl": "https://jamworld876.net",
    "type": "news"
   },
   {
