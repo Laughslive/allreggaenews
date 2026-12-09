@@ -11,6 +11,10 @@ Spotify Wrapped season has arrived, and while the global headlines belong to Bad
 
 No Jamaican artist reaches more listeners on Spotify than **Sean Paul**. In June he was ranked No. 34 on Spotify's worldwide list of artists by monthly listeners, and he was the only Jamaican artist anywhere in the global top 100. Earlier this year he pushed past 59 million monthly listeners, putting him ahead of a long list of pop and hip-hop stars, and his catalogue is closing in on 17 billion career streams on the platform.
 
+**Sean Paul and Amanda Reifer, "No One"**
+
+https://www.youtube.com/watch?v=wwg8V4zhKpw
+
 The classics keep doing serious numbers too. **Bob Marley & The Wailers** and **Shaggy** remain among the most-listened-to reggae acts on Spotify, with songs like "Could You Be Loved" and "It Wasn't Me" still finding new listeners decades after release.
 
 ## Jamaica's own Wrapped: dancehall takes eight of the top ten
@@ -32,6 +36,10 @@ Inside Jamaica, local music dominated. **Drake** was the island's most-streamed 
 
 **Skippa** finished as the most-streamed Jamaican artist in Jamaica, a huge statement year for one of dancehall's most talked-about young names. **Vybz Kartel** and **Masicka** continue to show how deep their fan bases run, and **Malie Donn** rode the "Van Cleef" wave all the way into the top five.
 
+**Skippa, DJ Mac and Crashdummy, "Money Walk"**
+
+https://www.youtube.com/watch?v=X9jhtyx3yYw
+
 ## The songs Jamaica played most
 
 The No. 1 song in Jamaica this year didn't come from Kingston at all. Trinidad's **Medz Boss** took the top spot with "Just Do It," a reminder of how closely connected the Caribbean scene has become.
@@ -51,9 +59,17 @@ The No. 1 song in Jamaica this year didn't come from Kingston at all. Trinidad's
 
 Malie Donn is the only artist with two songs in the top three, both versions of "Van Cleef."
 
+**Malie Donn, "Van Cleef"**
+
+https://www.youtube.com/watch?v=XsGS0d2xLXA
+
 ## Shenseea makes it eight in a row
 
 **Shenseea** was named the most-streamed Jamaican female artist on Spotify for the eighth straight year, holding more than 10 million monthly listeners throughout 2026. Her catalogue has now passed 1.6 billion streams, and her 2018 breakout "Shen Yeng Anthem" finally crossed 100 million streams this year, her first solo song to reach that mark.
+
+**Shenseea, "ShenYeng Anthem"**
+
+https://www.youtube.com/watch?v=l94vCs0vtbE
 
 ## The bottom line
 
