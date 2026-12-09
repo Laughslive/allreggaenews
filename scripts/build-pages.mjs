@@ -85,14 +85,14 @@ ${image ? `<meta property="og:image" content="${esc(image)}">\n` : ""}<meta name
 <link rel="stylesheet" href="/site.css?v=2">
 </head>
 <body>
-<nav class="toplinks" aria-label="Site"><div class="wrap"><a href="/">News</a><a href="/stories/">Stories</a><a href="/about">About</a><a href="/contact">Contact</a></div></nav>
+<nav class="toplinks" aria-label="Site"><div class="wrap"><a href="/">News</a><a href="/stories/">Stories</a><a href="/about">About</a><a href="/contact">Contact</a><a href="https://www.instagram.com/allreggaenews/" target="_blank" rel="noopener">Instagram</a></div></nav>
 <header class="mast mini"><div class="wrap"><img class="lion" src="/lion.svg" alt="" width="132" height="107"><a class="logo" href="/" aria-label="All Reggae News, home"><span class="a">All</span> <span class="r">Reggae</span> <span class="n">News</span></a></div></header>
 <main class="wrap page">
 ${body}
 </main>
 <footer><div class="wrap">
 <strong>All Reggae News</strong>
-<span><a href="/stories/">Stories</a> · <a href="/about">About</a> · <a href="/contact">Contact</a> · <a href="/privacy">Privacy policy</a></span>
+<span><a href="/stories/">Stories</a> · <a href="/about">About</a> · <a href="/contact">Contact</a> · <a href="/privacy">Privacy policy</a> · <a href="https://www.instagram.com/allreggaenews/" target="_blank" rel="noopener">Instagram</a></span>
 </div></footer>
 </body>
 </html>
