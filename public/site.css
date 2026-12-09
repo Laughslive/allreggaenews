@@ -18,7 +18,8 @@ img { max-width: 100%; display: block; }
 .toplinks a:hover { color: var(--yellow); }
 
 .mast { background: var(--black); border-bottom: 6px solid var(--yellow); box-shadow: 0 6px 0 var(--green), 0 12px 0 var(--red); margin-bottom: 12px; }
-.mast.mini .wrap { padding-top: 18px; padding-bottom: 14px; }
+.mast.mini .wrap { padding-top: 18px; padding-bottom: 14px; display: flex; align-items: center; gap: 14px; }
+.mast.mini .lion { height: clamp(44px, 7vw, 64px); width: auto; display: block; }
 .mast.mini .logo { font: 400 clamp(28px, 5vw, 46px)/1 var(--display); text-decoration: none; letter-spacing: -.01em; }
 .logo .a { color: var(--yellow); } .logo .r { color: var(--green); } .logo .n { color: var(--red); }
 
