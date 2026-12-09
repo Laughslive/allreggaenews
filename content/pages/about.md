@@ -7,7 +7,7 @@ All Reggae News is a home for reggae and dancehall news. Instead of checking a d
 
 ## What you'll find here
 
-- **Headlines from across the web.** We gather the newest stories from reggae and dancehall news sites and magazines. Each headline links straight to the publisher that reported it, so you always read the full story on their site.
+- **Headlines from across the web.** We gather the newest stories from reggae and dancehall news sites and magazines.
 - **Our own stories.** In our [Stories](/stories/) section we publish original pieces: artist spotlights, new music, show recaps and interviews.
 
 ## How headlines are chosen
