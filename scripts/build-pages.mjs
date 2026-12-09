@@ -82,7 +82,7 @@ ${image ? `<meta property="og:image" content="${esc(image)}">\n` : ""}<meta name
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Archivo:wght@400;600;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/site.css">
+<link rel="stylesheet" href="/site.css?v=2">
 </head>
 <body>
 <nav class="toplinks" aria-label="Site"><div class="wrap"><a href="/">News</a><a href="/stories/">Stories</a><a href="/about">About</a><a href="/contact">Contact</a></div></nav>
