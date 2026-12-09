@@ -3,7 +3,10 @@ title: Buju, Chronixx, Protoje, Runkus, Shaggy and Ziggy: Meet the 2027 Best Reg
 date: 2026-12-08
 summary: Six albums, six Jamaican acts and a rare expanded field. Here is everything you need to know about the race for Best Reggae Album at the 69th Grammy Awards.
 author: Michael Lee
+image: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/P_A_Deepak-In_The_Mix-2_Grammys_2.jpg/1280px-P_A_Deepak-In_The_Mix-2_Grammys_2.jpg
 ---
+
+*Photo: Padeepak, public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:P_A_Deepak-In_The_Mix-2_Grammys_2.jpg)*
 
 The race for reggae's biggest trophy is officially on. When the Recording Academy revealed the nominees for the 69th Grammy Awards on November 16, the Best Reggae Album category came with a twist: six nominees instead of the usual five, and every one of them from Jamaica.
 
@@ -15,6 +18,32 @@ The race for reggae's biggest trophy is officially on. When the Recording Academ
 - **Runkus**, *Supernova*
 - **Shaggy**, *Lottery*
 - **Ziggy Marley**, *Brightside*
+
+## Watch the nominees
+
+**Buju Banton, "Butterflies"**
+
+https://www.youtube.com/watch?v=nAQnYCziZ9w
+
+**Chronixx, "Resilient" (from Exile)**
+
+https://www.youtube.com/watch?v=8u-Tt2XZIwk
+
+**Protoje, "In Your Corner"**
+
+https://www.youtube.com/watch?v=WvBKKvfDvZg
+
+**Runkus, "Sure As The Sun" (Supernova Sessions)**
+
+https://www.youtube.com/watch?v=B5G8HGTij5U
+
+**Shaggy featuring Jeremih, "Lottery"**
+
+https://www.youtube.com/watch?v=WOQvhMUI9Vg
+
+**Ziggy Marley, "Brightside" (live)**
+
+https://www.youtube.com/watch?v=1WFf0xO3PHk
 
 ## Veterans with history on their side
 
