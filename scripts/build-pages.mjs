@@ -86,7 +86,7 @@ ${image ? `<meta property="og:image" content="${esc(image)}">\n` : ""}<meta name
 </head>
 <body>
 <nav class="toplinks" aria-label="Site"><div class="wrap"><a href="/">News</a><a href="/stories/">Stories</a><a href="/about">About</a><a href="/contact">Contact</a></div></nav>
-<header class="mast mini"><div class="wrap"><a class="logo" href="/" aria-label="All Reggae News, home"><span class="a">All</span> <span class="r">Reggae</span> <span class="n">News</span></a></div></header>
+<header class="mast mini"><div class="wrap"><img class="lion" src="/lion.svg" alt="" width="132" height="107"><a class="logo" href="/" aria-label="All Reggae News, home"><span class="a">All</span> <span class="r">Reggae</span> <span class="n">News</span></a></div></header>
 <main class="wrap page">
 ${body}
 </main>
