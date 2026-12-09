@@ -46,4 +46,4 @@ If we change this policy, we'll update the date at the top of this page.
 
 ## Contact
 
-Questions about this policy? Email [hello@allreggaenews.com](mailto:hello@allreggaenews.com).
+Questions about this policy? Email [Allreggaenews@protonmail.com](mailto:Allreggaenews@protonmail.com).
