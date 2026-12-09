@@ -3,7 +3,7 @@ title: Contact
 description: Contact All Reggae News about news tips, new music, events, corrections or advertising.
 ---
 
-The quickest way to reach us is by email: [hello@allreggaenews.com](mailto:hello@allreggaenews.com)
+The quickest way to reach us is by email: [Allreggaenews@protonmail.com](mailto:Allreggaenews@protonmail.com)
 
 ## We'd like to hear about
 
