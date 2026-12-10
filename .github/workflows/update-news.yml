@@ -1,9 +1,8 @@
 name: Update reggae news
 
 on:
-  schedule:
-    # every 2 hours (keeps Cloudflare Pages under its free 500 builds/month)
-    - cron: "17 */2 * * *"
+  # Timing now comes from the Cloudflare worker "allreggaenews-timer" (every 2 hours),
+  # which starts this job through workflow_dispatch. GitHub's own schedule skipped runs.
   push:
     branches: [main]
     paths: ["content/**", "scripts/build-pages.mjs"]
