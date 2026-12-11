@@ -1,8 +1,6 @@
 {
- "updated": "2026-12-11T01:38:40.356Z",
- "failed": [
-  "Jamaica Observer"
- ],
+ "updated": "2026-12-11T02:47:49.633Z",
+ "failed": [],
  "items": [
   {
    "id": "https://thepier.org/sublime-crowned-the-no-1-most-played-artist-at-alternative-radio-in-2026/?utm_source=rss&utm_medium=rss&utm_campaign=sublime-crowned-the-no-1-most-played-artist-at-alternative-radio-in-2026",
@@ -13,6 +11,17 @@
    "date": "2026-12-10T22:35:32.000Z",
    "source": "The Pier",
    "sourceUrl": "https://thepier.org",
+   "type": "news"
+  },
+  {
+   "id": "https://www.jamaicaobserver.com/2026/12/10/reggaes-road-africa-maxine-stowe-looks-towards-shashamane/",
+   "title": "Reggae’s road to Africa: Maxine Stowe looks towards Shashamane",
+   "link": "https://www.jamaicaobserver.com/2026/12/10/reggaes-road-africa-maxine-stowe-looks-towards-shashamane/",
+   "summary": "",
+   "image": "https://www.jamaicaobserver.com/jamaicaobserver/news/wp-content/uploads/sites/4/2026/12/PHOTO-2026-12-09-22-26-29-768x1024.jpg",
+   "date": "2026-12-10T22:14:02.000Z",
+   "source": "Jamaica Observer",
+   "sourceUrl": "https://www.jamaicaobserver.com",
    "type": "news"
   },
   {
@@ -272,7 +281,7 @@
    "id": "https://www.jamaicaobserver.com/2026/12/10/new-york-reggae-standout-hyman-jah-life-wright-passes/",
    "title": "New York reggae standout Hyman ‘Jah Life’ Wright passes",
    "link": "https://www.jamaicaobserver.com/2026/12/10/new-york-reggae-standout-hyman-jah-life-wright-passes/",
-   "summary": "",
+   "summary": "New York reggae standout Hyman ‘Jah Life’ Wright passes",
    "image": "https://www.jamaicaobserver.com/jamaicaobserver/news/wp-content/uploads/sites/4/2026/12/110d3e472e17259243f3e3d8f91493dd.jpg",
    "date": "2026-12-10T05:00:00.000Z",
    "source": "Jamaica Observer",
@@ -591,7 +600,7 @@
    "id": "https://www.jamaicaobserver.com/2026/12/09/record-store-day-releases-dominate-billboard-reggae-albums-chart/",
    "title": "Record Store Day releases dominate Billboard Reggae Albums chart",
    "link": "https://www.jamaicaobserver.com/2026/12/09/record-store-day-releases-dominate-billboard-reggae-albums-chart/",
-   "summary": "",
+   "summary": "Record Store Day releases dominate Billboard Reggae Albums chart",
    "image": "https://www.jamaicaobserver.com/jamaicaobserver/news/wp-content/uploads/sites/4/2026/12/0395510222d04bffd18fba8f88c7b1f7-1024x683.jpg",
    "date": "2026-12-09T05:00:00.000Z",
    "source": "Jamaica Observer",
