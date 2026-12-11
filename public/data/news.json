@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T14:47:52.022Z",
+ "updated": "2026-12-11T16:47:50.675Z",
  "failed": [],
  "items": [
   {
@@ -231,6 +231,17 @@
    "date": "2026-12-11T13:15:00.000Z",
    "source": "DancehallMag",
    "sourceUrl": "https://www.dancehallmag.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.jamaicaobserver.com/2026/12/11/kranium-kkrytical-take-dancehall-streets-queens/",
+   "title": "Kranium, Kkrytical take dancehall to the streets of Queens",
+   "link": "https://www.jamaicaobserver.com/2026/12/11/kranium-kkrytical-take-dancehall-streets-queens/",
+   "summary": "",
+   "image": "https://www.jamaicaobserver.com/jamaicaobserver/news/wp-content/uploads/sites/4/2026/12/image_1-217-1024x752.jpg",
+   "date": "2026-12-11T05:02:21.000Z",
+   "source": "Jamaica Observer",
+   "sourceUrl": "https://www.jamaicaobserver.com",
    "type": "news"
   },
   {
