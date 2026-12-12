@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-12T18:47:50.682Z",
- "failed": [],
+ "updated": "2026-12-12T22:47:57.518Z",
+ "failed": [
+  "World A Reggae"
+ ],
  "items": [
+  {
+   "id": "https://www.dancehallmag.com/2026/12/12/news/mission-accomplished-one-night-in-kingston-now-at-2-on-us-itunes-reggae-albums-chart.html",
+   "title": "Mission Accomplished: ‘One Night in Kingston’ now at #2 on US itunes Reggae albums chart",
+   "link": "https://www.dancehallmag.com/2026/12/12/news/mission-accomplished-one-night-in-kingston-now-at-2-on-us-itunes-reggae-albums-chart.html",
+   "summary": "Mission accomplished — at least for the opening weekend. International recording artiste Wyclef Jean and Jamaican producer Tom “1Panic” Jones have secured a chart-topping start for One Night in Kingston – Quantum Leap…",
+   "image": "https://www.dancehallmag.com/wp-content/uploads/2026/12/download-1.jpg",
+   "date": "2026-12-12T21:12:23.000Z",
+   "source": "DancehallMag",
+   "sourceUrl": "https://www.dancehallmag.com",
+   "type": "news"
+  },
   {
    "id": "https://www.jamaicaobserver.com/2026/12/12/uk-dancehall-act-nuban-in-jamaica-to-push-lowe-we-on-tight-tight-riddim/",
    "title": "UK dancehall act Nubian in Jamaica to push ‘Lowe We’ on ‘Tight Tight’ Riddim",
