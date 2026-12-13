@@ -1,6 +1,8 @@
 {
- "updated": "2026-12-13T00:47:49.597Z",
- "failed": [],
+ "updated": "2026-12-13T12:47:53.538Z",
+ "failed": [
+  "DancehallMag"
+ ],
  "items": [
   {
    "id": "https://www.youtube.com/watch?v=Wh5s67wxUUw",
@@ -3444,17 +3446,6 @@
    "source": "Daily Reggae",
    "sourceUrl": "https://dailyreggae.com",
    "type": "news"
-  },
-  {
-   "id": "https://www.youtube.com/watch?v=MdjQd6v_U6U",
-   "title": "I-Octane – God & I (Official Music Video) | Reggae & Dancehall",
-   "link": "https://www.youtube.com/watch?v=MdjQd6v_U6U",
-   "summary": "I-Octane – God & I (Official Music Video) Experience “God & I” by I-Octane, bringing together the sounds of reggae and dancehall. Watch the official music video and listen to the full album on Spotify. 🎧 Listen to the…",
-   "image": "https://i2.ytimg.com/vi/MdjQd6v_U6U/hqdefault.jpg",
-   "date": "2026-10-14T12:45:36.000Z",
-   "source": "I-Octane",
-   "sourceUrl": "https://www.youtube.com/channel/UCtCOn-QM3qV5Akn_5dXM3Uw",
-   "type": "artist"
   }
  ]
 }
