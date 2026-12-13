@@ -6,7 +6,7 @@ author: Michael Lee
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Painted_house_in_downtown_Kingston%2C_Jamaica._%2833032978752%29.jpg/1280px-Painted_house_in_downtown_Kingston%2C_Jamaica._%2833032978752%29.jpg
 ---
 
-*A painted shopfront in downtown Kingston. Photo: Ralf Steinberger, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Painted_house_in_downtown_Kingston,_Jamaica._(33032978752).jpg)*
+*A painted shopfront in downtown Kingston. Photo: Ralf Steinberger, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Painted_house_in_downtown_Kingston,_Jamaica._%2833032978752%29.jpg)*
 
 Wyclef Jean has spent three decades borrowing from reggae. Now he has made a reggae album of his own, and it's off to a strong start.
 
