@@ -1,7 +1,29 @@
 {
- "updated": "2026-12-13T14:47:51.648Z",
+ "updated": "2026-12-13T16:47:48.865Z",
  "failed": [],
  "items": [
+  {
+   "id": "https://www.dailyreggae.com/news/song-of-the-week-the-ground-by-the-skints",
+   "title": "Song of the Week: “The Ground” by The Skints",
+   "link": "https://www.dailyreggae.com/news/song-of-the-week-the-ground-by-the-skints",
+   "summary": "The Daily Reggae Song of the Week is “The Ground” by The Skints. Close your eyes and take in this gorgeous track that’s like floating through a dream. The song comes ahead of the band’s new album, “Sour Tooth” and I’m…",
+   "image": "https://images.squarespace-cdn.com/content/v1/5f9dc79dad6f4468ae52de14/1797174556317-AYPYIRNV7SYAIKT4AZM4/IMG_1934.JPG?format=1500w",
+   "date": "2026-12-13T15:12:19.000Z",
+   "source": "Daily Reggae",
+   "sourceUrl": "https://dailyreggae.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.worldareggae.com/releases/new-albums/isha-bel-releases-10-track-rockfort-heart-album/",
+   "title": "Isha Bel releases 10-track “Rockfort Heart” album",
+   "link": "https://www.worldareggae.com/releases/new-albums/isha-bel-releases-10-track-rockfort-heart-album/",
+   "summary": "What a joy it is to hear the brand-new album from Natalie “Isha Bel” Walsh, a singer from East Kingston, Jamaica, whom World A Reggae has been following for quite some time. Over the years, Isha has also supported and…",
+   "image": "",
+   "date": "2026-12-13T14:53:03.000Z",
+   "source": "World A Reggae",
+   "sourceUrl": "https://worldareggae.com",
+   "type": "news"
+  },
   {
    "id": "https://www.worldareggae.com/releases/videoclips/black-foundation-richie-spice-no-better-riddim/",
    "title": "Black Foundation – Richie Spice (No Better Riddim)",
@@ -286,6 +308,17 @@
    "date": "2026-12-12T21:12:23.000Z",
    "source": "DancehallMag",
    "sourceUrl": "https://www.dancehallmag.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.worldareggae.com/releases/videoclips/victory-wesley-benjamin-music-video/",
+   "title": "Victory – Wesley Benjamin (Music Video)",
+   "link": "https://www.worldareggae.com/releases/videoclips/victory-wesley-benjamin-music-video/",
+   "summary": "Straight after his stellar performance in his homeland, Sierra Leone, at the One Nation Reggae Festival, Wesley Benjamin drops his new video for Victory. The single is produced by Kris Kemist (Reality Shock Records) &…",
+   "image": "",
+   "date": "2026-12-12T16:33:00.000Z",
+   "source": "World A Reggae",
+   "sourceUrl": "https://worldareggae.com",
    "type": "news"
   },
   {
