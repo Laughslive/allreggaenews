@@ -1,8 +1,6 @@
 {
- "updated": "2026-12-16T04:47:51.847Z",
- "failed": [
-  "Jamaica Observer"
- ],
+ "updated": "2026-12-16T12:47:54.198Z",
+ "failed": [],
  "items": [
   {
    "id": "https://www.youtube.com/shorts/1la-9YFmlU8",
@@ -4205,17 +4203,6 @@
    "source": "Jamworld876",
    "sourceUrl": "https://jamworld876.net",
    "type": "news"
-  },
-  {
-   "id": "https://www.youtube.com/shorts/agLEKKNRo8A",
-   "title": "LOVE over MONEY, MONEY over GUN",
-   "link": "https://www.youtube.com/shorts/agLEKKNRo8A",
-   "summary": "",
-   "image": "https://i2.ytimg.com/vi/agLEKKNRo8A/hqdefault.jpg",
-   "date": "2026-10-17T12:39:26.000Z",
-   "source": "Protoje",
-   "sourceUrl": "https://www.youtube.com/channel/UCYZo7CbLJjjfEOqYwknzzow",
-   "type": "artist"
   }
  ]
 }
