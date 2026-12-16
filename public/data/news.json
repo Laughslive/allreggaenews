@@ -1,6 +1,8 @@
 {
- "updated": "2026-12-16T02:47:55.262Z",
- "failed": [],
+ "updated": "2026-12-16T04:47:51.847Z",
+ "failed": [
+  "Jamaica Observer"
+ ],
  "items": [
   {
    "id": "https://www.youtube.com/shorts/1la-9YFmlU8",
@@ -4213,17 +4215,6 @@
    "date": "2026-10-17T12:39:26.000Z",
    "source": "Protoje",
    "sourceUrl": "https://www.youtube.com/channel/UCYZo7CbLJjjfEOqYwknzzow",
-   "type": "artist"
-  },
-  {
-   "id": "https://www.youtube.com/watch?v=eIcM3hRvLi8",
-   "title": "Sizzla - LIFE is the BEST THING (official audio)",
-   "link": "https://www.youtube.com/watch?v=eIcM3hRvLi8",
-   "summary": "\"LIFE is the BEST THING\" official audio performed by Sizzla Kalonji Produced by DJ Barkley ℗ 2026 Barkley Productions Purchase/Stream: https://zojak.link/sizzla_lifeisthebestthing #sizzla #lifeisthebestthing #reggae",
-   "image": "https://i2.ytimg.com/vi/eIcM3hRvLi8/hqdefault.jpg",
-   "date": "2026-10-17T04:44:42.000Z",
-   "source": "Sizzla",
-   "sourceUrl": "https://www.youtube.com/channel/UCscEjt7KYx9a1in-OUMZOKw",
    "type": "artist"
   }
  ]
