@@ -1,7 +1,18 @@
 {
- "updated": "2026-12-17T16:47:53.023Z",
+ "updated": "2026-12-17T20:47:54.514Z",
  "failed": [],
  "items": [
+  {
+   "id": "https://www.youtube.com/watch?v=MTVqlmvUp9E",
+   "title": "SOJA - Whisper (ft. Iration)",
+   "link": "https://www.youtube.com/watch?v=MTVqlmvUp9E",
+   "summary": "“Whisper” featuring Iration is from SOJA’s new album ‘Without Surrender.’ Vinyl, CD and digital formats available now via ATO Records: https://ffm.to/withoutsurrender FOLLOW SOJA: Instagram…",
+   "image": "https://i2.ytimg.com/vi/MTVqlmvUp9E/hqdefault.jpg",
+   "date": "2026-12-17T20:00:06.000Z",
+   "source": "SOJA",
+   "sourceUrl": "https://www.youtube.com/channel/UCgddxQLG00q-4z_0sjGNQxw",
+   "type": "artist"
+  },
   {
    "id": "https://thepier.org/seven-suns-showcase-their-acoustic-side-on-cotton-candy-justin-kawika-youngs-version/?utm_source=rss&utm_medium=rss&utm_campaign=seven-suns-showcase-their-acoustic-side-on-cotton-candy-justin-kawika-youngs-version",
    "title": "Seven Suns Showcase Their Acoustic Side on “Cotton Candy (Justin Kawika Young’s Version)”",
@@ -273,17 +284,6 @@
    "summary": "",
    "image": "https://i2.ytimg.com/vi/m16H2SL0ugU/hqdefault.jpg",
    "date": "2026-12-16T23:59:34.000Z",
-   "source": "SOJA",
-   "sourceUrl": "https://www.youtube.com/channel/UCgddxQLG00q-4z_0sjGNQxw",
-   "type": "artist"
-  },
-  {
-   "id": "https://www.youtube.com/watch?v=MTVqlmvUp9E",
-   "title": "SOJA - Whisper (ft. Iration)",
-   "link": "https://www.youtube.com/watch?v=MTVqlmvUp9E",
-   "summary": "“Whisper” featuring Iration is from SOJA’s new album ‘Without Surrender.’ Vinyl, CD and digital formats available now via ATO Records: https://ffm.to/withoutsurrender FOLLOW SOJA: Instagram…",
-   "image": "https://i2.ytimg.com/vi/MTVqlmvUp9E/hqdefault.jpg",
-   "date": "2026-12-16T20:01:43.000Z",
    "source": "SOJA",
    "sourceUrl": "https://www.youtube.com/channel/UCgddxQLG00q-4z_0sjGNQxw",
    "type": "artist"
