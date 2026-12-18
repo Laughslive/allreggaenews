@@ -1,7 +1,100 @@
 {
- "updated": "2026-12-17T20:47:54.514Z",
- "failed": [],
+ "updated": "2026-12-18T08:48:18.609Z",
+ "failed": [
+  "DancehallMag",
+  "Reggae Festival Guide",
+  "World A Reggae",
+  "Jamworld876"
+ ],
  "items": [
+  {
+   "id": "https://www.youtube.com/watch?v=mdM_uxUBRgM",
+   "title": "Anthony B - Ganja Christmas",
+   "link": "https://www.youtube.com/watch?v=mdM_uxUBRgM",
+   "summary": "#anthonyb #ganjachristmas #christmas #song Follow Anthony B www.anthonybmusic.net Facebook - https://www.facebook.c... Instrgram - https://www.instagram.... Twitter X - https://x.com/anthonyb... TikTok -…",
+   "image": "https://i2.ytimg.com/vi/mdM_uxUBRgM/hqdefault.jpg",
+   "date": "2026-12-18T06:10:36.000Z",
+   "source": "Anthony B",
+   "sourceUrl": "https://www.youtube.com/channel/UCc092qY41UneCEyt0MVLFjg",
+   "type": "artist"
+  },
+  {
+   "id": "https://www.youtube.com/watch?v=hs3KSjwfn0Y",
+   "title": "Vybz Kartel - Rich Lifestyle [official audio]",
+   "link": "https://www.youtube.com/watch?v=hs3KSjwfn0Y",
+   "summary": "\"RICH LIFESTYLE\" official audio performed by Vybz Kartel ℗2026 Vybz Kartel Muzik, Silver Birds Records Purchase/Stream: https://ffm.to/vk_thesun #VybzKartel #RichLifestyle #TheSun",
+   "image": "https://i1.ytimg.com/vi/hs3KSjwfn0Y/hqdefault.jpg",
+   "date": "2026-12-18T05:27:29.000Z",
+   "source": "Vybz Kartel",
+   "sourceUrl": "https://www.youtube.com/channel/UCZZx2Uaheeu1OGUBbWSbnPg",
+   "type": "artist"
+  },
+  {
+   "id": "https://www.youtube.com/watch?v=sFHOELiRG-c",
+   "title": "Vybz Kartel - Sign Up [official audio]",
+   "link": "https://www.youtube.com/watch?v=sFHOELiRG-c",
+   "summary": "\"SIGN UP\" official audio performed by Vybz Kartel ℗2026 Vybz Kartel Muzik , Silver Birds Records Purchase/Stream: https://ffm.to/vk_thesun #VybzKartel #SignUp #TheSun",
+   "image": "https://i4.ytimg.com/vi/sFHOELiRG-c/hqdefault.jpg",
+   "date": "2026-12-18T05:26:22.000Z",
+   "source": "Vybz Kartel",
+   "sourceUrl": "https://www.youtube.com/channel/UCZZx2Uaheeu1OGUBbWSbnPg",
+   "type": "artist"
+  },
+  {
+   "id": "https://www.youtube.com/watch?v=F62O3-UVXvI",
+   "title": "Vybz Kartel - You're Important [official audio]",
+   "link": "https://www.youtube.com/watch?v=F62O3-UVXvI",
+   "summary": "\"YOU'RE IMPORTANT\" official audio performed by Vybz Kartel ℗2026 Vybz Kartel Muzik , Silver Birds Records Purchase/Stream: https://ffm.to/vk_thesun #VybzKartel #YoureImportant #TheSun",
+   "image": "https://i3.ytimg.com/vi/F62O3-UVXvI/hqdefault.jpg",
+   "date": "2026-12-18T05:24:09.000Z",
+   "source": "Vybz Kartel",
+   "sourceUrl": "https://www.youtube.com/channel/UCZZx2Uaheeu1OGUBbWSbnPg",
+   "type": "artist"
+  },
+  {
+   "id": "https://www.youtube.com/watch?v=x6sVPJhgxC0",
+   "title": "Vybz Kartel - Wild Horse [official audio]",
+   "link": "https://www.youtube.com/watch?v=x6sVPJhgxC0",
+   "summary": "\"WILD HORSE\" official audio performed by Vybz Kartel ℗2026 Vybz Kartel Muzik , Silver Birds Records Purchase/Stream: https://ffm.to/vk_thesun #VybzKartel #WildHorse #TheSun",
+   "image": "https://i1.ytimg.com/vi/x6sVPJhgxC0/hqdefault.jpg",
+   "date": "2026-12-18T05:21:23.000Z",
+   "source": "Vybz Kartel",
+   "sourceUrl": "https://www.youtube.com/channel/UCZZx2Uaheeu1OGUBbWSbnPg",
+   "type": "artist"
+  },
+  {
+   "id": "https://www.youtube.com/watch?v=VtuT5TCrKwU",
+   "title": "Vybz Kartel, Likkle Vybz - Every Season [official audio]",
+   "link": "https://www.youtube.com/watch?v=VtuT5TCrKwU",
+   "summary": "\"EVERY SEASON\" official audio performed by Vybz Kartel and Likkle Vybz ℗2026 Vybz Kartel Muzik , Silver Birds Records Purchase/Stream: https://ffm.to/vk_thesun #VybzKartel #LikkleVybz #EverySeason #TheSun",
+   "image": "https://i3.ytimg.com/vi/VtuT5TCrKwU/hqdefault.jpg",
+   "date": "2026-12-18T05:18:00.000Z",
+   "source": "Vybz Kartel",
+   "sourceUrl": "https://www.youtube.com/channel/UCZZx2Uaheeu1OGUBbWSbnPg",
+   "type": "artist"
+  },
+  {
+   "id": "https://www.youtube.com/watch?v=Hz4VKmSvO58",
+   "title": "Vybz Kartel, Likkle Addi - Trip To The Moon [official audio]",
+   "link": "https://www.youtube.com/watch?v=Hz4VKmSvO58",
+   "summary": "\"TRIP TO THE MOON\" official audio performed by Vybz Kartel and Likkle Addi ℗2026 Vybz Kartel Muzik , Silver Birds Records Purchase/Stream: https://ffm.to/vk_thesun #VybzKartel #LikkleAddi #TripToTheMoon #TheSun",
+   "image": "https://i1.ytimg.com/vi/Hz4VKmSvO58/hqdefault.jpg",
+   "date": "2026-12-18T05:15:34.000Z",
+   "source": "Vybz Kartel",
+   "sourceUrl": "https://www.youtube.com/channel/UCZZx2Uaheeu1OGUBbWSbnPg",
+   "type": "artist"
+  },
+  {
+   "id": "https://www.youtube.com/watch?v=kpXfWm8_olI",
+   "title": "Gypshan - Reggae for the Streets | Official Audio ft. UPSTATE",
+   "link": "https://www.youtube.com/watch?v=kpXfWm8_olI",
+   "summary": "Music video by Gypshan performing Reggae for the Streets Produced by Upstate Records JA Download/Stream: https://onerpm.link/Reggaeforthestreets #Gypshan #ReggaefortheStreets #UPSTATE",
+   "image": "https://i4.ytimg.com/vi/kpXfWm8_olI/hqdefault.jpg",
+   "date": "2026-12-18T05:00:23.000Z",
+   "source": "Gyptian",
+   "sourceUrl": "https://www.youtube.com/channel/UCFEsiDV6G2OIlcTU-jA5BIA",
+   "type": "artist"
+  },
   {
    "id": "https://www.youtube.com/watch?v=MTVqlmvUp9E",
    "title": "SOJA - Whisper (ft. Iration)",
