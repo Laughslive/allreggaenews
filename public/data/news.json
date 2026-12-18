@@ -1,12 +1,73 @@
 {
- "updated": "2026-12-18T08:48:18.609Z",
- "failed": [
-  "DancehallMag",
-  "Reggae Festival Guide",
-  "World A Reggae",
-  "Jamworld876"
- ],
+ "updated": "2026-12-18T12:47:57.430Z",
+ "failed": [],
  "items": [
+  {
+   "id": "https://www.youtube.com/watch?v=52Jg1L4gVFQ",
+   "title": "Vybz Kartel, Jafrass - I Don't Wanna Go [official audio]",
+   "link": "https://www.youtube.com/watch?v=52Jg1L4gVFQ",
+   "summary": "\"I DON'T WANNA GO\" official audio performed by Vybz Kartel and Jafrass ℗2026 Vybz Kartel Muzik , Silver Birds Records Purchase/Stream: https://ffm.to/vk_thesun #VybzKartel #Jafrass #IDontWannaGo #TheSun",
+   "image": "https://i2.ytimg.com/vi/52Jg1L4gVFQ/hqdefault.jpg",
+   "date": "2026-12-18T11:29:27.000Z",
+   "source": "Vybz Kartel",
+   "sourceUrl": "https://www.youtube.com/channel/UCZZx2Uaheeu1OGUBbWSbnPg",
+   "type": "artist"
+  },
+  {
+   "id": "https://www.youtube.com/watch?v=7NHTwtmhGdg",
+   "title": "Vybz Kartel - Hold It With You [official audio]",
+   "link": "https://www.youtube.com/watch?v=7NHTwtmhGdg",
+   "summary": "\"HOLD IT WITH YOU\" official audio performed by Vybz Kartel ℗2026 Vybz Kartel Muzik , Silver Birds Records Purchase/Stream: https://ffm.to/vk_thesun #VybzKartel #HoldItWithYou #TheSun",
+   "image": "https://i4.ytimg.com/vi/7NHTwtmhGdg/hqdefault.jpg",
+   "date": "2026-12-18T11:27:12.000Z",
+   "source": "Vybz Kartel",
+   "sourceUrl": "https://www.youtube.com/channel/UCZZx2Uaheeu1OGUBbWSbnPg",
+   "type": "artist"
+  },
+  {
+   "id": "https://www.youtube.com/watch?v=RppenFI9syE",
+   "title": "Vybz Kartel, Pablo YG - Live It Up [official audio]",
+   "link": "https://www.youtube.com/watch?v=RppenFI9syE",
+   "summary": "\"LIVE IT UP\" official audio performed by Vybz Kartel and Pablo YG ℗2026 Vybz Kartel Muzik , Silver Birds Records Purchase/Stream: https://ffm.to/vk_thesun #VybzKartel #PabloYG #LiveItUp #TheSun",
+   "image": "https://i3.ytimg.com/vi/RppenFI9syE/hqdefault.jpg",
+   "date": "2026-12-18T11:27:05.000Z",
+   "source": "Vybz Kartel",
+   "sourceUrl": "https://www.youtube.com/channel/UCZZx2Uaheeu1OGUBbWSbnPg",
+   "type": "artist"
+  },
+  {
+   "id": "https://www.youtube.com/watch?v=xfSSfNcV1-o",
+   "title": "Vybz Kartel - Spouse [official audio]",
+   "link": "https://www.youtube.com/watch?v=xfSSfNcV1-o",
+   "summary": "\"SPOUSE\" official audio performed by Vybz Kartel ℗2026 Vybz Kartel Muzik , Silver Birds Records Purchase/Stream: https://ffm.to/vk_thesun #VybzKartel #Spouse #TheSun",
+   "image": "https://i1.ytimg.com/vi/xfSSfNcV1-o/hqdefault.jpg",
+   "date": "2026-12-18T11:26:35.000Z",
+   "source": "Vybz Kartel",
+   "sourceUrl": "https://www.youtube.com/channel/UCZZx2Uaheeu1OGUBbWSbnPg",
+   "type": "artist"
+  },
+  {
+   "id": "https://www.youtube.com/watch?v=5jk1b2TW2e0",
+   "title": "Vybz Kartel - Pray To God [official audio]",
+   "link": "https://www.youtube.com/watch?v=5jk1b2TW2e0",
+   "summary": "\"PRAY TO GOD\" official audio performed by Vybz Kartel ℗2026 Vybz Kartel Muzik , Silver Birds Records Purchase/Stream: https://ffm.to/vk_thesun #VybzKartel #PrayToGod #TheSun",
+   "image": "https://i2.ytimg.com/vi/5jk1b2TW2e0/hqdefault.jpg",
+   "date": "2026-12-18T11:26:28.000Z",
+   "source": "Vybz Kartel",
+   "sourceUrl": "https://www.youtube.com/channel/UCZZx2Uaheeu1OGUBbWSbnPg",
+   "type": "artist"
+  },
+  {
+   "id": "https://www.youtube.com/watch?v=sSLQz0I8wdo",
+   "title": "Vybz Kartel - They Surrender [official audio]",
+   "link": "https://www.youtube.com/watch?v=sSLQz0I8wdo",
+   "summary": "\"THEY SURRENDER\" official audio performed by Vybz Kartel ℗2026 Vybz Kartel Muzik , Silver Birds Records Purchase/Stream: https://ffm.to/vk_thesun #VybzKartel #TheySurrender #TheSun",
+   "image": "https://i4.ytimg.com/vi/sSLQz0I8wdo/hqdefault.jpg",
+   "date": "2026-12-18T11:26:07.000Z",
+   "source": "Vybz Kartel",
+   "sourceUrl": "https://www.youtube.com/channel/UCZZx2Uaheeu1OGUBbWSbnPg",
+   "type": "artist"
+  },
   {
    "id": "https://www.youtube.com/watch?v=mdM_uxUBRgM",
    "title": "Anthony B - Ganja Christmas",
