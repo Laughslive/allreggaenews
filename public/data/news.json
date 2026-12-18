@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-18T18:47:54.047Z",
- "failed": [],
+ "updated": "2026-12-18T20:47:55.770Z",
+ "failed": [
+  "Jamaica Observer"
+ ],
  "items": [
+  {
+   "id": "https://www.dancehallmag.com/2026/12/18/news/rasta-blac-spade-puts-principles-on-the-playlist-with-ambition.html",
+   "title": "Rasta Blac Spade puts principles on the playlist with ‘Ambition’",
+   "link": "https://www.dancehallmag.com/2026/12/18/news/rasta-blac-spade-puts-principles-on-the-playlist-with-ambition.html",
+   "summary": "Chase the dream. Keep your conscience. Rasta Blac Spade is putting both on the same playlist with Ambition, a single about getting ahead without losing yourself along the way.",
+   "image": "https://www.dancehallmag.com/wp-content/uploads/2026/12/unnamed-1-scaled.jpg",
+   "date": "2026-12-18T19:28:50.000Z",
+   "source": "DancehallMag",
+   "sourceUrl": "https://www.dancehallmag.com",
+   "type": "news"
+  },
   {
    "id": "https://www.youtube.com/watch?v=ruPCUu1n9og",
    "title": "Gypshan - Can't Do Me This | Official Music Video ft. UPSTATE",
