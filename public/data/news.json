@@ -1,7 +1,229 @@
 {
- "updated": "2026-12-19T08:47:58.615Z",
- "failed": [],
+ "updated": "2026-12-19T14:48:06.712Z",
+ "failed": [
+  "World A Reggae"
+ ],
  "items": [
+  {
+   "id": "https://www.dancehallmag.com/2026/12/19/news/popcaans-sold-out-reggae-fest-arena-show-to-be-livestreamed.html",
+   "title": "Popcaan’s Sold-Out Reggae Fest Arena Show to Be Livestreamed",
+   "link": "https://www.dancehallmag.com/2026/12/19/news/popcaans-sold-out-reggae-fest-arena-show-to-be-livestreamed.html",
+   "summary": "Missing out on a Popcaan ticket used to mean waiting for the next tour. This time, fans who got shut out of his first US arena headline show can still catch the whole thing from their couch.",
+   "image": "https://www.dancehallmag.com/wp-content/uploads/2026/12/image-1237.png",
+   "date": "2026-12-19T13:00:00.000Z",
+   "source": "DancehallMag",
+   "sourceUrl": "https://www.dancehallmag.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.dancehallmag.com/2026/12/19/news/damian-stephen-marley-to-headline-reggae-rise-up-arizona-2027-alongside-rebelution-and-slightly-stoopid.html",
+   "title": "Damian & Stephen Marley to Headline Reggae Rise Up Arizona 2027 Alongside Rebelution and Slightly Stoopid",
+   "link": "https://www.dancehallmag.com/2026/12/19/news/damian-stephen-marley-to-headline-reggae-rise-up-arizona-2027-alongside-rebelution-and-slightly-stoopid.html",
+   "summary": "Two of Bob Marley’s sons are closing out a reggae festival in the Arizona desert, and they’re sharing the bill with E-40 and Too Short.",
+   "image": "https://www.dancehallmag.com/wp-content/uploads/2026/12/image-1233.png",
+   "date": "2026-12-19T13:00:00.000Z",
+   "source": "DancehallMag",
+   "sourceUrl": "https://www.dancehallmag.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.dancehallmag.com/2026/12/19/news/lagos-police-invite-burna-boy-for-questioning-over-viral-club-altercation-video.html",
+   "title": "Lagos Police Invite Burna Boy for Questioning Over Viral Club Altercation Video",
+   "link": "https://www.dancehallmag.com/2026/12/19/news/lagos-police-invite-burna-boy-for-questioning-over-viral-club-altercation-video.html",
+   "summary": "A late night drive in a Ferrari has landed Burna Boy in front of the Lagos police.",
+   "image": "https://www.dancehallmag.com/wp-content/uploads/2026/12/image-1222.png",
+   "date": "2026-12-19T13:00:00.000Z",
+   "source": "DancehallMag",
+   "sourceUrl": "https://www.dancehallmag.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.dancehallmag.com/2026/12/19/news/davido-opens-sold-out-oriade-residency-at-lagos-national-theatre.html",
+   "title": "Davido Opens Sold Out ORIADÉ Residency at Lagos National Theatre",
+   "link": "https://www.dancehallmag.com/2026/12/19/news/davido-opens-sold-out-oriade-residency-at-lagos-national-theatre.html",
+   "summary": "Davido didn’t walk onto the National Theatre stage alone. The opening night of ORIADÉ: The Residency turned into something close to a family reunion for Nigerian pop, with Runtown, Lil Kesh, Patoranking, Young Jonn…",
+   "image": "https://www.dancehallmag.com/wp-content/uploads/2026/12/image-1227.png",
+   "date": "2026-12-19T13:00:00.000Z",
+   "source": "DancehallMag",
+   "sourceUrl": "https://www.dancehallmag.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.dancehallmag.com/2026/12/19/news/seyi-vibez-expands-swaguu-to-20-tracks-with-burna-boy-heavy-deluxe-edition.html",
+   "title": "Seyi Vibez Expands ‘SWAGUU’ to 20 Tracks With Burna Boy-Heavy Deluxe Edition",
+   "link": "https://www.dancehallmag.com/2026/12/19/news/seyi-vibez-expands-swaguu-to-20-tracks-with-burna-boy-heavy-deluxe-edition.html",
+   "summary": "Burna Boy didn’t just executive produce Seyi Vibez’s SWAGUU. He’s now on half of the new songs.",
+   "image": "https://www.dancehallmag.com/wp-content/uploads/2026/12/image-1231.png",
+   "date": "2026-12-19T13:00:00.000Z",
+   "source": "DancehallMag",
+   "sourceUrl": "https://www.dancehallmag.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.dancehallmag.com/2026/12/19/news/skippa-takes-aim-at-squash-and-6ix-camp-on-new-single-shelly-christmas.html",
+   "title": "Skippa Takes Aim at Squash and 6ix Camp on New Single ‘Shelly Christmas’",
+   "link": "https://www.dancehallmag.com/2026/12/19/news/skippa-takes-aim-at-squash-and-6ix-camp-on-new-single-shelly-christmas.html",
+   "summary": "Squash had barely settled back into Jamaica before the first diss of the holiday season landed at his door.",
+   "image": "https://www.dancehallmag.com/wp-content/uploads/2026/12/image-1221.png",
+   "date": "2026-12-19T13:00:00.000Z",
+   "source": "DancehallMag",
+   "sourceUrl": "https://www.dancehallmag.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.dancehallmag.com/2026/12/19/news/skeng-earns-first-uk-silver-certification-with-gvnman-shift.html",
+   "title": "Skeng Earns First UK Silver Certification With ‘Gvnman Shift’",
+   "link": "https://www.dancehallmag.com/2026/12/19/news/skeng-earns-first-uk-silver-certification-with-gvnman-shift.html",
+   "summary": "More than five years after it first dropped, Skeng’s “Gvnman Shift” has finally picked up a plaque on the other side of the Atlantic.",
+   "image": "https://www.dancehallmag.com/wp-content/uploads/2026/12/image-1218.png",
+   "date": "2026-12-19T13:00:00.000Z",
+   "source": "DancehallMag",
+   "sourceUrl": "https://www.dancehallmag.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.dancehallmag.com/2026/12/19/news/rihanna-recalls-terrifying-shooting-at-l-a-home-in-unsealed-grand-jury-testimony.html",
+   "title": "Rihanna Recalls Terrifying Shooting at L.A. Home in Unsealed Grand Jury Testimony",
+   "link": "https://www.dancehallmag.com/2026/12/19/news/rihanna-recalls-terrifying-shooting-at-l-a-home-in-unsealed-grand-jury-testimony.html",
+   "summary": "“My spirit just fell out of my body.” That’s how Rihanna described the moment gunfire tore into her Los Angeles home back in March, according to grand jury testimony that has now been unsealed.",
+   "image": "https://www.dancehallmag.com/wp-content/uploads/2026/12/image-1193.png",
+   "date": "2026-12-19T13:00:00.000Z",
+   "source": "DancehallMag",
+   "sourceUrl": "https://www.dancehallmag.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.dancehallmag.com/2026/12/19/news/n3on-calls-davido-nigerias-modern-day-michael-jackson-after-watching-fans-drop-to-their-knees.html",
+   "title": "N3on Calls Davido “Nigeria’s Modern-Day Michael Jackson” After Watching Fans Drop to Their Knees",
+   "link": "https://www.dancehallmag.com/2026/12/19/news/n3on-calls-davido-nigerias-modern-day-michael-jackson-after-watching-fans-drop-to-their-knees.html",
+   "summary": "People literally dropping to their knees just to get near him. That’s the scene that pushed American streamer and YouTuber N3on to hand Davido one of the heaviest comparisons in pop music.",
+   "image": "https://www.dancehallmag.com/wp-content/uploads/2026/12/image-1214.png",
+   "date": "2026-12-19T13:00:00.000Z",
+   "source": "DancehallMag",
+   "sourceUrl": "https://www.dancehallmag.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.dancehallmag.com/2026/12/19/news/j-coles-the-fall-off-world-tour-grosses-140-million-wraps-with-first-ever-stadium-headliner-in-johannesburg.html",
+   "title": "J. Cole’s The Fall-Off World Tour Grosses $140 Million, Wraps With First-Ever Stadium Headliner in Johannesburg",
+   "link": "https://www.dancehallmag.com/2026/12/19/news/j-coles-the-fall-off-world-tour-grosses-140-million-wraps-with-first-ever-stadium-headliner-in-johannesburg.html",
+   "summary": "J. Cole spent years filling arenas, and he waited until the very last night of his biggest tour to finally headline a stadium.",
+   "image": "https://www.dancehallmag.com/wp-content/uploads/2026/12/image-1207.png",
+   "date": "2026-12-19T13:00:00.000Z",
+   "source": "DancehallMag",
+   "sourceUrl": "https://www.dancehallmag.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.dancehallmag.com/2026/12/19/news/diddy-seeks-delay-in-former-stylists-trial-citing-100-lawsuits-hes-fighting-from-prison.html",
+   "title": "Diddy Seeks Delay in Former Stylist’s Trial, Citing 100 Lawsuits He’s Fighting From Prison",
+   "link": "https://www.dancehallmag.com/2026/12/19/news/diddy-seeks-delay-in-former-stylists-trial-citing-100-lawsuits-hes-fighting-from-prison.html",
+   "summary": "Sean “Diddy” Combs is juggling so much litigation from behind bars that his lawyers are using the sheer volume as a reason to slow things down.",
+   "image": "https://www.dancehallmag.com/wp-content/uploads/2026/12/image-1203.png",
+   "date": "2026-12-19T13:00:00.000Z",
+   "source": "DancehallMag",
+   "sourceUrl": "https://www.dancehallmag.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.dancehallmag.com/2026/12/19/news/nicki-minajs-former-tour-employee-asks-judge-to-compel-deposition-and-impose-3000-in-sanctions.html",
+   "title": "Nicki Minaj’s Former Tour Employee Asks Judge to Compel Deposition and Impose $3,000 in Sanctions",
+   "link": "https://www.dancehallmag.com/2026/12/19/news/nicki-minajs-former-tour-employee-asks-judge-to-compel-deposition-and-impose-3000-in-sanctions.html",
+   "summary": "One text message, sent 24 hours before Nicki Minaj was finally supposed to answer questions under oath, is now at the center of a fresh court fight.",
+   "image": "https://www.dancehallmag.com/wp-content/uploads/2026/12/image-1199.png",
+   "date": "2026-12-19T13:00:00.000Z",
+   "source": "DancehallMag",
+   "sourceUrl": "https://www.dancehallmag.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.dancehallmag.com/2026/12/19/news/drakes-fortnite-concert-start-time-how-to-watch-and-free-rewards.html",
+   "title": "Drake’s Fortnite Concert: Start Time, How to Watch and Free Rewards",
+   "link": "https://www.dancehallmag.com/2026/12/19/news/drakes-fortnite-concert-start-time-how-to-watch-and-free-rewards.html",
+   "summary": "“My first show in 3 years. We back!!!” That’s how Drake announced his return to the stage, and the stage in question isn’t an arena.",
+   "image": "https://www.dancehallmag.com/wp-content/uploads/2026/12/image-1195.png",
+   "date": "2026-12-19T13:00:00.000Z",
+   "source": "DancehallMag",
+   "sourceUrl": "https://www.dancehallmag.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.dancehallmag.com/2026/12/19/news/stephen-marley-and-damian-marley-bring-traffic-jam-tour-to-rancho-mirage-on-april-3.html",
+   "title": "Stephen Marley and Damian Marley Bring Traffic Jam Tour to Rancho Mirage on April 3",
+   "link": "https://www.dancehallmag.com/2026/12/19/news/stephen-marley-and-damian-marley-bring-traffic-jam-tour-to-rancho-mirage-on-april-3.html",
+   "summary": "The Traffic Jam is rolling into the desert. Stephen Marley announced that he and his younger brother Damian “Jr.",
+   "image": "https://www.dancehallmag.com/wp-content/uploads/2026/12/image-1189.png",
+   "date": "2026-12-19T13:00:00.000Z",
+   "source": "DancehallMag",
+   "sourceUrl": "https://www.dancehallmag.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.dancehallmag.com/2026/12/19/news/gramps-morgan-teases-holiday-music-built-to-make-you-think-and-be-kind.html",
+   "title": "Gramps Morgan Teases Holiday Music Built to “Make You Think and Be Kind”",
+   "link": "https://www.dancehallmag.com/2026/12/19/news/gramps-morgan-teases-holiday-music-built-to-make-you-think-and-be-kind.html",
+   "summary": "Gramps Morgan isn’t promising jingle bells and mistletoe. In an all-caps post on X, he announced new holiday music dropping next week, describing it simply as “something to make you think and be kind.”",
+   "image": "https://www.dancehallmag.com/wp-content/uploads/2026/12/image-1187.png",
+   "date": "2026-12-19T13:00:00.000Z",
+   "source": "DancehallMag",
+   "sourceUrl": "https://www.dancehallmag.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.dancehallmag.com/2026/12/19/news/vybz-kartel-sets-dec-18-for-rich-lifestyle-on-the-sun.html",
+   "title": "Vybz Kartel Sets Dec 18 for ‘Rich Lifestyle’ on ‘The Sun’",
+   "link": "https://www.dancehallmag.com/2026/12/19/news/vybz-kartel-sets-dec-18-for-rich-lifestyle-on-the-sun.html",
+   "summary": "Vybz Kartel needed just six words to get the dancehall world counting down. The Worl’ Boss posted “#richlifestyle on #thesun Dec 18th” to Instagram, with no artwork, no snippet, and no explanation.",
+   "image": "https://www.dancehallmag.com/wp-content/uploads/2026/12/image-1185.png",
+   "date": "2026-12-19T13:00:00.000Z",
+   "source": "DancehallMag",
+   "sourceUrl": "https://www.dancehallmag.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.dancehallmag.com/2026/12/19/news/shenseea-drops-body-language-visuals.html",
+   "title": "Shenseea Drops ‘Body Language’ Visuals",
+   "link": "https://www.dancehallmag.com/2026/12/19/news/shenseea-drops-body-language-visuals.html",
+   "summary": "Shenseea isn’t one for long speeches when she has something new to show. Her announcement that the “Body Language” video is live came in five words and a single light-blue heart: “Body Language Visuals out now 🩵.”",
+   "image": "https://www.dancehallmag.com/wp-content/uploads/2026/12/image-1183.png",
+   "date": "2026-12-19T13:00:00.000Z",
+   "source": "DancehallMag",
+   "sourceUrl": "https://www.dancehallmag.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.dancehallmag.com/2026/12/19/news/blvk-h3ro-drops-nation-building-and-saves-a-message-for-the-police-force-till-the-end.html",
+   "title": "Blvk H3ro Drops ‘Nation Building’ and Saves a Message for the Police Force Till the End",
+   "link": "https://www.dancehallmag.com/2026/12/19/news/blvk-h3ro-drops-nation-building-and-saves-a-message-for-the-police-force-till-the-end.html",
+   "summary": "The most interesting part of Blvk H3ro’s new release might not be the song itself. Announcing “Nation Building,” the artist told fans to watch all the way to the end to hear his message to his people, especially the…",
+   "image": "https://www.dancehallmag.com/wp-content/uploads/2026/12/image-1180.png",
+   "date": "2026-12-19T13:00:00.000Z",
+   "source": "DancehallMag",
+   "sourceUrl": "https://www.dancehallmag.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.dancehallmag.com/2026/12/19/news/protoje-reveals-four-more-songs-on-feel-it-juggling.html",
+   "title": "Protoje Reveals Four More Songs on Feel It Juggling",
+   "link": "https://www.dancehallmag.com/2026/12/19/news/protoje-reveals-four-more-songs-on-feel-it-juggling.html",
+   "summary": "Protoje just added four more names to the Feel It juggling, and the mix of voices is the real story here.",
+   "image": "https://www.dancehallmag.com/wp-content/uploads/2026/12/image-1178.png",
+   "date": "2026-12-19T13:00:00.000Z",
+   "source": "DancehallMag",
+   "sourceUrl": "https://www.dancehallmag.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.dancehallmag.com/2026/12/19/news/christopher-martin-set-for-boxing-day-show-in-guyana.html",
+   "title": "Christopher Martin Set for Boxing Day Show in Guyana",
+   "link": "https://www.dancehallmag.com/2026/12/19/news/christopher-martin-set-for-boxing-day-show-in-guyana.html",
+   "summary": "Christopher Martin is borrowing a line from his own catalog to hype his next stop. In a short Instagram post, the Jamaican singer confirmed he’s headed to Guyana for Boxing Day, writing, “E D E N….definitely",
+   "image": "https://www.dancehallmag.com/wp-content/uploads/2026/12/image-1176.png",
+   "date": "2026-12-19T13:00:00.000Z",
+   "source": "DancehallMag",
+   "sourceUrl": "https://www.dancehallmag.com",
+   "type": "news"
+  },
   {
    "id": "https://reggaefestivalguide.com/reggae-on-the-river-announces-first-artist-drop-for-2027/",
    "title": "Reggae on the River Announces First Artist Drop for 2027",
