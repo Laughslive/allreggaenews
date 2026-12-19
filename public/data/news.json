@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-19T14:48:06.712Z",
+ "updated": "2026-12-19T18:48:00.759Z",
  "failed": [
-  "World A Reggae"
+  "Jamaica Observer"
  ],
  "items": [
+  {
+   "id": "https://www.dancehallmag.com/2026/12/19/news/abka-gives-squashs-laws-a-di-laws-a-parliamentary-forward.html",
+   "title": "State Minister Abka Fitz-Henley Gives Squash’s ‘Laws a di Laws’ a Parliamentary Forward",
+   "link": "https://www.dancehallmag.com/2026/12/19/news/abka-gives-squashs-laws-a-di-laws-a-parliamentary-forward.html",
+   "summary": "Dancehall star Squash got a forward in Parliament on Friday—and this one came from the Government benches.",
+   "image": "https://www.dancehallmag.com/wp-content/uploads/2026/12/squash-322.jpg",
+   "date": "2026-12-19T18:02:00.000Z",
+   "source": "DancehallMag",
+   "sourceUrl": "https://www.dancehallmag.com",
+   "type": "news"
+  },
   {
    "id": "https://www.dancehallmag.com/2026/12/19/news/popcaans-sold-out-reggae-fest-arena-show-to-be-livestreamed.html",
    "title": "Popcaan’s Sold-Out Reggae Fest Arena Show to Be Livestreamed",
@@ -5426,17 +5437,6 @@
    "source": "Yaadcore",
    "sourceUrl": "https://www.youtube.com/channel/UCWcHEDndoD9D3gKvyGWhAvQ",
    "type": "artist"
-  },
-  {
-   "id": "https://www.dailyreggae.com/news/song-of-the-week-let-dub-down-by-easy-star-all-stars-and-toots-the-maytals",
-   "title": "Song of the Week: “Let Dub Down” by Easy Star All-Stars and Toots & The Maytals",
-   "link": "https://www.dailyreggae.com/news/song-of-the-week-let-dub-down-by-easy-star-all-stars-and-toots-the-maytals",
-   "summary": "Experience a unique reggae and dub sound with the irie new track, “Let Dub Down” by Easy Star All-Stars and Toots & The Maytals. The drop celebrates 20 years since the band’s “RADIODREAD” LP and to include vocals from…",
-   "image": "https://images.squarespace-cdn.com/content/v1/5f9dc79dad6f4468ae52de14/1792514922677-MFPGAZV3OI4W97R34DV9/SOTW-TOOTS%3DALL-STARS-COVER%402x.png?format=1500w",
-   "date": "2026-10-20T16:48:23.000Z",
-   "source": "Daily Reggae",
-   "sourceUrl": "https://dailyreggae.com",
-   "type": "news"
   }
  ]
 }
