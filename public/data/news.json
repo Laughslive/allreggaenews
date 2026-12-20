@@ -1,7 +1,18 @@
 {
- "updated": "2026-12-20T16:48:46.136Z",
+ "updated": "2026-12-20T18:47:53.964Z",
  "failed": [],
  "items": [
+  {
+   "id": "https://www.dailyreggae.com/news/song-of-the-week-new-day-dawning-by-demolition-sound-foundation",
+   "title": "Song of the Week: “New Day Dawning” by Demolition Sound Foundation",
+   "link": "https://www.dailyreggae.com/news/song-of-the-week-new-day-dawning-by-demolition-sound-foundation",
+   "summary": "The Daily Reggae Song of the Week is “New Day Dawning” by Demolition Sound Foundation. The catchy track by the Aachen, Germany-based reggae band shares an important message to slow down and take a chance on something…",
+   "image": "https://images.squarespace-cdn.com/content/v1/5f9dc79dad6f4468ae52de14/1797788523397-90XG2QGL70VQS53IUIIA/DSF-Bandfoto.jpg?format=1500w",
+   "date": "2026-12-20T17:45:12.000Z",
+   "source": "Daily Reggae",
+   "sourceUrl": "https://dailyreggae.com",
+   "type": "news"
+  },
   {
    "id": "https://www.dancehallmag.com/2026/12/20/music/the-ali-baba-riddim-history-producer-and-every-major-song-on-it.html",
    "title": "The Ali Baba Riddim: History, Producer and Every Major Song on It",
@@ -5490,17 +5501,6 @@
    "source": "Daily Reggae",
    "sourceUrl": "https://dailyreggae.com",
    "type": "news"
-  },
-  {
-   "id": "https://www.youtube.com/shorts/az6mX606TFo",
-   "title": "Too much dunceness, more reggae music now! #FromWehDay #RebelMusic",
-   "link": "https://www.youtube.com/shorts/az6mX606TFo",
-   "summary": "From Weh Day Track 2 from Kabaka Pyramid’s Rebel Music The Lyrics Tape Lyrical song defending the need for more reggae music in a time of banging and molly and dark energy in Jamaican music",
-   "image": "https://i2.ytimg.com/vi/az6mX606TFo/hqdefault.jpg",
-   "date": "2026-11-01T17:58:31.000Z",
-   "source": "Kabaka Pyramid",
-   "sourceUrl": "https://www.youtube.com/channel/UCI4ftkrt4-lX__8PS5afdaQ",
-   "type": "artist"
   }
  ]
 }
