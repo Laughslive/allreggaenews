@@ -1,12 +1,23 @@
 {
- "updated": "2026-12-21T14:48:21.446Z",
+ "updated": "2026-12-21T16:48:53.781Z",
  "failed": [
-  "Reggae Festival Guide",
+  "DancehallMag",
   "World A Reggae",
   "Jamworld876",
   "Jamaica Observer"
  ],
  "items": [
+  {
+   "id": "https://thepier.org/the-pier-staff-best-albums-of-2026-by-kelly-graham/?utm_source=rss&utm_medium=rss&utm_campaign=the-pier-staff-best-albums-of-2026-by-kelly-graham",
+   "title": "The Pier Staff – Best Albums of 2026 by Kelly Graham",
+   "link": "https://thepier.org/the-pier-staff-best-albums-of-2026-by-kelly-graham/?utm_source=rss&utm_medium=rss&utm_campaign=the-pier-staff-best-albums-of-2026-by-kelly-graham",
+   "summary": "2026 was an incredible year for new music, making it especially difficult to narrow my list down to just five albums. These are the five that stood out to me … The post The Pier Staff – Best Albums of 2026 by Kelly…",
+   "image": "http://thepier.org/wp-content/uploads/2026/12/The-Elovators-Shark-Belly-Motel-640x576.jpg",
+   "date": "2026-12-21T15:00:54.000Z",
+   "source": "The Pier",
+   "sourceUrl": "https://thepier.org",
+   "type": "news"
+  },
   {
    "id": "https://thepier.org/sublime-closes-out-a-monumental-2026-alongside-slightly-stoopid-live-review/?utm_source=rss&utm_medium=rss&utm_campaign=sublime-closes-out-a-monumental-2026-alongside-slightly-stoopid-live-review",
    "title": "Sublime Closes Out a Monumental 2026 Alongside Slightly Stoopid [Live Review]",
@@ -5495,17 +5506,6 @@
    "source": "Chronixx",
    "sourceUrl": "https://www.youtube.com/channel/UCJnYM0A1ec_yqU3vpNGWyAw",
    "type": "artist"
-  },
-  {
-   "id": "https://www.worldareggae.com/releases/videoclips/jah-jah-disciples-studio-session-azzizi-romeo-guiding-star-orchestra/",
-   "title": "Jah Jah Disciples Studio Session – Azzizi Romeo & Guiding Star Orchestra",
-   "link": "https://www.worldareggae.com/releases/videoclips/jah-jah-disciples-studio-session-azzizi-romeo-guiding-star-orchestra/",
-   "summary": "Azizzi Romeo‘s “Jah Jah Disciples” was recorded on the last day of his Scandinavian promo tour for the ‘Signs Of The Time‘ LP. It was the first time Guiding Star Orchestra and Azizzi had ever been in the studio…",
-   "image": "",
-   "date": "2026-11-05T18:00:00.000Z",
-   "source": "World A Reggae",
-   "sourceUrl": "https://worldareggae.com",
-   "type": "news"
   }
  ]
 }
