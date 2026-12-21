@@ -1,12 +1,20 @@
 {
- "updated": "2026-12-21T16:48:53.781Z",
+ "updated": "2026-12-21T18:47:54.747Z",
  "failed": [
-  "DancehallMag",
-  "World A Reggae",
-  "Jamworld876",
   "Jamaica Observer"
  ],
  "items": [
+  {
+   "id": "https://www.youtube.com/watch?v=76RzBtwUwDs",
+   "title": "Anthony B - Cape Town South Africa Road Trip!",
+   "link": "https://www.youtube.com/watch?v=76RzBtwUwDs",
+   "summary": "",
+   "image": "https://i4.ytimg.com/vi/76RzBtwUwDs/hqdefault.jpg",
+   "date": "2026-12-21T17:33:51.000Z",
+   "source": "Anthony B",
+   "sourceUrl": "https://www.youtube.com/channel/UCc092qY41UneCEyt0MVLFjg",
+   "type": "artist"
+  },
   {
    "id": "https://thepier.org/the-pier-staff-best-albums-of-2026-by-kelly-graham/?utm_source=rss&utm_medium=rss&utm_campaign=the-pier-staff-best-albums-of-2026-by-kelly-graham",
    "title": "The Pier Staff – Best Albums of 2026 by Kelly Graham",
@@ -34,8 +42,151 @@
    "title": "Vybz Kartel Says ‘The Sun’ Is Out Now, and He Wants You to “Sign Up”",
    "link": "https://www.dancehallmag.com/2026/12/21/news/vybz-kartel-says-the-sun-is-out-now-and-he-wants-you-to-sign-up.html",
    "summary": "Vybz Kartel isn’t doing elaborate rollouts these days. He announced “The Sun” on Instagram with one flirty line: “#signup ✍️ with me Baby🥰..in",
-   "image": "",
+   "image": "https://www.dancehallmag.com/wp-content/uploads/2026/12/image-1318.png",
    "date": "2026-12-21T13:29:00.000Z",
+   "source": "DancehallMag",
+   "sourceUrl": "https://www.dancehallmag.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.dancehallmag.com/2026/12/21/news/lil-wayne-biopic-in-the-works-at-a24-with-jonah-hill-producing.html",
+   "title": "Lil Wayne Biopic in the Works at A24 With Jonah Hill Producing",
+   "link": "https://www.dancehallmag.com/2026/12/21/news/lil-wayne-biopic-in-the-works-at-a24-with-jonah-hill-producing.html",
+   "summary": "The news of a Lil Wayne biopic didn’t arrive through a studio press release or a trade exclusive.",
+   "image": "https://www.dancehallmag.com/wp-content/uploads/2026/12/image-1334.png",
+   "date": "2026-12-21T13:29:00.000Z",
+   "source": "DancehallMag",
+   "sourceUrl": "https://www.dancehallmag.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.dancehallmag.com/2026/12/21/style/rihanna-makes-the-case-for-highlighter-yellow-in-bold-beverly-hills-look.html",
+   "title": "Rihanna Makes the Case for Highlighter Yellow in Bold Beverly Hills Look",
+   "link": "https://www.dancehallmag.com/2026/12/21/style/rihanna-makes-the-case-for-highlighter-yellow-in-bold-beverly-hills-look.html",
+   "summary": "Rihanna’s latest street style moment came partly from a resale shop. The fuzzy yellow trimmed denim jacket and sequined Fendi baguette she wore out in Beverly Hills last night both came from What Goes Around Comes…",
+   "image": "https://www.dancehallmag.com/wp-content/uploads/2026/12/image-1327.png",
+   "date": "2026-12-21T13:29:00.000Z",
+   "source": "DancehallMag",
+   "sourceUrl": "https://www.dancehallmag.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.dancehallmag.com/2026/12/21/news/snoop-dogg-brings-death-row-records-into-the-holidays-with-oh-christmas-trees-ep.html",
+   "title": "Snoop Dogg Brings Death Row Records Into the Holidays With ‘Oh Christmas Trees’ EP",
+   "link": "https://www.dancehallmag.com/2026/12/21/news/snoop-dogg-brings-death-row-records-into-the-holidays-with-oh-christmas-trees-ep.html",
+   "summary": "The first thing you hear on Snoop Dogg’s new Christmas EP isn’t a verse. It’s Snoop hosting a family gathering, rounding up the kids for pictures and declaring, “This is a family function with no dysfunction.”",
+   "image": "https://www.dancehallmag.com/wp-content/uploads/2026/12/image-1323.png",
+   "date": "2026-12-21T13:29:00.000Z",
+   "source": "DancehallMag",
+   "sourceUrl": "https://www.dancehallmag.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.dancehallmag.com/2026/12/21/news/chronixx-signs-up-fans-for-live-return-in-2027.html",
+   "title": "Chronixx Signs Up Fans for Live Return in 2027",
+   "link": "https://www.dancehallmag.com/2026/12/21/news/chronixx-signs-up-fans-for-live-return-in-2027.html",
+   "summary": "Chronixx is asking fans to commit early. In a new Instagram post, the reggae star invited supporters to “sign up to experience the sound live in 2027,” which turns his next run of shows into something you register for…",
+   "image": "https://www.dancehallmag.com/wp-content/uploads/2026/12/image-1329.png",
+   "date": "2026-12-21T13:29:00.000Z",
+   "source": "DancehallMag",
+   "sourceUrl": "https://www.dancehallmag.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.dancehallmag.com/2026/12/21/news/burning-spear-teases-a-march-7th-date-in-ghana-are-you-sure-you-ready.html",
+   "title": "Burning Spear Teases a March 7th Date in Ghana: “Are You Sure You Ready?”",
+   "link": "https://www.dancehallmag.com/2026/12/21/news/burning-spear-teases-a-march-7th-date-in-ghana-are-you-sure-you-ready.html",
+   "summary": "Burning Spear has Ghana on his mind, and he isn’t saying much more than that. In a short Facebook post, the roots reggae elder wrote, “Oh Ghana 🇬🇭 Yes Ghana.",
+   "image": "https://www.dancehallmag.com/wp-content/uploads/2026/12/image-1320.png",
+   "date": "2026-12-21T13:29:00.000Z",
+   "source": "DancehallMag",
+   "sourceUrl": "https://www.dancehallmag.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.dancehallmag.com/2026/12/21/news/masicka-delivers-career-defining-night-at-sold-out-first-forever1ne-in-caymanas-park.html",
+   "title": "Masicka Delivers Career-Defining Night at Sold-Out First Forever1NE in Caymanas Park",
+   "link": "https://www.dancehallmag.com/2026/12/21/news/masicka-delivers-career-defining-night-at-sold-out-first-forever1ne-in-caymanas-park.html",
+   "summary": "The clock had already rolled past 2 a.m. when Masicka finally stepped out at Caymanas Park, and nobody in the sold-out crowd seemed to mind the wait.",
+   "image": "https://www.dancehallmag.com/wp-content/uploads/2026/12/image-1347.png",
+   "date": "2026-12-21T13:28:00.000Z",
+   "source": "DancehallMag",
+   "sourceUrl": "https://www.dancehallmag.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.dancehallmag.com/2026/12/21/news/rihanna-shooting-suspect-allegedly-asked-chatgpt-for-the-singers-address-before-attack.html",
+   "title": "Rihanna Shooting Suspect Allegedly Asked ChatGPT for the Singer’s Address Before Attack",
+   "link": "https://www.dancehallmag.com/2026/12/21/news/rihanna-shooting-suspect-allegedly-asked-chatgpt-for-the-singers-address-before-attack.html",
+   "summary": "The chatbot said no to the address. But according to newly released court documents, it did tell the woman accused of shooting at Rihanna’s Beverly Hills home to take cover behind the wheel wells of her Tesla if she…",
+   "image": "https://www.dancehallmag.com/wp-content/uploads/2026/12/image-1346.png",
+   "date": "2026-12-21T13:28:00.000Z",
+   "source": "DancehallMag",
+   "sourceUrl": "https://www.dancehallmag.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.dancehallmag.com/2026/12/21/news/drake-bad-bunny-lawyers-join-steely-clevie-rights-holders-in-proposing-march-2027-deadline-in-dembow-lawsuit.html",
+   "title": "Drake, Bad Bunny Lawyers Join Steely & Clevie Rights Holders in Proposing March 2027 Deadline in Dembow Lawsuit",
+   "link": "https://www.dancehallmag.com/2026/12/21/news/drake-bad-bunny-lawyers-join-steely-clevie-rights-holders-in-proposing-march-2027-deadline-in-dembow-lawsuit.html",
+   "summary": "The Dembow lawsuit may finally get its receipts, but not for more than a year. Lawyers for Drake and Bad Bunny have proposed March 26, 2027, as the date by which Steely & Clevie’s rights holders must name every track…",
+   "image": "https://www.dancehallmag.com/wp-content/uploads/2026/12/image-1342.png",
+   "date": "2026-12-21T13:28:00.000Z",
+   "source": "DancehallMag",
+   "sourceUrl": "https://www.dancehallmag.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.dancehallmag.com/2026/12/21/news/rihanna-told-grand-jury-bullet-holes-from-home-shooting-were-inches-away-from-her.html",
+   "title": "Rihanna Told Grand Jury Bullet Holes From Home Shooting Were Inches Away From Her",
+   "link": "https://www.dancehallmag.com/2026/12/21/news/rihanna-told-grand-jury-bullet-holes-from-home-shooting-were-inches-away-from-her.html",
+   "summary": "Rihanna watched herself on security footage in front of a Los Angeles grand jury and barely recognized what she saw.",
+   "image": "https://www.dancehallmag.com/wp-content/uploads/2026/12/image-1353.png",
+   "date": "2026-12-21T13:28:00.000Z",
+   "source": "DancehallMag",
+   "sourceUrl": "https://www.dancehallmag.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.dancehallmag.com/2026/12/21/news/universal-music-sues-ryze-over-unlicensed-nicki-minaj-and-snoop-dogg-songs-in-coffee-ads.html",
+   "title": "Universal Music Sues Ryze Over Unlicensed Nicki Minaj and Snoop Dogg Songs in Coffee Ads",
+   "link": "https://www.dancehallmag.com/2026/12/21/news/universal-music-sues-ryze-over-unlicensed-nicki-minaj-and-snoop-dogg-songs-in-coffee-ads.html",
+   "summary": "A woman raises a drink beside a sign promising free lattes, and Nicki Minaj’s “Want Some More” plays over the clip.",
+   "image": "https://www.dancehallmag.com/wp-content/uploads/2026/12/image-1336.png",
+   "date": "2026-12-21T13:28:00.000Z",
+   "source": "DancehallMag",
+   "sourceUrl": "https://www.dancehallmag.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.dancehallmag.com/2026/12/21/style/the-queen-majesty-riddim-history-producer-every-major-song-on-it.html",
+   "title": "The Queen Majesty Riddim: History, Producer & Every Major Song on It",
+   "link": "https://www.dancehallmag.com/2026/12/21/style/the-queen-majesty-riddim-history-producer-every-major-song-on-it.html",
+   "summary": "Few rhythms in Jamaican music carry themselves with as much grace as the Queen Majesty riddim.",
+   "image": "https://www.dancehallmag.com/wp-content/uploads/2026/12/image-1357.png",
+   "date": "2026-12-21T13:28:00.000Z",
+   "source": "DancehallMag",
+   "sourceUrl": "https://www.dancehallmag.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.dancehallmag.com/2026/12/21/style/the-drum-song-riddim-history-producer-and-every-major-song-on-it.html",
+   "title": "The Drum Song Riddim: History, Producer and Every Major Song on It",
+   "link": "https://www.dancehallmag.com/2026/12/21/style/the-drum-song-riddim-history-producer-and-every-major-song-on-it.html",
+   "summary": "Some riddims burn bright for one season and vanish. The drum song riddim keeps coming back.",
+   "image": "https://www.dancehallmag.com/wp-content/uploads/2026/12/image-1365.png",
+   "date": "2026-12-21T13:28:00.000Z",
+   "source": "DancehallMag",
+   "sourceUrl": "https://www.dancehallmag.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.dancehallmag.com/2026/12/21/style/the-far-east-riddim-history-producers-and-every-major-song-on-it.html",
+   "title": "The Far East Riddim: History, Producers and Every Major Song on It",
+   "link": "https://www.dancehallmag.com/2026/12/21/style/the-far-east-riddim-history-producers-and-every-major-song-on-it.html",
+   "summary": "Some riddims arrive, run a season and vanish. The Far East riddim never left. Born at Studio One and carried through every era of Jamaican music since, the far east riddim is one of those rolling, minor-key foundations…",
+   "image": "https://www.dancehallmag.com/wp-content/uploads/2026/12/image-1367.png",
+   "date": "2026-12-21T13:28:00.000Z",
    "source": "DancehallMag",
    "sourceUrl": "https://www.dancehallmag.com",
    "type": "news"
@@ -5352,160 +5503,6 @@
    "source": "Reggae Festival Guide",
    "sourceUrl": "https://reggaefestivalguide.com",
    "type": "news"
-  },
-  {
-   "id": "https://www.youtube.com/shorts/8BPTYKyW78I",
-   "title": "Die GRATITUDE Tour geht langsam zu Ende! ❤️🔥",
-   "link": "https://www.youtube.com/shorts/8BPTYKyW78I",
-   "summary": "Nur noch drei Städte haben wir vor uns und wir freuen uns auf die letzten gemeinsamen Abende mit euch. Wenn ihr dieses Jahr noch mit uns feiern wollt, kommt vorbei! Alle Termine und Tickets findet ihr über den Link in…",
-   "image": "https://i1.ytimg.com/vi/8BPTYKyW78I/hqdefault.jpg",
-   "date": "2026-11-12T17:55:08.000Z",
-   "source": "Gentleman",
-   "sourceUrl": "https://www.youtube.com/channel/UC8yFk-lV3yOXffwFASl8u3A",
-   "type": "artist"
-  },
-  {
-   "id": "https://www.youtube.com/shorts/RwSElXE1SWk",
-   "title": "Higher Learning (Rebel Music The Lyrics Tape)",
-   "link": "https://www.youtube.com/shorts/RwSElXE1SWk",
-   "summary": "",
-   "image": "https://i3.ytimg.com/vi/RwSElXE1SWk/hqdefault.jpg",
-   "date": "2026-11-12T15:31:28.000Z",
-   "source": "Kabaka Pyramid",
-   "sourceUrl": "https://www.youtube.com/channel/UCI4ftkrt4-lX__8PS5afdaQ",
-   "type": "artist"
-  },
-  {
-   "id": "https://www.youtube.com/shorts/pSbKbLdVtCk",
-   "title": "Now Trending!! Make Banger",
-   "link": "https://www.youtube.com/shorts/pSbKbLdVtCk",
-   "summary": "ALREADY TRENDING IN EGYPT!!! 🇪🇬🔥 “MAKE BANGER” 📈💥 HAVEN’T SEEN THE VIDEO YET? LINK IN BIO! 🚀 JAMAICA TO THE WORLD! 🇯🇲🌍 BUSY SIGNAL X MOHAMED RAMADAN ولّعها! 🔥 #MakeBanger #BusySignal #MohamedRamadan…",
-   "image": "https://i1.ytimg.com/vi/pSbKbLdVtCk/hqdefault.jpg",
-   "date": "2026-11-11T21:58:32.000Z",
-   "source": "Busy Signal",
-   "sourceUrl": "https://www.youtube.com/channel/UClNCIJZI3zfnuL7MD_q75Fg",
-   "type": "artist"
-  },
-  {
-   "id": "https://www.worldareggae.com/releases/new-albums/miriam-simone-releases-seven-track-ep-rise-up/",
-   "title": "Miriam Simone releases seven-track EP Rise Up",
-   "link": "https://www.worldareggae.com/releases/new-albums/miriam-simone-releases-seven-track-ep-rise-up/",
-   "summary": "Surnamese/Dutch artist Miriam Simone released her seven-track EP Rise Up on October 23, 2026. Produced by Sound System Club Ltd. and distributed by VPAL Music, the EP consists of a mix of roots reggae and dub, with…",
-   "image": "",
-   "date": "2026-11-11T14:54:47.000Z",
-   "source": "World A Reggae",
-   "sourceUrl": "https://worldareggae.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.worldareggae.com/releases/videoclips/psalm-35-jalifa-music-video/",
-   "title": "Psalm 35 – Jalifa (Music Video)",
-   "link": "https://www.worldareggae.com/releases/videoclips/psalm-35-jalifa-music-video/",
-   "summary": "Militancy and Rasta Livity in its purest form, Jalifa releases her latest work called “Psalm 35” on House of David Records & Izreal Records. The song is mixed & mastered By Tesla Rein1 and recorded at Kin Sound Studio…",
-   "image": "",
-   "date": "2026-11-11T14:46:08.000Z",
-   "source": "World A Reggae",
-   "sourceUrl": "https://worldareggae.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.worldareggae.com/releases/videoclips/kingston-city-dalwayne-ft-rik-jam-visualizer/",
-   "title": "Kingston City – Dalwayne ft. Rik Jam (Visualizer)",
-   "link": "https://www.worldareggae.com/releases/videoclips/kingston-city-dalwayne-ft-rik-jam-visualizer/",
-   "summary": "We can only applaud this new track by Dalwayne ft. Rik Jam, called “Kingston City”. The next generation of Roots Reggae artists are waiting to be booked and to perform all over the globe. This track is produced & mixed…",
-   "image": "",
-   "date": "2026-11-11T14:36:17.000Z",
-   "source": "World A Reggae",
-   "sourceUrl": "https://worldareggae.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.youtube.com/shorts/KeoFbJvBTfw",
-   "title": "MAKE BANGER OUT NOW",
-   "link": "https://www.youtube.com/shorts/KeoFbJvBTfw",
-   "summary": "🇯🇲🔥 JAMAICA TO EGYPT 🇪🇬 BUSY SIGNAL X MOHAMED RAMADAN “MAKE BANGER” OUT NOW! 🌍💥 Dancehall meets Arabic vibes! THIS ONE BAD! 🔥 🎬 FULL VISUALIZER OUT NOW! ولّعها! 🔥 #MakeBanger #BusySignal #MohamedRamadan…",
-   "image": "https://i4.ytimg.com/vi/KeoFbJvBTfw/hqdefault.jpg",
-   "date": "2026-11-11T05:40:02.000Z",
-   "source": "Busy Signal",
-   "sourceUrl": "https://www.youtube.com/channel/UClNCIJZI3zfnuL7MD_q75Fg",
-   "type": "artist"
-  },
-  {
-   "id": "https://www.youtube.com/shorts/EEbc9czDMic",
-   "title": "Kabaka Pyramid RAPPING on “Rebel Music”",
-   "link": "https://www.youtube.com/shorts/EEbc9czDMic",
-   "summary": "",
-   "image": "https://i2.ytimg.com/vi/EEbc9czDMic/hqdefault.jpg",
-   "date": "2026-11-09T17:05:32.000Z",
-   "source": "Kabaka Pyramid",
-   "sourceUrl": "https://www.youtube.com/channel/UCI4ftkrt4-lX__8PS5afdaQ",
-   "type": "artist"
-  },
-  {
-   "id": "https://reggaefestivalguide.com/jamaica-music-countdown-by-richard-richie-b-burgess-0-nov-6-12-2026/",
-   "title": "JAMAICA MUSIC COUNTDOWN – By Richard ‘Richie B’ Burgess – Nov 6 – 12, 2026",
-   "link": "https://reggaefestivalguide.com/jamaica-music-countdown-by-richard-richie-b-burgess-0-nov-6-12-2026/",
-   "summary": "",
-   "image": "https://reggaefestivalguide.com/wp-content/uploads/2026/11/images.jpg",
-   "date": "2026-11-07T23:14:22.000Z",
-   "source": "Reggae Festival Guide",
-   "sourceUrl": "https://reggaefestivalguide.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.youtube.com/shorts/1lcDKsCG40U",
-   "title": "www.chronixx.com",
-   "link": "https://www.youtube.com/shorts/1lcDKsCG40U",
-   "summary": "CHRONIXX IS LIVE IN BROOKLYN NYC --- NOVEMBER 25TH 2026 Get your tickets at www.chronixx.com",
-   "image": "https://i2.ytimg.com/vi/1lcDKsCG40U/hqdefault.jpg",
-   "date": "2026-11-07T20:02:51.000Z",
-   "source": "Chronixx",
-   "sourceUrl": "https://www.youtube.com/channel/UCJnYM0A1ec_yqU3vpNGWyAw",
-   "type": "artist"
-  },
-  {
-   "id": "https://www.youtube.com/watch?v=tA0-9Ua0ax8",
-   "title": "SAVIOUR (Jamaica Rehearsals 2026)",
-   "link": "https://www.youtube.com/watch?v=tA0-9Ua0ax8",
-   "summary": "CHRONIXX IS LIVE IN BROOKLYN NYC --- NOVEMBER 25TH 2026 Get your tickets at www.chronixx.com",
-   "image": "https://i1.ytimg.com/vi/tA0-9Ua0ax8/hqdefault.jpg",
-   "date": "2026-11-07T19:53:51.000Z",
-   "source": "Chronixx",
-   "sourceUrl": "https://www.youtube.com/channel/UCJnYM0A1ec_yqU3vpNGWyAw",
-   "type": "artist"
-  },
-  {
-   "id": "https://www.worldareggae.com/releases/videoclips/right-now-mojo-morgan-music-video/",
-   "title": "Right Now – Mojo Morgan (Music Video)",
-   "link": "https://www.worldareggae.com/releases/videoclips/right-now-mojo-morgan-music-video/",
-   "summary": "Morgan Heritage’s Mojo Morgan delivers a strong message with his latest release, Right Now. Inspired by students and young people around the world peacefully standing up for their rights, this dancehall track calls for…",
-   "image": "",
-   "date": "2026-11-07T05:25:48.000Z",
-   "source": "World A Reggae",
-   "sourceUrl": "https://worldareggae.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.youtube.com/watch?v=bGlL9gSMOyQ",
-   "title": "Alpha Blondy - Sebe Allah Yé - LIVE in Abidjan 2026",
-   "link": "https://www.youtube.com/watch?v=bGlL9gSMOyQ",
-   "summary": "Titre : SEBE ALLAH YE - Artiste : ALPHA BLONDY Album : Apartheid is nazism , 1985 LIVE in Parc des Expositions, Abidjan Côte d'Ivoire, October 2026 Subscribe to Alpha Blondy channel…",
-   "image": "https://i3.ytimg.com/vi/bGlL9gSMOyQ/hqdefault.jpg",
-   "date": "2026-11-06T13:00:57.000Z",
-   "source": "Alpha Blondy",
-   "sourceUrl": "https://www.youtube.com/channel/UCjMXU4xk8Zmhr2ePTkcn7dA",
-   "type": "artist"
-  },
-  {
-   "id": "https://www.youtube.com/shorts/Tvdoi24fvOI",
-   "title": "CHRONIXX LIVE IN BROOKLYN -- NOV 25TH 2026",
-   "link": "https://www.youtube.com/shorts/Tvdoi24fvOI",
-   "summary": "NOVEMBER 25TH 2026 THE NYC RETURN Get your Tickets at www.chronixx.com",
-   "image": "https://i1.ytimg.com/vi/Tvdoi24fvOI/hqdefault.jpg",
-   "date": "2026-11-05T22:42:49.000Z",
-   "source": "Chronixx",
-   "sourceUrl": "https://www.youtube.com/channel/UCJnYM0A1ec_yqU3vpNGWyAw",
-   "type": "artist"
   }
  ]
 }
