@@ -1,7 +1,34 @@
 {
- "updated": "2026-12-20T18:47:53.964Z",
- "failed": [],
+ "updated": "2026-12-21T14:48:21.446Z",
+ "failed": [
+  "Reggae Festival Guide",
+  "World A Reggae",
+  "Jamworld876",
+  "Jamaica Observer"
+ ],
  "items": [
+  {
+   "id": "https://thepier.org/sublime-closes-out-a-monumental-2026-alongside-slightly-stoopid-live-review/?utm_source=rss&utm_medium=rss&utm_campaign=sublime-closes-out-a-monumental-2026-alongside-slightly-stoopid-live-review",
+   "title": "Sublime Closes Out a Monumental 2026 Alongside Slightly Stoopid [Live Review]",
+   "link": "https://thepier.org/sublime-closes-out-a-monumental-2026-alongside-slightly-stoopid-live-review/?utm_source=rss&utm_medium=rss&utm_campaign=sublime-closes-out-a-monumental-2026-alongside-slightly-stoopid-live-review",
+   "summary": "If 2026 has proven anything, it’s that the demand for Sublime extends well beyond nostalgia. Thirty years after the release of their iconic self-titled album, the Long Beach legends have … The post Sublime Closes Out a…",
+   "image": "http://thepier.org/wp-content/uploads/2026/12/Sublime-Live-Photos-5-800x576.jpg",
+   "date": "2026-12-21T14:33:09.000Z",
+   "source": "The Pier",
+   "sourceUrl": "https://thepier.org",
+   "type": "news"
+  },
+  {
+   "id": "https://www.dancehallmag.com/2026/12/21/news/vybz-kartel-says-the-sun-is-out-now-and-he-wants-you-to-sign-up.html",
+   "title": "Vybz Kartel Says ‘The Sun’ Is Out Now, and He Wants You to “Sign Up”",
+   "link": "https://www.dancehallmag.com/2026/12/21/news/vybz-kartel-says-the-sun-is-out-now-and-he-wants-you-to-sign-up.html",
+   "summary": "Vybz Kartel isn’t doing elaborate rollouts these days. He announced “The Sun” on Instagram with one flirty line: “#signup ✍️ with me Baby🥰..in",
+   "image": "",
+   "date": "2026-12-21T13:29:00.000Z",
+   "source": "DancehallMag",
+   "sourceUrl": "https://www.dancehallmag.com",
+   "type": "news"
+  },
   {
    "id": "https://www.dailyreggae.com/news/song-of-the-week-new-day-dawning-by-demolition-sound-foundation",
    "title": "Song of the Week: “New Day Dawning” by Demolition Sound Foundation",
@@ -5478,28 +5505,6 @@
    "date": "2026-11-05T18:00:00.000Z",
    "source": "World A Reggae",
    "sourceUrl": "https://worldareggae.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.dailyreggae.com/news/daily-reggae-playlist-pick-mystic-marley-delivers-a-soulful-and-healing-vibe-with-in-love",
-   "title": "Daily Reggae Playlist Pick: Mystic Marley delivers a soulful and healing vibe with “In Love”",
-   "link": "https://www.dailyreggae.com/news/daily-reggae-playlist-pick-mystic-marley-delivers-a-soulful-and-healing-vibe-with-in-love",
-   "summary": "I'm loving the soulful sound and beautiful vibe of Mystic Marley's new single, “In Love”. The track blends roots reggae with contemporary R&B influences, creating a smooth and heartfelt listening experience.",
-   "image": "https://images.squarespace-cdn.com/content/v1/5f9dc79dad6f4468ae52de14/1793844541868-LE0EDLATPQ0U53QB86MH/Mystic+Marley+Playlist+Pick.png?format=1500w",
-   "date": "2026-11-05T02:09:55.000Z",
-   "source": "Daily Reggae",
-   "sourceUrl": "https://dailyreggae.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.dailyreggae.com/news/feel-the-peaceful-vibes-and-smooth-sound-of-damian-jr-gong-marleys-no-better-riddim",
-   "title": "Feel the Peaceful Vibes and Smooth Sound of Damian “Jr. Gong” Marley’s “No Better Riddim”",
-   "link": "https://www.dailyreggae.com/news/feel-the-peaceful-vibes-and-smooth-sound-of-damian-jr-gong-marleys-no-better-riddim",
-   "summary": "Damian “Jr. Gong” Marley has brought together an incredible lineup of reggae talent for No Better Riddim, a 16-track compilation released October 16 via Ghetto Youths International.",
-   "image": "https://images.squarespace-cdn.com/content/v1/5f9dc79dad6f4468ae52de14/1793630504814-PZYBMXZUQY1KAHPVLXFU/unnamed+%286%29.jpg?format=1500w",
-   "date": "2026-11-02T14:43:48.000Z",
-   "source": "Daily Reggae",
-   "sourceUrl": "https://dailyreggae.com",
    "type": "news"
   }
  ]
