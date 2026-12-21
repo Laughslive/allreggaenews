@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-21T18:47:54.747Z",
+ "updated": "2026-12-21T20:47:57.480Z",
  "failed": [
   "Jamaica Observer"
  ],
  "items": [
+  {
+   "id": "https://www.youtube.com/shorts/_N3MH6AgAs8",
+   "title": "30 years strong, bringing dancehall from Jamaica to di world! 🇯🇲🔥🔥 What can dem #SayToMe",
+   "link": "https://www.youtube.com/shorts/_N3MH6AgAs8",
+   "summary": "",
+   "image": "https://i4.ytimg.com/vi/_N3MH6AgAs8/hqdefault.jpg",
+   "date": "2026-12-21T19:16:29.000Z",
+   "source": "Sean Paul",
+   "sourceUrl": "https://www.youtube.com/channel/UCkdc7gHpavxpgGalxKbgSHA",
+   "type": "artist"
+  },
   {
    "id": "https://www.youtube.com/watch?v=76RzBtwUwDs",
    "title": "Anthony B - Cape Town South Africa Road Trip!",
@@ -5492,17 +5503,6 @@
    "source": "Vybz Kartel",
    "sourceUrl": "https://www.youtube.com/channel/UCZZx2Uaheeu1OGUBbWSbnPg",
    "type": "artist"
-  },
-  {
-   "id": "https://reggaefestivalguide.com/don-carlos-and-junior-toots-performing-live-at-the-catalyst-in-santa-cruz-on-november-38/",
-   "title": "Don Carlos and Junior Toots Performing Live at The Catalyst in Santa Cruz on November 28",
-   "link": "https://reggaefestivalguide.com/don-carlos-and-junior-toots-performing-live-at-the-catalyst-in-santa-cruz-on-november-38/",
-   "summary": "The Catalyst presents DON CARLOS & JUNIOR TOOTS live in concert for ages 16 and up reggae fans on SATURDAY, NOVEMBER 28th. Doors are at 7 pm Show: 8 pm DON CARLOS Reggae legend Don Carlos, a founding member of Black…",
-   "image": "",
-   "date": "2026-11-13T12:06:09.000Z",
-   "source": "Reggae Festival Guide",
-   "sourceUrl": "https://reggaefestivalguide.com",
-   "type": "news"
   }
  ]
 }
