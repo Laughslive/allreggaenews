@@ -1,6 +1,9 @@
 {
- "updated": "2026-12-22T16:47:54.242Z",
- "failed": [],
+ "updated": "2026-12-22T18:48:21.336Z",
+ "failed": [
+  "DancehallMag",
+  "World A Reggae"
+ ],
  "items": [
   {
    "id": "https://thepier.org/the-pier-staff-best-albums-of-2026-by-adam-viola/?utm_source=rss&utm_medium=rss&utm_campaign=the-pier-staff-best-albums-of-2026-by-adam-viola",
@@ -754,7 +757,7 @@
    "id": "https://www.jamaicaobserver.com/2026/12/20/audia-spencer-browns-debut-album-arrives-february/",
    "title": "Audia Spencer-Brown’s debut album arrives in February",
    "link": "https://www.jamaicaobserver.com/2026/12/20/audia-spencer-browns-debut-album-arrives-february/",
-   "summary": "Audia Spencer-Brown’s debut album arrives in February",
+   "summary": "",
    "image": "https://www.jamaicaobserver.com/jamaicaobserver/news/wp-content/uploads/sites/4/2026/12/122c6757ffe2c7434f2e11136da7f99a.jpg",
    "date": "2026-12-20T05:02:00.000Z",
    "source": "Jamaica Observer",
