@@ -1,9 +1,18 @@
 {
- "updated": "2026-12-23T18:48:13.043Z",
- "failed": [
-  "Jamworld876"
- ],
+ "updated": "2026-12-23T20:47:58.398Z",
+ "failed": [],
  "items": [
+  {
+   "id": "https://www.youtube.com/watch?v=dPCioAmyr7k",
+   "title": "Anthony B -Road Trip in Cape Town South Africa",
+   "link": "https://www.youtube.com/watch?v=dPCioAmyr7k",
+   "summary": "",
+   "image": "https://i1.ytimg.com/vi/dPCioAmyr7k/hqdefault.jpg",
+   "date": "2026-12-23T20:37:00.000Z",
+   "source": "Anthony B",
+   "sourceUrl": "https://www.youtube.com/channel/UCc092qY41UneCEyt0MVLFjg",
+   "type": "artist"
+  },
   {
    "id": "https://reggaefestivalguide.com/rememb-reggae-on-the-river-has-announced-new-dates-for-2027-june-25-27-at-county-line-ranch-in-humboldt-county-ering-where-we-come-from-reggae-on-the-river-2026/",
    "title": "Remembering Where We Come From – Reggae on the River 2026",
@@ -5492,17 +5501,6 @@
    "source": "The Pier",
    "sourceUrl": "https://thepier.org",
    "type": "news"
-  },
-  {
-   "id": "https://www.youtube.com/shorts/0KpM4cMDX1E",
-   "title": "Got moves on di stage and on di court 🔥🎾",
-   "link": "https://www.youtube.com/shorts/0KpM4cMDX1E",
-   "summary": "",
-   "image": "https://i1.ytimg.com/vi/0KpM4cMDX1E/hqdefault.jpg",
-   "date": "2026-11-25T20:57:56.000Z",
-   "source": "Sean Paul",
-   "sourceUrl": "https://www.youtube.com/channel/UCkdc7gHpavxpgGalxKbgSHA",
-   "type": "artist"
   }
  ]
 }
