@@ -1,9 +1,6 @@
 {
- "updated": "2026-12-23T14:48:20.682Z",
- "failed": [
-  "DancehallMag",
-  "World A Reggae"
- ],
+ "updated": "2026-12-23T16:47:57.509Z",
+ "failed": [],
  "items": [
   {
    "id": "https://thepier.org/mishka-blends-roots-reggae-soul-and-folk-on-new-single-open-up-the-gates/?utm_source=rss&utm_medium=rss&utm_campaign=mishka-blends-roots-reggae-soul-and-folk-on-new-single-open-up-the-gates",
@@ -36,6 +33,182 @@
    "date": "2026-12-23T14:36:00.000Z",
    "source": "Jamaica Observer",
    "sourceUrl": "https://www.jamaicaobserver.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.dancehallmag.com/2026/12/23/news/lagos-police-invite-burna-boy-for-questioning-over-viral-video.html",
+   "title": "Lagos Police Invite Burna Boy for Questioning Over Viral Video",
+   "link": "https://www.dancehallmag.com/2026/12/23/news/lagos-police-invite-burna-boy-for-questioning-over-viral-video.html",
+   "summary": "Burna Boy was reportedly the one being blocked on the road, yet he is now the one being asked to show up at the police station.",
+   "image": "https://www.dancehallmag.com/wp-content/uploads/2026/12/image-1492.png",
+   "date": "2026-12-23T13:00:00.000Z",
+   "source": "DancehallMag",
+   "sourceUrl": "https://www.dancehallmag.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.dancehallmag.com/2026/12/23/features/interviews/bounty-killer-names-malie-donn-and-skippa-as-dancehalls-next-big-stars-calls-for-annual-forever-1ne-festival.html",
+   "title": "Bounty Killer Names Malie Donn and Skippa as Dancehall’s Next Big Stars, Calls for Annual Forever 1ne Festival",
+   "link": "https://www.dancehallmag.com/2026/12/23/features/interviews/bounty-killer-names-malie-donn-and-skippa-as-dancehalls-next-big-stars-calls-for-annual-forever-1ne-festival.html",
+   "summary": "Bounty Killer has seen a lot of young deejays come and go, so when he says a newcomer works a trap riddim like it’s a 90s rhythm, people tend to listen.",
+   "image": "https://www.dancehallmag.com/wp-content/uploads/2026/12/image-1487.png",
+   "date": "2026-12-23T13:00:00.000Z",
+   "source": "DancehallMag",
+   "sourceUrl": "https://www.dancehallmag.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.dancehallmag.com/2026/12/23/news/shyne-and-50-cent-among-12-pardoned-by-new-york-governor-kathy-hochul.html",
+   "title": "Shyne and 50 Cent Among 12 Pardoned by New York Governor Kathy Hochul",
+   "link": "https://www.dancehallmag.com/2026/12/23/news/shyne-and-50-cent-among-12-pardoned-by-new-york-governor-kathy-hochul.html",
+   "summary": "Natania Reuben has spent years insisting that the man who shot her in the face at Club New York was Sean “Diddy” Combs, not Shyne.",
+   "image": "https://www.dancehallmag.com/wp-content/uploads/2026/12/image-1485.png",
+   "date": "2026-12-23T13:00:00.000Z",
+   "source": "DancehallMag",
+   "sourceUrl": "https://www.dancehallmag.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.dancehallmag.com/2026/12/23/news/appeals-judge-questions-drakes-bid-to-revive-not-like-us-defamation-suit-against-umg.html",
+   "title": "Appeals Judge Questions Drake’s Bid to Revive ‘Not Like Us’ Defamation Suit Against UMG",
+   "link": "https://www.dancehallmag.com/2026/12/23/news/appeals-judge-questions-drakes-bid-to-revive-not-like-us-defamation-suit-against-umg.html",
+   "summary": "A federal appeals judge seemed stuck on one question Friday: if Drake invited the attack, why should the record label pay for it?",
+   "image": "https://www.dancehallmag.com/wp-content/uploads/2026/12/image-1481.png",
+   "date": "2026-12-23T13:00:00.000Z",
+   "source": "DancehallMag",
+   "sourceUrl": "https://www.dancehallmag.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.dancehallmag.com/2026/12/23/news/tragedy-khadafi-queensbridge-rap-pioneer-who-worked-with-nas-and-mobb-deep-dies-at-55.html",
+   "title": "Tragedy Khadafi, Queensbridge Rap Pioneer Who Worked With Nas and Mobb Deep, Dies at 55",
+   "link": "https://www.dancehallmag.com/2026/12/23/news/tragedy-khadafi-queensbridge-rap-pioneer-who-worked-with-nas-and-mobb-deep-dies-at-55.html",
+   "summary": "Long before Nas put “Illmatic” on the cover of one of rap’s most studied debut albums, a teenager from the Queensbridge projects was already saying the word on wax.",
+   "image": "https://www.dancehallmag.com/wp-content/uploads/2026/12/img-465-2.jpg",
+   "date": "2026-12-23T13:00:00.000Z",
+   "source": "DancehallMag",
+   "sourceUrl": "https://www.dancehallmag.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.dancehallmag.com/2026/12/23/news/keffe-ds-tupac-murder-appeal-still-lists-late-lawyer-as-court-deadline-nears.html",
+   "title": "Keffe D’s Tupac Murder Appeal Still Lists Late Lawyer as Court Deadline Nears",
+   "link": "https://www.dancehallmag.com/2026/12/23/news/keffe-ds-tupac-murder-appeal-still-lists-late-lawyer-as-court-deadline-nears.html",
+   "summary": "The man convicted of killing Tupac Shakur is fighting that verdict with a lawyer who is no longer alive, at least on paper.",
+   "image": "https://www.dancehallmag.com/wp-content/uploads/2026/12/image-1464.png",
+   "date": "2026-12-23T13:00:00.000Z",
+   "source": "DancehallMag",
+   "sourceUrl": "https://www.dancehallmag.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.dancehallmag.com/2026/12/23/news/beenie-man-wants-the-christmas-anthem-of-2026-and-just-dropped-beenie-christmas-to-get-it.html",
+   "title": "Beenie Man Wants the Christmas Anthem of 2026 and Just Dropped ‘Beenie Christmas’ to Get It",
+   "link": "https://www.dancehallmag.com/2026/12/23/news/beenie-man-wants-the-christmas-anthem-of-2026-and-just-dropped-beenie-christmas-to-get-it.html",
+   "summary": "Beenie Man isn’t easing into the holidays quietly. The self-styled King of Dancehall has released a new single called “Beenie Christmas,” and he’s openly aiming for it to become “the Christmas anthem of 2026.”",
+   "image": "https://www.dancehallmag.com/wp-content/uploads/2026/12/image-1458.png",
+   "date": "2026-12-23T13:00:00.000Z",
+   "source": "DancehallMag",
+   "sourceUrl": "https://www.dancehallmag.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.dancehallmag.com/2026/12/23/news/spice-taps-posh-morris-for-savvy-on-perpetual-vol-1.html",
+   "title": "Spice Taps Posh Morris for ‘Savvy’ on Perpetual Vol. 1",
+   "link": "https://www.dancehallmag.com/2026/12/23/news/spice-taps-posh-morris-for-savvy-on-perpetual-vol-1.html",
+   "summary": "Spice is letting the tracklist trickle out one name at a time, and the latest reveal sits at number nine.",
+   "image": "https://www.dancehallmag.com/wp-content/uploads/2026/12/image-1450.png",
+   "date": "2026-12-23T13:00:00.000Z",
+   "source": "DancehallMag",
+   "sourceUrl": "https://www.dancehallmag.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.dancehallmag.com/2026/12/23/news/spice-reveals-turbo-collab-with-pamputtae-on-perpetual-vol-1.html",
+   "title": "Spice Reveals ‘Turbo’ Collab with Pamputtae on Perpetual Vol. 1",
+   "link": "https://www.dancehallmag.com/2026/12/23/news/spice-reveals-turbo-collab-with-pamputtae-on-perpetual-vol-1.html",
+   "summary": "Spice has a thing for the number 10. The Queen of Dancehall just confirmed that “Turbo,” her collaboration with Pamputtae, sits at track No.",
+   "image": "https://www.dancehallmag.com/wp-content/uploads/2026/12/image-1452.png",
+   "date": "2026-12-23T13:00:00.000Z",
+   "source": "DancehallMag",
+   "sourceUrl": "https://www.dancehallmag.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.dancehallmag.com/2026/12/23/news/spice-confirms-monifa-collab-fling-it-up-on-perpetual-vol-1.html",
+   "title": "Spice Confirms Monifa Collab ‘Fling It Up’ on Perpetual Vol. 1",
+   "link": "https://www.dancehallmag.com/2026/12/23/news/spice-confirms-monifa-collab-fling-it-up-on-perpetual-vol-1.html",
+   "summary": "Spice is revealing her next album one detail at a time, and the latest piece is specific.",
+   "image": "https://www.dancehallmag.com/wp-content/uploads/2026/12/image-1454.png",
+   "date": "2026-12-23T13:00:00.000Z",
+   "source": "DancehallMag",
+   "sourceUrl": "https://www.dancehallmag.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.dancehallmag.com/2026/12/23/news/spice-and-jmula-j-link-on-money-man-from-perpetual-vol-1.html",
+   "title": "Spice and Jmula J Link on ‘Money Man’ from Perpetual Vol. 1",
+   "link": "https://www.dancehallmag.com/2026/12/23/news/spice-and-jmula-j-link-on-money-man-from-perpetual-vol-1.html",
+   "summary": "Spice didn’t announce her latest collaboration with a press run. She did it with one short Instagram caption tagging @jmulajmusic, naming the song “Money Man” and placing it at track 12 on something called Perpetual…",
+   "image": "https://www.dancehallmag.com/wp-content/uploads/2026/12/image-1456.png",
+   "date": "2026-12-23T13:00:00.000Z",
+   "source": "DancehallMag",
+   "sourceUrl": "https://www.dancehallmag.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.dancehallmag.com/2026/12/23/news/spice-reveals-starr-doll-collab-anything-on-perpetual-vol-1.html",
+   "title": "Spice Reveals Starr Doll Collab ‘Anything’ on Perpetual Vol. 1",
+   "link": "https://www.dancehallmag.com/2026/12/23/news/spice-reveals-starr-doll-collab-anything-on-perpetual-vol-1.html",
+   "summary": "Spice isn’t wasting words on this one. In a short Instagram post, she tagged @starrrdollofficial and confirmed the pair have a song together called “Anything,” sitting at track 11 on Perpetual Vol.",
+   "image": "https://www.dancehallmag.com/wp-content/uploads/2026/12/spice-297-1.jpg",
+   "date": "2026-12-23T13:00:00.000Z",
+   "source": "DancehallMag",
+   "sourceUrl": "https://www.dancehallmag.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.dancehallmag.com/2026/12/23/style/the-poco-man-jam-riddim-history-producer-and-every-major-song-on-it.html",
+   "title": "The Poco Man Jam Riddim: History, Producer and Every Major Song on It",
+   "link": "https://www.dancehallmag.com/2026/12/23/style/the-poco-man-jam-riddim-history-producer-and-every-major-song-on-it.html",
+   "summary": "Some riddims arrive, have their season and fade. The Poco Man Jam riddim refused to. Built by Steely & Clevie as the 1980s turned into the 1990s, it carried Gregory Peck’s original tune, Shabba Ranks’ “Trailer Load A…",
+   "image": "https://www.dancehallmag.com/wp-content/uploads/2026/12/image-1495.png",
+   "date": "2026-12-23T13:00:00.000Z",
+   "source": "DancehallMag",
+   "sourceUrl": "https://www.dancehallmag.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.dancehallmag.com/2026/12/23/style/the-hot-this-year-riddim-history-producer-every-major-song-on-it.html",
+   "title": "The Hot This Year Riddim: History, Producer & Every Major Song on It",
+   "link": "https://www.dancehallmag.com/2026/12/23/style/the-hot-this-year-riddim-history-producer-every-major-song-on-it.html",
+   "summary": "Some riddims announce themselves before the first deejay opens his mouth. The Hot This Year Riddim is one of them: a rolling, drum-heavy bed that made early nineties dances feel like a stampede.",
+   "image": "https://www.dancehallmag.com/wp-content/uploads/2026/12/image-1497.png",
+   "date": "2026-12-23T13:00:00.000Z",
+   "source": "DancehallMag",
+   "sourceUrl": "https://www.dancehallmag.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.dancehallmag.com/2026/12/23/style/the-pick-up-the-pace-riddim-why-fans-really-mean-pick-up-the-pieces.html",
+   "title": "The Pick Up the Pace Riddim: Why Fans Really Mean Pick Up the Pieces",
+   "link": "https://www.dancehallmag.com/2026/12/23/style/the-pick-up-the-pace-riddim-why-fans-really-mean-pick-up-the-pieces.html",
+   "summary": "Somewhere between a half-remembered bassline and a quick search, a lot of fans land on the phrase “pick up the pace riddim.”",
+   "image": "https://www.dancehallmag.com/wp-content/uploads/2026/12/image-1501.png",
+   "date": "2026-12-23T13:00:00.000Z",
+   "source": "DancehallMag",
+   "sourceUrl": "https://www.dancehallmag.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.dancehallmag.com/2026/12/23/features/interviews/khago-credits-beenie-man-with-launching-his-career-from-stadium-call-out-to-new-york.html",
+   "title": "Khago Credits Beenie Man With Launching His Career, From Stadium Call-Out to New York",
+   "link": "https://www.dancehallmag.com/2026/12/23/features/interviews/khago-credits-beenie-man-with-launching-his-career-from-stadium-call-out-to-new-york.html",
+   "summary": "Khago is giving Beenie Man much of the credit for his rise. The singer has detailed how the dancehall veteran pulled him onstage at a Jamaican stadium show, corrected the way he delivered his breakout song, and later…",
+   "image": "https://www.dancehallmag.com/wp-content/uploads/2026/12/image-1475.png",
+   "date": "2026-12-23T13:00:00.000Z",
+   "source": "DancehallMag",
+   "sourceUrl": "https://www.dancehallmag.com",
    "type": "news"
   },
   {
@@ -823,7 +996,7 @@
    "id": "https://www.jamaicaobserver.com/2026/12/20/audia-spencer-browns-debut-album-arrives-february/",
    "title": "Audia Spencer-Brown’s debut album arrives in February",
    "link": "https://www.jamaicaobserver.com/2026/12/20/audia-spencer-browns-debut-album-arrives-february/",
-   "summary": "",
+   "summary": "Audia Spencer-Brown’s debut album arrives in February",
    "image": "https://www.jamaicaobserver.com/jamaicaobserver/news/wp-content/uploads/sites/4/2026/12/122c6757ffe2c7434f2e11136da7f99a.jpg",
    "date": "2026-12-20T05:02:00.000Z",
    "source": "Jamaica Observer",
@@ -5328,182 +5501,6 @@
    "source": "Romain Virgo",
    "sourceUrl": "https://www.youtube.com/channel/UCNXGIGg0Ta2YGGjXKFgBFbg",
    "type": "artist"
-  },
-  {
-   "id": "https://www.youtube.com/shorts/uzgc3Qg-fKk",
-   "title": "Mission Bayfest 2026",
-   "link": "https://www.youtube.com/shorts/uzgc3Qg-fKk",
-   "summary": "Sunset in San Diego @bayfestsd 🌅",
-   "image": "https://i2.ytimg.com/vi/uzgc3Qg-fKk/hqdefault.jpg",
-   "date": "2026-11-25T16:21:11.000Z",
-   "source": "SOJA",
-   "sourceUrl": "https://www.youtube.com/channel/UCgddxQLG00q-4z_0sjGNQxw",
-   "type": "artist"
-  },
-  {
-   "id": "https://thepier.org/15-highlights-from-sublimes-inaugural-reef-madness-cruise/?utm_source=rss&utm_medium=rss&utm_campaign=15-highlights-from-sublimes-inaugural-reef-madness-cruise",
-   "title": "15 Highlights From Sublime’s Inaugural Reef Madness Cruise",
-   "link": "https://thepier.org/15-highlights-from-sublimes-inaugural-reef-madness-cruise/?utm_source=rss&utm_medium=rss&utm_campaign=15-highlights-from-sublimes-inaugural-reef-madness-cruise",
-   "summary": "From celebrating 30 years of Sublime’s self-titled album to surprise performances, late-night punk rock shows, and a major announcement for 2027, Reef Madness was four days of music, mayhem, and … The post 15 Highlights…",
-   "image": "http://thepier.org/wp-content/uploads/2026/11/IMG_6028.jpg",
-   "date": "2026-11-25T15:00:42.000Z",
-   "source": "The Pier",
-   "sourceUrl": "https://thepier.org",
-   "type": "news"
-  },
-  {
-   "id": "https://www.dailyreggae.com/news/plan-a-music-getaway-to-texas-for-reggae-rise-up",
-   "title": "Plan a music getaway to Texas for Reggae Rise Up",
-   "link": "https://www.dailyreggae.com/news/plan-a-music-getaway-to-texas-for-reggae-rise-up",
-   "summary": "Plan a music getaway to Texas for Reggae Rise Up. The 2027 festival will take place in Dallas on April 17 and Austin on April 18 and marks the first Reggae Rise Up events in the state.",
-   "image": "https://images.squarespace-cdn.com/content/v1/5f9dc79dad6f4468ae52de14/1795618043242-IGCVJ603RMOVREKC624F/RRUTX27_Lineup_Static_Stoopid_SQ.jpg?format=1500w",
-   "date": "2026-11-25T14:58:17.000Z",
-   "source": "Daily Reggae",
-   "sourceUrl": "https://dailyreggae.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.dailyreggae.com/news/larix-showcases-major-star-power-in-my-corner-ft-kabaka-pyramid",
-   "title": "Larix showcases major star power in “My Corner” ft. Kabaka Pyramid",
-   "link": "https://www.dailyreggae.com/news/larix-showcases-major-star-power-in-my-corner-ft-kabaka-pyramid",
-   "summary": "Larix showcases major star power in “My Corner” ft. Kabaka Pyramid. This is one of my favorite releases of the year and I am loving the song’s motivational message to keep going through the ups and downs.",
-   "image": "https://images.squarespace-cdn.com/content/v1/5f9dc79dad6f4468ae52de14/1795617184782-O7RSK6QUCA64U3C9HIO9/5A709D88-E134-44B8-9061-C8BEF1E5DC94.JPG?format=1500w",
-   "date": "2026-11-25T14:42:44.000Z",
-   "source": "Daily Reggae",
-   "sourceUrl": "https://dailyreggae.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.dailyreggae.com/news/find-strength-while-listening-to-mojo-morgans-inspiring-track-right-now",
-   "title": "Find strength while listening to Mojo Morgan’s inspiring track, “Right Now”",
-   "link": "https://www.dailyreggae.com/news/find-strength-while-listening-to-mojo-morgans-inspiring-track-right-now",
-   "summary": "Find strength while listening to Mojo Morgan’s inspiring track, “Right Now”.",
-   "image": "https://images.squarespace-cdn.com/content/v1/5f9dc79dad6f4468ae52de14/1795617139601-WW3OBUZ6JY4M20JBAUQK/IMG_1623+%281%29.JPG?format=1500w",
-   "date": "2026-11-25T14:38:33.000Z",
-   "source": "Daily Reggae",
-   "sourceUrl": "https://dailyreggae.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.youtube.com/shorts/XgbEq_2gL14",
-   "title": "Classic foundation. New story music 🎶 #reggae #reggaemusic #dennisbrown #promisedland #rootsreggae",
-   "link": "https://www.youtube.com/shorts/XgbEq_2gL14",
-   "summary": "",
-   "image": "https://i1.ytimg.com/vi/XgbEq_2gL14/hqdefault.jpg",
-   "date": "2026-11-24T21:11:34.000Z",
-   "source": "Romain Virgo",
-   "sourceUrl": "https://www.youtube.com/channel/UCNXGIGg0Ta2YGGjXKFgBFbg",
-   "type": "artist"
-  },
-  {
-   "id": "https://thepier.org/mynd-reader-make-tv-debut-on-cbs-saturday-mornings-sessions/?utm_source=rss&utm_medium=rss&utm_campaign=mynd-reader-make-tv-debut-on-cbs-saturday-mornings-sessions",
-   "title": "Mynd Reader Make TV Debut On CBS Saturday Morning’s Sessions",
-   "link": "https://thepier.org/mynd-reader-make-tv-debut-on-cbs-saturday-mornings-sessions/?utm_source=rss&utm_medium=rss&utm_campaign=mynd-reader-make-tv-debut-on-cbs-saturday-mornings-sessions",
-   "summary": "Roots-rock band Mynd Reader made their national television debut this past Saturday on CBS Saturday Morning’s Saturday Sessions, performing three tracks of their brand new EP, Sunday Drive, a six-song … The post Mynd…",
-   "image": "http://thepier.org/wp-content/uploads/2026/11/Mynd-Reader-Promo-2026.jpg",
-   "date": "2026-11-24T15:03:13.000Z",
-   "source": "The Pier",
-   "sourceUrl": "https://thepier.org",
-   "type": "news"
-  },
-  {
-   "id": "https://www.worldareggae.com/releases/videoclips/house-of-dread-dahvid-slur-music-video/",
-   "title": "House Of Dread – Dahvid Slur (Music Video)",
-   "link": "https://www.worldareggae.com/releases/videoclips/house-of-dread-dahvid-slur-music-video/",
-   "summary": "One of the current more authentic roots artists in our humble opinion, Dahvid Slur of Trench Towns New Age Rockaz just dropped another incredible roots tune with “House of Dread, the first Single from his already highly…",
-   "image": "",
-   "date": "2026-11-24T05:38:26.000Z",
-   "source": "World A Reggae",
-   "sourceUrl": "https://worldareggae.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.worldareggae.com/releases/videoclips/my-chalice-roe-summerz-music-video/",
-   "title": "My Chalice – Roe Summerz (Music Video)",
-   "link": "https://www.worldareggae.com/releases/videoclips/my-chalice-roe-summerz-music-video/",
-   "summary": "Roe Summerz presents his official music video for My Chalice, produced by Adaba Entertainment and released through Camp Habitat Records. The video was directed and produced by KINGDIGG (a moniker used by Protoje), shot…",
-   "image": "",
-   "date": "2026-11-24T05:30:06.000Z",
-   "source": "World A Reggae",
-   "sourceUrl": "https://worldareggae.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.worldareggae.com/releases/videoclips/mari-matrimony-yaadcore-visualizer/",
-   "title": "Mari Matrimony – Yaadcore (Visualizer)",
-   "link": "https://www.worldareggae.com/releases/videoclips/mari-matrimony-yaadcore-visualizer/",
-   "summary": "Almost creating his own genre, Herb connoisseur Yaadcore once again shares his love for the sacred herb on the Tangie Riddim, released to celebrate 420. Yaadcore always creates that perfect dubby, woozy vibe to sit…",
-   "image": "",
-   "date": "2026-11-24T05:19:51.000Z",
-   "source": "World A Reggae",
-   "sourceUrl": "https://worldareggae.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.worldareggae.com/releases/new-albums/jah-lil-releases-solid-12-track-in-the-present-album/",
-   "title": "Jah Lil releases solid 12-track ‘In The Present’ album.",
-   "link": "https://www.worldareggae.com/releases/new-albums/jah-lil-releases-solid-12-track-in-the-present-album/",
-   "summary": "Ever since his first live performance in the Netherlands during Duane Stephenson’s Exile to Dreadites European Tour, and with songs like One Wrong One Right (2017), Jah Lil has impressed World A Reggae with his own…",
-   "image": "",
-   "date": "2026-11-24T05:07:38.000Z",
-   "source": "World A Reggae",
-   "sourceUrl": "https://worldareggae.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.youtube.com/shorts/Sz9pEFDPfBs",
-   "title": "Love isn’t perfect. It’s persistent. #reggae #reggaemusic #loversrock #rootsreggae #thevirgos",
-   "link": "https://www.youtube.com/shorts/Sz9pEFDPfBs",
-   "summary": "",
-   "image": "https://i4.ytimg.com/vi/Sz9pEFDPfBs/hqdefault.jpg",
-   "date": "2026-11-23T18:23:07.000Z",
-   "source": "Romain Virgo",
-   "sourceUrl": "https://www.youtube.com/channel/UCNXGIGg0Ta2YGGjXKFgBFbg",
-   "type": "artist"
-  },
-  {
-   "id": "https://www.youtube.com/shorts/wKVap0inAn0",
-   "title": "Much love ‘Ohana ❤️🙏 Black Friday sale is here & we’ve got some special things to share with you! 🎶",
-   "link": "https://www.youtube.com/shorts/wKVap0inAn0",
-   "summary": "",
-   "image": "https://i4.ytimg.com/vi/wKVap0inAn0/hqdefault.jpg",
-   "date": "2026-11-23T17:59:11.000Z",
-   "source": "Mike Love",
-   "sourceUrl": "https://www.youtube.com/channel/UCf3r4Ti2ezy9yW0MFoCgLfQ",
-   "type": "artist"
-  },
-  {
-   "id": "https://www.youtube.com/shorts/a1wU-2ZI80M",
-   "title": "Strength to Survive - SOJA",
-   "link": "https://www.youtube.com/shorts/a1wU-2ZI80M",
-   "summary": "Looking back at 𝑆𝑡𝑟𝑒𝑛𝑔𝑡ℎ 𝑡𝑜 𝑆𝑢𝑟𝑣𝑖𝑣𝑒 with Jacob. Hear him talk about the album, the songs, and what went into making it. What’s your favorite track from 𝑆𝑡𝑟𝑒𝑛𝑔𝑡ℎ 𝑡𝑜 𝑆𝑢𝑟𝑣𝑖𝑣𝑒?",
-   "image": "https://i2.ytimg.com/vi/a1wU-2ZI80M/hqdefault.jpg",
-   "date": "2026-11-23T16:21:18.000Z",
-   "source": "SOJA",
-   "sourceUrl": "https://www.youtube.com/channel/UCgddxQLG00q-4z_0sjGNQxw",
-   "type": "artist"
-  },
-  {
-   "id": "https://www.youtube.com/watch?v=4fpK9ujfzYg",
-   "title": "Yaadcore - Mari Matrimony (Official Visualizer)",
-   "link": "https://www.youtube.com/watch?v=4fpK9ujfzYg",
-   "summary": "Yaadcore expresses his deep love for the sacred plant Mari-juana on the Tangie Riddim in celebration of 420. Produced By @donrogmusic x @brevelationz_music Beat By @sosdynamikz x @flownifacientbeatz Harmonies By…",
-   "image": "https://i1.ytimg.com/vi/4fpK9ujfzYg/hqdefault.jpg",
-   "date": "2026-11-22T20:04:03.000Z",
-   "source": "Yaadcore",
-   "sourceUrl": "https://www.youtube.com/channel/UCWcHEDndoD9D3gKvyGWhAvQ",
-   "type": "artist"
-  },
-  {
-   "id": "https://www.dailyreggae.com/news/song-of-the-week-down-in-it-by-kes-travis-world-and-madlypso",
-   "title": "Song of the Week: “Down In It” by Kes, Travis World and MadLypso",
-   "link": "https://www.dailyreggae.com/news/song-of-the-week-down-in-it-by-kes-travis-world-and-madlypso",
-   "summary": "Get the party started with “Down In It” by Kes, Travis World and MadLypso. Their jamming new track “Down In It” brings so much energy and fun.",
-   "image": "https://images.squarespace-cdn.com/content/v1/5f9dc79dad6f4468ae52de14/1795362000789-DBNU3X5QPIKZLSBKPILQ/IMG_1514.JPG?format=1500w",
-   "date": "2026-11-22T15:42:05.000Z",
-   "source": "Daily Reggae",
-   "sourceUrl": "https://dailyreggae.com",
-   "type": "news"
   }
  ]
 }
