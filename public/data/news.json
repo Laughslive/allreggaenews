@@ -1,7 +1,18 @@
 {
- "updated": "2026-12-22T20:47:54.664Z",
+ "updated": "2026-12-23T02:47:54.714Z",
  "failed": [],
  "items": [
+  {
+   "id": "https://www.jamaicaobserver.com/2026/12/22/5-times-dancehall-turned-christmas-melodies-war-anthems/",
+   "title": "5 times dancehall turned Christmas melodies into war anthems",
+   "link": "https://www.jamaicaobserver.com/2026/12/22/5-times-dancehall-turned-christmas-melodies-war-anthems/",
+   "summary": "",
+   "image": "https://www.jamaicaobserver.com/jamaicaobserver/news/wp-content/uploads/sites/4/2026/12/christmas-dancehall-Dec-22-2026.png",
+   "date": "2026-12-23T01:40:45.000Z",
+   "source": "Jamaica Observer",
+   "sourceUrl": "https://www.jamaicaobserver.com",
+   "type": "news"
+  },
   {
    "id": "https://www.jamaicaobserver.com/2026/12/22/di-regulator-riddim-ignites-ghetto-splash/",
    "title": "Di Regulator Riddim ignites Ghetto Splash",
@@ -5489,17 +5500,6 @@
    "date": "2026-11-20T20:12:47.000Z",
    "source": "Sean Paul",
    "sourceUrl": "https://www.youtube.com/channel/UCkdc7gHpavxpgGalxKbgSHA",
-   "type": "artist"
-  },
-  {
-   "id": "https://www.youtube.com/watch?v=YIptDhUe0oI",
-   "title": "LBV ( Low Budget Vagina ) Vybz Kartel",
-   "link": "https://www.youtube.com/watch?v=YIptDhUe0oI",
-   "summary": "",
-   "image": "https://i2.ytimg.com/vi/YIptDhUe0oI/hqdefault.jpg",
-   "date": "2026-11-20T18:07:59.000Z",
-   "source": "Vybz Kartel",
-   "sourceUrl": "https://www.youtube.com/channel/UCZZx2Uaheeu1OGUBbWSbnPg",
    "type": "artist"
   }
  ]
