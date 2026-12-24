@@ -1,42 +1,21 @@
 {
- "updated": "2026-12-24T06:47:57.026Z",
+ "updated": "2026-12-24T08:48:17.800Z",
  "failed": [
-  "Vybz Kartel",
-  "Mavado",
-  "I-Octane",
-  "Tarrus Riley",
-  "Sizzla",
-  "Ziggy Marley",
-  "Stephen Marley",
-  "Sean Paul",
-  "Damian Marley",
-  "Masicka",
-  "Protoje",
-  "Chronixx",
-  "Gyptian",
-  "Buju Banton",
-  "Busy Signal",
-  "Lila Iké",
-  "Spragga Benz",
-  "Anthony B",
-  "SOJA",
-  "Groundation",
-  "Ky-Mani Marley",
-  "Luciano",
-  "Yaadcore",
-  "Kabaka Pyramid",
-  "Koffee",
-  "Burning Spear",
-  "Steel Pulse",
-  "Jesse Royal",
-  "Alborosie",
-  "Queen Ifrica",
-  "Alpha Blondy",
-  "Romain Virgo",
-  "Mike Love",
-  "Samory I"
+  "DancehallMag",
+  "World A Reggae"
  ],
  "items": [
+  {
+   "id": "https://www.youtube.com/shorts/3PgHAWrquM8",
+   "title": "Working on getting all these cameos done! Get your orders in now, closing it out midday tomorrow! 🫶🏼",
+   "link": "https://www.youtube.com/shorts/3PgHAWrquM8",
+   "summary": "",
+   "image": "https://i4.ytimg.com/vi/3PgHAWrquM8/hqdefault.jpg",
+   "date": "2026-12-24T05:42:57.000Z",
+   "source": "Mike Love",
+   "sourceUrl": "https://www.youtube.com/channel/UCf3r4Ti2ezy9yW0MFoCgLfQ",
+   "type": "artist"
+  },
   {
    "id": "https://www.youtube.com/shorts/uyO__lxGbeQ",
    "title": "Capleton says there is some very great tracks on Heights of Fire album",
@@ -5525,17 +5504,6 @@
    "source": "Daily Reggae",
    "sourceUrl": "https://dailyreggae.com",
    "type": "news"
-  },
-  {
-   "id": "https://www.youtube.com/watch?v=U4caVUyu6xQ",
-   "title": "Anthony B, Dj Mac & CrashDummy - Clean EveryDay (Official Music Video) Money Walk Riddim",
-   "link": "https://www.youtube.com/watch?v=U4caVUyu6xQ",
-   "summary": "#anthonyb #moneywalkriddim #cleaneveryday #dance Follow Anthony B www.anthonybmusic.net Facebook - https://www.facebook.com/share/1J37KVjDsr/?mibextid=wwXIfr Instrgram -…",
-   "image": "https://i2.ytimg.com/vi/U4caVUyu6xQ/hqdefault.jpg",
-   "date": "2026-11-27T05:03:02.000Z",
-   "source": "Anthony B",
-   "sourceUrl": "https://www.youtube.com/channel/UCc092qY41UneCEyt0MVLFjg",
-   "type": "artist"
   }
  ]
 }
