@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-24T18:47:54.686Z",
- "failed": [],
+ "updated": "2026-12-24T20:48:14.675Z",
+ "failed": [
+  "Reggae Festival Guide",
+  "World A Reggae"
+ ],
  "items": [
+  {
+   "id": "https://www.youtube.com/shorts/qnp2spXoYpU",
+   "title": "Had crazy time shootin dem vid yah dis year. pre some of these visuals I dropped in 2026",
+   "link": "https://www.youtube.com/shorts/qnp2spXoYpU",
+   "summary": "",
+   "image": "https://i2.ytimg.com/vi/qnp2spXoYpU/hqdefault.jpg",
+   "date": "2026-12-24T20:16:19.000Z",
+   "source": "Sean Paul",
+   "sourceUrl": "https://www.youtube.com/channel/UCkdc7gHpavxpgGalxKbgSHA",
+   "type": "artist"
+  },
   {
    "id": "https://www.youtube.com/watch?v=WW3qJJ8L3_4",
    "title": "Anthony B - Table mountain ( Road trip Cape Town South Africa)",
@@ -5489,17 +5503,6 @@
    "date": "2026-12-04T05:15:07.000Z",
    "source": "Lila Iké",
    "sourceUrl": "https://www.youtube.com/channel/UCvRaWMU2MGNC5lO85sdf7eA",
-   "type": "artist"
-  },
-  {
-   "id": "https://www.youtube.com/watch?v=evPCl21HIvU",
-   "title": "Masicka - Claat It (Audio)",
-   "link": "https://www.youtube.com/watch?v=evPCl21HIvU",
-   "summary": "Stream/Download https://masicka.lnk.to/ForeverReignDeluxe Text Masicka Now At (917) 909-4995🥇📝 Follow Masicka ▶ Stream: https://ONErpm.lnk.to/masickaID ▶ Facebook: https://www.facebook.com/masickamusic ▶ Instagram…",
-   "image": "https://i2.ytimg.com/vi/evPCl21HIvU/hqdefault.jpg",
-   "date": "2026-12-04T05:00:27.000Z",
-   "source": "Masicka",
-   "sourceUrl": "https://www.youtube.com/channel/UCOSJVk71utzoCmRxzcfhM-A",
    "type": "artist"
   }
  ]
