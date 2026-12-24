@@ -1,10 +1,21 @@
 {
- "updated": "2026-12-24T08:48:17.800Z",
+ "updated": "2026-12-24T12:48:25.265Z",
  "failed": [
-  "DancehallMag",
-  "World A Reggae"
+  "World A Reggae",
+  "Jamworld876"
  ],
  "items": [
+  {
+   "id": "https://www.youtube.com/watch?v=WW3qJJ8L3_4",
+   "title": "Anthony B - Table mountain ( Road trip Cape Town South Africa)",
+   "link": "https://www.youtube.com/watch?v=WW3qJJ8L3_4",
+   "summary": "",
+   "image": "https://i4.ytimg.com/vi/WW3qJJ8L3_4/hqdefault.jpg",
+   "date": "2026-12-24T12:44:39.000Z",
+   "source": "Anthony B",
+   "sourceUrl": "https://www.youtube.com/channel/UCc092qY41UneCEyt0MVLFjg",
+   "type": "artist"
+  },
   {
    "id": "https://www.youtube.com/shorts/3PgHAWrquM8",
    "title": "Working on getting all these cameos done! Get your orders in now, closing it out midday tomorrow! 🫶🏼",
@@ -5493,17 +5504,6 @@
    "source": "SOJA",
    "sourceUrl": "https://www.youtube.com/channel/UCgddxQLG00q-4z_0sjGNQxw",
    "type": "artist"
-  },
-  {
-   "id": "https://www.dailyreggae.com/news/embrace-who-you-are-with-roots-of-creation-and-space-kamps-i-am-who-i-am",
-   "title": "Embrace who you are with Roots of Creation and Space Kamp’s “I am Who I am”",
-   "link": "https://www.dailyreggae.com/news/embrace-who-you-are-with-roots-of-creation-and-space-kamps-i-am-who-i-am",
-   "summary": "Roots of Creation and Space Kamp have teamed up for a big time vibe with “I am Who I am”. I’m loving the song’s riddim, its reggae meets hip-hop sound and uplifting message.",
-   "image": "https://images.squarespace-cdn.com/content/v1/5f9dc79dad6f4468ae52de14/1795792967412-66EQF7Y7Y8VZ6Y32349F/ROC_SpaceKamp_IamWhoIam.PNG?format=1500w",
-   "date": "2026-11-27T15:26:26.000Z",
-   "source": "Daily Reggae",
-   "sourceUrl": "https://dailyreggae.com",
-   "type": "news"
   }
  ]
 }
