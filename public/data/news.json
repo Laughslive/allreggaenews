@@ -1,7 +1,53 @@
 {
- "updated": "2026-12-24T00:47:56.004Z",
- "failed": [],
+ "updated": "2026-12-24T06:47:57.026Z",
+ "failed": [
+  "Vybz Kartel",
+  "Mavado",
+  "I-Octane",
+  "Tarrus Riley",
+  "Sizzla",
+  "Ziggy Marley",
+  "Stephen Marley",
+  "Sean Paul",
+  "Damian Marley",
+  "Masicka",
+  "Protoje",
+  "Chronixx",
+  "Gyptian",
+  "Buju Banton",
+  "Busy Signal",
+  "Lila Iké",
+  "Spragga Benz",
+  "Anthony B",
+  "SOJA",
+  "Groundation",
+  "Ky-Mani Marley",
+  "Luciano",
+  "Yaadcore",
+  "Kabaka Pyramid",
+  "Koffee",
+  "Burning Spear",
+  "Steel Pulse",
+  "Jesse Royal",
+  "Alborosie",
+  "Queen Ifrica",
+  "Alpha Blondy",
+  "Romain Virgo",
+  "Mike Love",
+  "Samory I"
+ ],
  "items": [
+  {
+   "id": "https://www.youtube.com/shorts/uyO__lxGbeQ",
+   "title": "Capleton says there is some very great tracks on Heights of Fire album",
+   "link": "https://www.youtube.com/shorts/uyO__lxGbeQ",
+   "summary": "",
+   "image": "https://i2.ytimg.com/vi/uyO__lxGbeQ/hqdefault.jpg",
+   "date": "2026-12-24T03:58:10.000Z",
+   "source": "Capleton",
+   "sourceUrl": "https://www.youtube.com/channel/UC-N0xFLnqpbufzwWI43-vmw",
+   "type": "artist"
+  },
   {
    "id": "https://www.jamaicaobserver.com/2026/12/23/bellwetha-answers-call-dancehall-songs-women/",
    "title": "Bellwetha answers call for more dancehall songs for women",
@@ -5489,17 +5535,6 @@
    "date": "2026-11-27T05:03:02.000Z",
    "source": "Anthony B",
    "sourceUrl": "https://www.youtube.com/channel/UCc092qY41UneCEyt0MVLFjg",
-   "type": "artist"
-  },
-  {
-   "id": "https://www.youtube.com/watch?v=acfE__aYEbo",
-   "title": "Popcaan - Where Would I Be (Official Video)",
-   "link": "https://www.youtube.com/watch?v=acfE__aYEbo",
-   "summary": "#wherewouldibe #popcaan #unruly",
-   "image": "https://i2.ytimg.com/vi/acfE__aYEbo/hqdefault.jpg",
-   "date": "2026-11-25T23:00:39.000Z",
-   "source": "Popcaan",
-   "sourceUrl": "https://www.youtube.com/channel/UCYGHSw2kacL589nNX4l0fMg",
    "type": "artist"
   }
  ]
