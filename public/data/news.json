@@ -1,7 +1,18 @@
 {
- "updated": "2026-12-24T16:47:53.507Z",
+ "updated": "2026-12-24T18:47:54.686Z",
  "failed": [],
  "items": [
+  {
+   "id": "https://www.youtube.com/watch?v=WW3qJJ8L3_4",
+   "title": "Anthony B - Table mountain ( Road trip Cape Town South Africa)",
+   "link": "https://www.youtube.com/watch?v=WW3qJJ8L3_4",
+   "summary": "",
+   "image": "https://i4.ytimg.com/vi/WW3qJJ8L3_4/hqdefault.jpg",
+   "date": "2026-12-24T18:02:47.000Z",
+   "source": "Anthony B",
+   "sourceUrl": "https://www.youtube.com/channel/UCc092qY41UneCEyt0MVLFjg",
+   "type": "artist"
+  },
   {
    "id": "https://www.jamaicaobserver.com/2026/12/24/selector-richie-feelings-gives-back-bellevue-hospital/",
    "title": "Selector Richie Feelings gives back to Bellevue Hospital",
@@ -254,17 +265,6 @@
    "source": "DancehallMag",
    "sourceUrl": "https://www.dancehallmag.com",
    "type": "news"
-  },
-  {
-   "id": "https://www.youtube.com/watch?v=WW3qJJ8L3_4",
-   "title": "Anthony B - Table mountain ( Road trip Cape Town South Africa)",
-   "link": "https://www.youtube.com/watch?v=WW3qJJ8L3_4",
-   "summary": "",
-   "image": "https://i4.ytimg.com/vi/WW3qJJ8L3_4/hqdefault.jpg",
-   "date": "2026-12-24T12:44:39.000Z",
-   "source": "Anthony B",
-   "sourceUrl": "https://www.youtube.com/channel/UCc092qY41UneCEyt0MVLFjg",
-   "type": "artist"
   },
   {
    "id": "https://www.youtube.com/shorts/3PgHAWrquM8",
