@@ -1,10 +1,51 @@
 {
- "updated": "2026-12-24T14:48:11.125Z",
- "failed": [
-  "World A Reggae",
-  "Jamworld876"
- ],
+ "updated": "2026-12-24T16:47:53.507Z",
+ "failed": [],
  "items": [
+  {
+   "id": "https://www.jamaicaobserver.com/2026/12/24/selector-richie-feelings-gives-back-bellevue-hospital/",
+   "title": "Selector Richie Feelings gives back to Bellevue Hospital",
+   "link": "https://www.jamaicaobserver.com/2026/12/24/selector-richie-feelings-gives-back-bellevue-hospital/",
+   "summary": "",
+   "image": "https://www.jamaicaobserver.com/jamaicaobserver/news/wp-content/uploads/sites/4/2022/08/eb3cc61da128ccba6d8bc16b03b176e0.jpg",
+   "date": "2026-12-24T16:44:25.000Z",
+   "source": "Jamaica Observer",
+   "sourceUrl": "https://www.jamaicaobserver.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.dancehallmag.com/2026/12/24/news/beenie-man-has-the-xmas-anthem-for-2026-with-beenie-christmas.html",
+   "title": "Beenie Man has the Xmas Anthem for 2026 with ‘Beenie Christmas’ – sorrel and swagger and vibes for a yardie Xmas",
+   "link": "https://www.dancehallmag.com/2026/12/24/news/beenie-man-has-the-xmas-anthem-for-2026-with-beenie-christmas.html",
+   "summary": "That old-fashioned fat once-a-year deliveryman Santa Claus can keep his milk and cookies. Beenie Man is prescribing sorrel, family time and a little dancehall joy this Christmas.",
+   "image": "https://www.dancehallmag.com/wp-content/uploads/2026/10/img-151.jpg",
+   "date": "2026-12-24T16:21:39.000Z",
+   "source": "DancehallMag",
+   "sourceUrl": "https://www.dancehallmag.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.youtube.com/watch?v=szij-IraI-Q",
+   "title": "Anthony B - cable car up Table Mountain",
+   "link": "https://www.youtube.com/watch?v=szij-IraI-Q",
+   "summary": "",
+   "image": "https://i4.ytimg.com/vi/szij-IraI-Q/hqdefault.jpg",
+   "date": "2026-12-24T15:59:42.000Z",
+   "source": "Anthony B",
+   "sourceUrl": "https://www.youtube.com/channel/UCc092qY41UneCEyt0MVLFjg",
+   "type": "artist"
+  },
+  {
+   "id": "https://www.jamaicaobserver.com/2026/12/24/gramps-morgans-word-good-enough-hits-2-us-itunes-reggae-chart/",
+   "title": "Gramps Morgan’s ‘Your Word is Good Enough’ hits #2 on US iTunes reggae chart",
+   "link": "https://www.jamaicaobserver.com/2026/12/24/gramps-morgans-word-good-enough-hits-2-us-itunes-reggae-chart/",
+   "summary": "",
+   "image": "https://www.jamaicaobserver.com/jamaicaobserver/news/wp-content/uploads/sites/4/2026/12/Gramps-Morgan-dec24.jpg",
+   "date": "2026-12-24T15:26:16.000Z",
+   "source": "Jamaica Observer",
+   "sourceUrl": "https://www.jamaicaobserver.com",
+   "type": "news"
+  },
   {
    "id": "https://thepier.org/the-pier-staff-best-albums-of-2026-by-stephan-macchiorola/?utm_source=rss&utm_medium=rss&utm_campaign=the-pier-staff-best-albums-of-2026-by-stephan-macchiorola",
    "title": "The Pier Staff – Best Albums of 2026 by Stephan Macchiorola",
@@ -15,17 +56,6 @@
    "source": "The Pier",
    "sourceUrl": "https://thepier.org",
    "type": "news"
-  },
-  {
-   "id": "https://www.youtube.com/watch?v=szij-IraI-Q",
-   "title": "Anthony B - cable car up Table Mountain",
-   "link": "https://www.youtube.com/watch?v=szij-IraI-Q",
-   "summary": "",
-   "image": "https://i4.ytimg.com/vi/szij-IraI-Q/hqdefault.jpg",
-   "date": "2026-12-24T13:35:13.000Z",
-   "source": "Anthony B",
-   "sourceUrl": "https://www.youtube.com/channel/UCc092qY41UneCEyt0MVLFjg",
-   "type": "artist"
   },
   {
    "id": "https://www.dancehallmag.com/2026/12/24/news/julian-marley-and-the-uprising-to-debut-new-album-tracks-at-miami-beach-bandshell-on-january-23.html",
@@ -165,6 +195,61 @@
    "link": "https://www.dancehallmag.com/2026/12/24/music/what-does-rasclaat-mean-jamaican-patois-explained.html",
    "summary": "You have heard it at the dance, in a viral clip, or barked across a London bus by someone who just stepped in a puddle.",
    "image": "https://www.dancehallmag.com/wp-content/uploads/2026/12/image-1507.png",
+   "date": "2026-12-24T13:00:00.000Z",
+   "source": "DancehallMag",
+   "sourceUrl": "https://www.dancehallmag.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.dancehallmag.com/2026/12/24/news/skillibeng-surprises-fans-with-31-track-album-prodigy-nonstop-ahead-of-christmas.html",
+   "title": "Skillibeng Surprises Fans With 31-Track Album ‘Prodigy Nonstop’ Ahead of Christmas",
+   "link": "https://www.dancehallmag.com/2026/12/24/news/skillibeng-surprises-fans-with-31-track-album-prodigy-nonstop-ahead-of-christmas.html",
+   "summary": "Thirty-one tracks is a lot of music to drop on people two days before Christmas, but Skillibeng clearly doesn’t do things halfway.",
+   "image": "https://www.dancehallmag.com/wp-content/uploads/2026/12/image-1550.png",
+   "date": "2026-12-24T13:00:00.000Z",
+   "source": "DancehallMag",
+   "sourceUrl": "https://www.dancehallmag.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.dancehallmag.com/2026/12/24/news/davido-and-burna-boy-reunite-onstage-at-flytime-fest-after-years-of-tension.html",
+   "title": "Davido and Burna Boy Reunite Onstage at Flytime Fest After Years of Tension",
+   "link": "https://www.dancehallmag.com/2026/12/24/news/davido-and-burna-boy-reunite-onstage-at-flytime-fest-after-years-of-tension.html",
+   "summary": "Davido had a cheeky request for Burna Boy in front of a packed Lagos crowd. “You know say na 5 million dollars dem dey pay you for show, you go do this one for free for me,” he joked, poking fun at the Grammy winner’s…",
+   "image": "https://www.dancehallmag.com/wp-content/uploads/2026/12/image-1559.png",
+   "date": "2026-12-24T13:00:00.000Z",
+   "source": "DancehallMag",
+   "sourceUrl": "https://www.dancehallmag.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.dancehallmag.com/2026/12/24/news/former-bad-boy-rapper-shyne-now-a-belizean-political-leader-pardoned-for-1999-nightclub-shooting.html",
+   "title": "Former Bad Boy Rapper Shyne, Now a Belizean Political Leader, Pardoned for 1999 Nightclub Shooting",
+   "link": "https://www.dancehallmag.com/2026/12/24/news/former-bad-boy-rapper-shyne-now-a-belizean-political-leader-pardoned-for-1999-nightclub-shooting.html",
+   "summary": "The man who once rhymed on Bad Boy Records now sits in Belize’s House of Representatives as Leader of the Opposition, and now New York has officially forgiven him.",
+   "image": "https://www.dancehallmag.com/wp-content/uploads/2026/12/img-483-1.jpg",
+   "date": "2026-12-24T13:00:00.000Z",
+   "source": "DancehallMag",
+   "sourceUrl": "https://www.dancehallmag.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.dancehallmag.com/2026/12/24/features/interviews/khago-credits-aidonias-one-line-with-reviving-his-career.html",
+   "title": "Khago Credits Aidonia’s One Line With Reviving His Career",
+   "link": "https://www.dancehallmag.com/2026/12/24/features/interviews/khago-credits-aidonias-one-line-with-reviving-his-career.html",
+   "summary": "Khago says a single sentence from Aidonia changed the course of his career. The veteran deejay, who has spent recent years rebuilding his momentum, credits the 4th Genna boss with snapping him out of a slump through a…",
+   "image": "https://www.dancehallmag.com/wp-content/uploads/2026/12/image-1555.png",
+   "date": "2026-12-24T13:00:00.000Z",
+   "source": "DancehallMag",
+   "sourceUrl": "https://www.dancehallmag.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.dancehallmag.com/2026/12/24/features/interviews/lady-g-admits-she-has-felt-like-quitting-backs-macka-diamond-remembers-lt-stitchie.html",
+   "title": "Lady G Admits She Has Felt Like Quitting, Backs Macka Diamond, Remembers Lt. Stitchie",
+   "link": "https://www.dancehallmag.com/2026/12/24/features/interviews/lady-g-admits-she-has-felt-like-quitting-backs-macka-diamond-remembers-lt-stitchie.html",
+   "summary": "Veteran deejay Lady G has revealed that she too has wrestled with the idea of walking away from dancehall.",
+   "image": "https://www.dancehallmag.com/wp-content/uploads/2026/12/image-1557.png",
    "date": "2026-12-24T13:00:00.000Z",
    "source": "DancehallMag",
    "sourceUrl": "https://www.dancehallmag.com",
@@ -5416,94 +5501,6 @@
    "source": "Masicka",
    "sourceUrl": "https://www.youtube.com/channel/UCOSJVk71utzoCmRxzcfhM-A",
    "type": "artist"
-  },
-  {
-   "id": "https://www.youtube.com/watch?v=68nbW-YC8l4",
-   "title": "Masicka - Dangerous (feat. Stalk Ashley) (Audio)",
-   "link": "https://www.youtube.com/watch?v=68nbW-YC8l4",
-   "summary": "Stream/Download https://masicka.lnk.to/ForeverReignDeluxe Text Masicka Now At (917) 909-4995🥇📝 Follow Masicka ▶ Stream: https://ONErpm.lnk.to/masickaID ▶ Facebook: https://www.facebook.com/masickamusic ▶ Instagram…",
-   "image": "https://i3.ytimg.com/vi/68nbW-YC8l4/hqdefault.jpg",
-   "date": "2026-12-04T05:00:24.000Z",
-   "source": "Masicka",
-   "sourceUrl": "https://www.youtube.com/channel/UCOSJVk71utzoCmRxzcfhM-A",
-   "type": "artist"
-  },
-  {
-   "id": "https://www.youtube.com/watch?v=CYvXireCPCk",
-   "title": "Masicka - From This World (Audio)",
-   "link": "https://www.youtube.com/watch?v=CYvXireCPCk",
-   "summary": "Stream/Download https://masicka.lnk.to/ForeverReignDeluxe Text Masicka Now At (917) 909-4995🥇📝 Follow Masicka ▶ Stream: https://ONErpm.lnk.to/masickaID ▶ Facebook: https://www.facebook.com/masickamusic ▶ Instagram…",
-   "image": "https://i4.ytimg.com/vi/CYvXireCPCk/hqdefault.jpg",
-   "date": "2026-12-04T05:00:23.000Z",
-   "source": "Masicka",
-   "sourceUrl": "https://www.youtube.com/channel/UCOSJVk71utzoCmRxzcfhM-A",
-   "type": "artist"
-  },
-  {
-   "id": "https://www.youtube.com/watch?v=UuyUyMv5dyc",
-   "title": "Masicka - Tesla (Audio)",
-   "link": "https://www.youtube.com/watch?v=UuyUyMv5dyc",
-   "summary": "Stream/Download https://masicka.lnk.to/ForeverReignDeluxe Text Masicka Now At (917) 909-4995🥇📝 Follow Masicka ▶ Stream: https://ONErpm.lnk.to/masickaID ▶ Facebook: https://www.facebook.com/masickamusic ▶ Instagram…",
-   "image": "https://i2.ytimg.com/vi/UuyUyMv5dyc/hqdefault.jpg",
-   "date": "2026-12-04T05:00:21.000Z",
-   "source": "Masicka",
-   "sourceUrl": "https://www.youtube.com/channel/UCOSJVk71utzoCmRxzcfhM-A",
-   "type": "artist"
-  },
-  {
-   "id": "https://www.youtube.com/watch?v=mtWmv5f4grs",
-   "title": "Masicka - Front Runner (Audio)",
-   "link": "https://www.youtube.com/watch?v=mtWmv5f4grs",
-   "summary": "Stream/Download https://masicka.lnk.to/ForeverReignDeluxe Text Masicka Now At (917) 909-4995🥇📝 Follow Masicka ▶ Stream: https://ONErpm.lnk.to/masickaID ▶ Facebook: https://www.facebook.com/masickamusic ▶ Instagram…",
-   "image": "https://i2.ytimg.com/vi/mtWmv5f4grs/hqdefault.jpg",
-   "date": "2026-12-04T05:00:20.000Z",
-   "source": "Masicka",
-   "sourceUrl": "https://www.youtube.com/channel/UCOSJVk71utzoCmRxzcfhM-A",
-   "type": "artist"
-  },
-  {
-   "id": "https://www.youtube.com/watch?v=U9yFaTZQ5_E",
-   "title": "Masicka - Rise (Audio)",
-   "link": "https://www.youtube.com/watch?v=U9yFaTZQ5_E",
-   "summary": "Stream/Download https://masicka.lnk.to/ForeverReignDeluxe Text Masicka Now At (917) 909-4995🥇📝 Follow Masicka ▶ Stream: https://ONErpm.lnk.to/masickaID ▶ Facebook: https://www.facebook.com/masickamusic ▶ Instagram…",
-   "image": "https://i2.ytimg.com/vi/U9yFaTZQ5_E/hqdefault.jpg",
-   "date": "2026-12-04T05:00:17.000Z",
-   "source": "Masicka",
-   "sourceUrl": "https://www.youtube.com/channel/UCOSJVk71utzoCmRxzcfhM-A",
-   "type": "artist"
-  },
-  {
-   "id": "https://www.youtube.com/watch?v=T6WWE4fN8dQ",
-   "title": "Lila Iké - Too Late to Lie (Tippy I Dub) (Official Audio)",
-   "link": "https://www.youtube.com/watch?v=T6WWE4fN8dQ",
-   "summary": "Lila Iké - Too Late to Lie (Tippy I Dub) (Official Audio) Listen/stream here: https://ineffable.to/treasureselflovedeluxe Produced by Winta James Dub Mix by: Laurent \"Tippy I\" Alfred In.Digg.Nation Collective & Wurl Iké…",
-   "image": "https://i1.ytimg.com/vi/T6WWE4fN8dQ/hqdefault.jpg",
-   "date": "2026-12-04T05:00:09.000Z",
-   "source": "Lila Iké",
-   "sourceUrl": "https://www.youtube.com/channel/UCvRaWMU2MGNC5lO85sdf7eA",
-   "type": "artist"
-  },
-  {
-   "id": "https://thepier.org/pepper-bring-their-skullconut-mascot-to-life-with-limited-edition-collectible-figurines/?utm_source=rss&utm_medium=rss&utm_campaign=pepper-bring-their-skullconut-mascot-to-life-with-limited-edition-collectible-figurines",
-   "title": "Pepper Bring Their Skullconut Mascot to Life With Limited-Edition Collectible Figurines",
-   "link": "https://thepier.org/pepper-bring-their-skullconut-mascot-to-life-with-limited-edition-collectible-figurines/?utm_source=rss&utm_medium=rss&utm_campaign=pepper-bring-their-skullconut-mascot-to-life-with-limited-edition-collectible-figurines",
-   "summary": "The Hawaiian reggae-rock trio are expanding their merchandise empire with a limited run of individually numbered Skullconut figurines, just in time for the holiday season. These things are super rad … The post Pepper…",
-   "image": "http://thepier.org/wp-content/uploads/2026/11/Pepper_Figurine_front_2048x2048-800x576.webp",
-   "date": "2026-12-03T15:04:54.000Z",
-   "source": "The Pier",
-   "sourceUrl": "https://thepier.org",
-   "type": "news"
-  },
-  {
-   "id": "https://reggaefestivalguide.com/after-xmas-reggae-dj-party-at-rootd-in-the-510/",
-   "title": "Oakland, CA – Bay Area top selectors spin reggae DJ riddims at this in-person Day After Xmas party with free entry",
-   "link": "https://reggaefestivalguide.com/after-xmas-reggae-dj-party-at-rootd-in-the-510/",
-   "summary": "Bay Area top selectors spin reggae DJ riddims at this in-person Day After Xmas party with free entry.FREE After-Xmas Reggae DJ Party at Root’d in the 510 Keep the holiday vibes going with a FREE After-Xmas Reggae DJ…",
-   "image": "",
-   "date": "2026-12-03T01:04:34.000Z",
-   "source": "Reggae Festival Guide",
-   "sourceUrl": "https://reggaefestivalguide.com",
-   "type": "news"
   }
  ]
 }
