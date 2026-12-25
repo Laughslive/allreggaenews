@@ -1,9 +1,8 @@
 {
- "updated": "2026-12-25T00:48:04.595Z",
+ "updated": "2026-12-25T02:47:58.464Z",
  "failed": [
-  "DancehallMag",
-  "Reggae Festival Guide",
-  "World A Reggae"
+  "Spragga Benz",
+  "Groundation"
  ],
  "items": [
   {
@@ -15,6 +14,17 @@
    "date": "2026-12-25T00:23:31.000Z",
    "source": "Jamaica Observer",
    "sourceUrl": "https://www.jamaicaobserver.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.dancehallmag.com/2026/12/24/news/bring-forward-the-community-vybz-show-for-december-26th-to-support-750000-school-bathroom-improvements-at-gregory-park-primary.html",
+   "title": "‘Bring Forward the Community Vybz’ show for December 26th to support $750,000 school bathroom improvements at Gregory Park Primary",
+   "link": "https://www.dancehallmag.com/2026/12/24/news/bring-forward-the-community-vybz-show-for-december-26th-to-support-750000-school-bathroom-improvements-at-gregory-park-primary.html",
+   "summary": "An overseas-based daughter of Gregory Park is turning up the music to get the water flowing at her former school, with a $750,000 fundraising target to help restore running water and improve bathroom facilities at…",
+   "image": "https://www.dancehallmag.com/wp-content/uploads/2026/12/mail.google-28.jpg",
+   "date": "2026-12-24T23:25:37.000Z",
+   "source": "DancehallMag",
+   "sourceUrl": "https://www.dancehallmag.com",
    "type": "news"
   },
   {
@@ -5494,17 +5504,6 @@
    "source": "Lila Iké",
    "sourceUrl": "https://www.youtube.com/channel/UCvRaWMU2MGNC5lO85sdf7eA",
    "type": "artist"
-  },
-  {
-   "id": "https://thepier.org/stick-figure-in-the-studio-working-on-eighth-album/?utm_source=rss&utm_medium=rss&utm_campaign=stick-figure-in-the-studio-working-on-eighth-album",
-   "title": "Stick Figure In The Studio Working on Eighth Album",
-   "link": "https://thepier.org/stick-figure-in-the-studio-working-on-eighth-album/?utm_source=rss&utm_medium=rss&utm_campaign=stick-figure-in-the-studio-working-on-eighth-album",
-   "summary": "Scott Woodruff is back in the studio working on the next chapter of Stick Figure, as the independent reggae powerhouse continues to reach new commercial heights. Few artists have done … The post Stick Figure In The…",
-   "image": "",
-   "date": "2026-12-04T15:00:02.000Z",
-   "source": "The Pier",
-   "sourceUrl": "https://thepier.org",
-   "type": "news"
   }
  ]
 }
