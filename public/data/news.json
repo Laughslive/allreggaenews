@@ -1,10 +1,33 @@
 {
- "updated": "2026-12-24T20:48:14.675Z",
+ "updated": "2026-12-25T00:48:04.595Z",
  "failed": [
+  "DancehallMag",
   "Reggae Festival Guide",
   "World A Reggae"
  ],
  "items": [
+  {
+   "id": "https://www.jamaicaobserver.com/2026/12/24/dancehall-artiste-tajji-challenges-octanes-account-songwriting-dispute/",
+   "title": "Dancehall artiste Tajji challenges I-Octane’s account in songwriting dispute",
+   "link": "https://www.jamaicaobserver.com/2026/12/24/dancehall-artiste-tajji-challenges-octanes-account-songwriting-dispute/",
+   "summary": "",
+   "image": "https://www.jamaicaobserver.com/jamaicaobserver/news/wp-content/uploads/sites/4/2026/11/mail.google-7-678x1024.jpg",
+   "date": "2026-12-25T00:23:31.000Z",
+   "source": "Jamaica Observer",
+   "sourceUrl": "https://www.jamaicaobserver.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.youtube.com/watch?v=CLNNckYHVZM",
+   "title": "Masicka - Dangerous (feat. Stalk Ashley)",
+   "link": "https://www.youtube.com/watch?v=CLNNckYHVZM",
+   "summary": "Masicka - Forever Reign (Deluxe) available now: https://masicka.lnk.to/ForeverReignDeluxe Directed by: AKA.RUPPI / NOW OR NEVER Follow Masicka ▶ Stream: https://masicka.lnk.to/ForeverReignDeluxe ▶ Facebook…",
+   "image": "https://i4.ytimg.com/vi/CLNNckYHVZM/hqdefault.jpg",
+   "date": "2026-12-24T23:10:45.000Z",
+   "source": "Masicka",
+   "sourceUrl": "https://www.youtube.com/channel/UCOSJVk71utzoCmRxzcfhM-A",
+   "type": "artist"
+  },
   {
    "id": "https://www.youtube.com/shorts/qnp2spXoYpU",
    "title": "Had crazy time shootin dem vid yah dis year. pre some of these visuals I dropped in 2026",
@@ -5482,28 +5505,6 @@
    "source": "The Pier",
    "sourceUrl": "https://thepier.org",
    "type": "news"
-  },
-  {
-   "id": "https://www.jamaicaobserver.com/2026/12/04/spices-perpetual-promise-queens-commitment-female-unity-dancehall/",
-   "title": "Spice’s Perpetual promise: A queen’s commitment to female unity in dancehall",
-   "link": "https://www.jamaicaobserver.com/2026/12/04/spices-perpetual-promise-queens-commitment-female-unity-dancehall/",
-   "summary": "",
-   "image": "https://www.jamaicaobserver.com/jamaicaobserver/news/wp-content/uploads/sites/4/2026/12/image_2-33-1024x683.jpg",
-   "date": "2026-12-04T05:26:00.000Z",
-   "source": "Jamaica Observer",
-   "sourceUrl": "https://www.jamaicaobserver.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.youtube.com/watch?v=w_Byh7G2APE",
-   "title": "Lila Iké - Simple (Official Audio)",
-   "link": "https://www.youtube.com/watch?v=w_Byh7G2APE",
-   "summary": "Lila Iké - Simple (Official Audio) From the album Treasure Self Love Deluxe Listen now: https://ineffable.to/treasureselflovedeluxe Produced by Ziah .Push In.Digg.Nation Collective & Wurl Iké Records under exclusive…",
-   "image": "https://i4.ytimg.com/vi/w_Byh7G2APE/hqdefault.jpg",
-   "date": "2026-12-04T05:15:07.000Z",
-   "source": "Lila Iké",
-   "sourceUrl": "https://www.youtube.com/channel/UCvRaWMU2MGNC5lO85sdf7eA",
-   "type": "artist"
   }
  ]
 }
