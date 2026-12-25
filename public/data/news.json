@@ -1,9 +1,6 @@
 {
- "updated": "2026-12-25T14:48:14.941Z",
- "failed": [
-  "Reggae Festival Guide",
-  "World A Reggae"
- ],
+ "updated": "2026-12-25T16:47:53.687Z",
+ "failed": [],
  "items": [
   {
    "id": "https://www.dancehallmag.com/2026/12/25/news/burna-boy-brings-davido-on-stage-at-tony-elumelus-all-white-party.html",
@@ -143,6 +140,17 @@
    "link": "https://www.dancehallmag.com/2026/12/25/features/interviews/yung-miami-reveals-she-was-dropped-from-qc-as-she-unveils-new-solo-album.html",
    "summary": "Yung Miami has revealed that she was dropped from Quality Control during one of the most turbulent stretches of her life, a period in which a relationship ended, her group split and she became the target of relentless…",
    "image": "https://www.dancehallmag.com/wp-content/uploads/2026/12/image-1603.png",
+   "date": "2026-12-25T13:00:00.000Z",
+   "source": "DancehallMag",
+   "sourceUrl": "https://www.dancehallmag.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.dancehallmag.com/2026/12/25/style/what-does-small-up-yuhself-mean-jamaican-patois-explained.html",
+   "title": "What Does “Small Up Yuhself” Mean? Jamaican Patois Explained",
+   "link": "https://www.dancehallmag.com/2026/12/25/style/what-does-small-up-yuhself-mean-jamaican-patois-explained.html",
+   "summary": "Anyone who has squeezed into a Jamaican route taxi knows the moment. The car is already full, the driver waves in one more passenger, and somebody in the back seat says it: “Small up yuhself.”",
+   "image": "https://www.dancehallmag.com/wp-content/uploads/2026/12/image-1633.png",
    "date": "2026-12-25T13:00:00.000Z",
    "source": "DancehallMag",
    "sourceUrl": "https://www.dancehallmag.com",
@@ -5489,17 +5497,6 @@
    "link": "https://www.dancehallmag.com/2026/12/06/news/masickas-forever-reign-deluxe-takes-no-1-on-jamaicas-apple-music-chart-ending-originals-four-month-run.html",
    "summary": "The only artist who could knock Masicka’s Forever Reign off the top of Jamaica’s Apple Music Albums chart turned out to be Masicka himself.",
    "image": "https://www.dancehallmag.com/wp-content/uploads/2026/12/image-338.png",
-   "date": "2026-12-06T13:15:00.000Z",
-   "source": "DancehallMag",
-   "sourceUrl": "https://www.dancehallmag.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.dancehallmag.com/2026/12/06/news/lila-ike-unveils-official-video-for-simple.html",
-   "title": "Lila Iké Unveils Official Video for ‘Simple’",
-   "link": "https://www.dancehallmag.com/2026/12/06/news/lila-ike-unveils-official-video-for-simple.html",
-   "summary": "Lila Iké didn’t wait for a big press cycle or a cryptic teaser campaign to roll out her latest visual.",
-   "image": "https://www.dancehallmag.com/wp-content/uploads/2026/12/image-340.png",
    "date": "2026-12-06T13:15:00.000Z",
    "source": "DancehallMag",
    "sourceUrl": "https://www.dancehallmag.com",
