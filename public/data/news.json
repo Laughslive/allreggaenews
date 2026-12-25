@@ -1,10 +1,153 @@
 {
- "updated": "2026-12-25T02:47:58.464Z",
+ "updated": "2026-12-25T14:48:14.941Z",
  "failed": [
-  "Spragga Benz",
-  "Groundation"
+  "Reggae Festival Guide",
+  "World A Reggae"
  ],
  "items": [
+  {
+   "id": "https://www.dancehallmag.com/2026/12/25/news/burna-boy-brings-davido-on-stage-at-tony-elumelus-all-white-party.html",
+   "title": "Burna Boy Brings Davido on Stage at Tony Elumelu’s All White Party",
+   "link": "https://www.dancehallmag.com/2026/12/25/news/burna-boy-brings-davido-on-stage-at-tony-elumelus-all-white-party.html",
+   "summary": "Two days, two stages, one very public truce. Burna Boy pulled Davido up during his set at billionaire Tony Elumelu’s All White Party in Lagos on December 23, 2026, and the pair swapped records from each other’s…",
+   "image": "https://www.dancehallmag.com/wp-content/uploads/2026/12/image-1605.png",
+   "date": "2026-12-25T13:00:00.000Z",
+   "source": "DancehallMag",
+   "sourceUrl": "https://www.dancehallmag.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.dancehallmag.com/2026/12/25/news/wizkid-closes-flytime-fest-after-3am-with-olamide-and-rema-as-ayra-starr-brings-out-fola.html",
+   "title": "Wizkid Closes Flytime Fest After 3AM With Olamide and Rema as Ayra Starr Brings Out Fola",
+   "link": "https://www.dancehallmag.com/2026/12/25/news/wizkid-closes-flytime-fest-after-3am-with-olamide-and-rema-as-ayra-starr-brings-out-fola.html",
+   "summary": "Wizkid and Rema performed “Feel Alright” together on stage for the first time, according to NotJustOk, and it happened somewhere past 3am on Christmas morning in Lagos.",
+   "image": "https://www.dancehallmag.com/wp-content/uploads/2026/12/image-1595.png",
+   "date": "2026-12-25T13:00:00.000Z",
+   "source": "DancehallMag",
+   "sourceUrl": "https://www.dancehallmag.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.dancehallmag.com/2026/12/25/news/masicka-holds-four-apple-music-jamaica-top-10-spots-as-forever-reign-deluxe-hits-21-straight-days-at-no-1.html",
+   "title": "Masicka Holds Four Apple Music Jamaica Top 10 Spots as ‘Forever Reign (Deluxe)’ Hits 21 Straight Days at No. 1",
+   "link": "https://www.dancehallmag.com/2026/12/25/news/masicka-holds-four-apple-music-jamaica-top-10-spots-as-forever-reign-deluxe-hits-21-straight-days-at-no-1.html",
+   "summary": "Masicka’s biggest competition on the Jamaican charts right now might be Masicka. As Christmas arrives, four of his albums sit inside the Apple Music Jamaica Top 10, and the one holding the top spot only got there by…",
+   "image": "https://www.dancehallmag.com/wp-content/uploads/2026/12/image-1594.png",
+   "date": "2026-12-25T13:00:00.000Z",
+   "source": "DancehallMag",
+   "sourceUrl": "https://www.dancehallmag.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.dancehallmag.com/2026/12/25/news/stonebwoy-brings-out-kranium-r2bees-and-larruso-as-bhim-festival-runs-into-christmas-morning.html",
+   "title": "Stonebwoy Brings Out Kranium, R2Bees and Larruso as BHIM Festival Runs Into Christmas Morning",
+   "link": "https://www.dancehallmag.com/2026/12/25/news/stonebwoy-brings-out-kranium-r2bees-and-larruso-as-bhim-festival-runs-into-christmas-morning.html",
+   "summary": "By the time Stonebwoy was done sharing his stage with friends, Christmas Eve in Legon had quietly turned into Christmas morning.",
+   "image": "https://www.dancehallmag.com/wp-content/uploads/2026/12/image-1590.png",
+   "date": "2026-12-25T13:00:00.000Z",
+   "source": "DancehallMag",
+   "sourceUrl": "https://www.dancehallmag.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.dancehallmag.com/2026/12/25/news/lil-durks-bond-release-hinges-on-financial-guarantees-and-house-arrest-arrangements.html",
+   "title": "Lil Durk’s Bond Release Hinges on Financial Guarantees and House Arrest Arrangements",
+   "link": "https://www.dancehallmag.com/2026/12/25/news/lil-durks-bond-release-hinges-on-financial-guarantees-and-house-arrest-arrangements.html",
+   "summary": "Lil Durk’s path out of jail might run straight through Sony. A federal judge has conditionally approved the Chicago rapper’s request for pretrial release, but only if his legal team can lock down legally binding…",
+   "image": "https://www.dancehallmag.com/wp-content/uploads/2026/12/image-1583.png",
+   "date": "2026-12-25T13:00:00.000Z",
+   "source": "DancehallMag",
+   "sourceUrl": "https://www.dancehallmag.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.dancehallmag.com/2026/12/25/news/lauryn-hill-brings-out-tiwa-savage-and-her-sons-at-detty-december-fest-in-lagos.html",
+   "title": "Lauryn Hill Brings Out Tiwa Savage and Her Sons at Detty December Fest in Lagos",
+   "link": "https://www.dancehallmag.com/2026/12/25/news/lauryn-hill-brings-out-tiwa-savage-and-her-sons-at-detty-december-fest-in-lagos.html",
+   "summary": "Lauryn Hill turned her first Lagos headline set into a family reunion. On Monday night, December 21, the Fugees star pulled her sons Zion and YG Marley onto the Detty December Fest stage at Ilubirin, Ikoyi, then topped…",
+   "image": "https://www.dancehallmag.com/wp-content/uploads/2026/12/image-1581.png",
+   "date": "2026-12-25T13:00:00.000Z",
+   "source": "DancehallMag",
+   "sourceUrl": "https://www.dancehallmag.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.dancehallmag.com/2026/12/25/news/cardi-bs-dont-chart-set-to-hit-no-1-at-rhythmic-radio.html",
+   "title": "Cardi B’s “Don’t Chart” Set to Hit No. 1 at Rhythmic Radio",
+   "link": "https://www.dancehallmag.com/2026/12/25/news/cardi-bs-dont-chart-set-to-hit-no-1-at-rhythmic-radio.html",
+   "summary": "For a song literally called “Don’t Chart,” Cardi B’s latest single is doing a terrible job of living up to its name.",
+   "image": "https://www.dancehallmag.com/wp-content/uploads/2026/12/image-1575.png",
+   "date": "2026-12-25T13:00:00.000Z",
+   "source": "DancehallMag",
+   "sourceUrl": "https://www.dancehallmag.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.dancehallmag.com/2026/12/25/news/travis-scott-drops-burn-this-shit-down-video-starring-gta-vis-manni-perez.html",
+   "title": "Travis Scott Drops ‘BURN THIS SHIT DOWN’ Video Starring GTA VI’s Manni Perez",
+   "link": "https://www.dancehallmag.com/2026/12/25/news/travis-scott-drops-burn-this-shit-down-video-starring-gta-vis-manni-perez.html",
+   "summary": "Lucia from Grand Theft Auto VI has made her music video debut before most fans have even had the chance to play as her.",
+   "image": "https://www.dancehallmag.com/wp-content/uploads/2026/12/img-505.jpg",
+   "date": "2026-12-25T13:00:00.000Z",
+   "source": "DancehallMag",
+   "sourceUrl": "https://www.dancehallmag.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.dancehallmag.com/2026/12/25/news/gramps-morgan-drops-new-single-your-word-is-good-enough-for-me.html",
+   "title": "Gramps Morgan Drops New Single ‘Your Word Is Good Enough for Me’",
+   "link": "https://www.dancehallmag.com/2026/12/25/news/gramps-morgan-drops-new-single-your-word-is-good-enough-for-me.html",
+   "summary": "Gramps Morgan has slipped a holiday-season single into the world with a title that sounds like a promise: “Your Word Is Good Enough for Me.”",
+   "image": "https://www.dancehallmag.com/wp-content/uploads/2026/12/image-1573.png",
+   "date": "2026-12-25T13:00:00.000Z",
+   "source": "DancehallMag",
+   "sourceUrl": "https://www.dancehallmag.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.dancehallmag.com/2026/12/25/news/spice-confirms-raw-with-dovey-magnum-as-track-4-on-perpetual.html",
+   "title": "Spice Confirms ‘Raw’ with Dovey Magnum as Track 4 on Perpetual",
+   "link": "https://www.dancehallmag.com/2026/12/25/news/spice-confirms-raw-with-dovey-magnum-as-track-4-on-perpetual.html",
+   "summary": "Spice is revealing her next album one slot at a time. In a short Instagram post, the Queen of Dancehall tagged Dovey Magnum and confirmed that a song called “Raw” sits at track 4 on her upcoming album, Perpetual.",
+   "image": "https://www.dancehallmag.com/wp-content/uploads/2026/12/image-1569.png",
+   "date": "2026-12-25T13:00:00.000Z",
+   "source": "DancehallMag",
+   "sourceUrl": "https://www.dancehallmag.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.dancehallmag.com/2026/12/25/style/what-does-bloodclaat-mean-jamaican-patois-explained.html",
+   "title": "What Does “Bloodclaat” Mean? Jamaican Patois Explained",
+   "link": "https://www.dancehallmag.com/2026/12/25/style/what-does-bloodclaat-mean-jamaican-patois-explained.html",
+   "summary": "Few words travel out of a Kingston dance as fast as bloodclaat. You hear it roared over a riddim, muttered at a red light in Half Way Tree, and typed in comment sections by people who have never set foot on the island.",
+   "image": "https://www.dancehallmag.com/wp-content/uploads/2026/12/image-1611.png",
+   "date": "2026-12-25T13:00:00.000Z",
+   "source": "DancehallMag",
+   "sourceUrl": "https://www.dancehallmag.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.dancehallmag.com/2026/12/25/style/what-does-mi-deh-yah-mean-jamaican-patois-explained.html",
+   "title": "What Does “Mi Deh Yah” Mean? Jamaican Patois Explained",
+   "link": "https://www.dancehallmag.com/2026/12/25/style/what-does-mi-deh-yah-mean-jamaican-patois-explained.html",
+   "summary": "Ask a Jamaican “Wah gwaan?” and there is a good chance the answer comes back in three easy syllables: “Mi deh yah.”",
+   "image": "https://www.dancehallmag.com/wp-content/uploads/2026/12/image-1622.png",
+   "date": "2026-12-25T13:00:00.000Z",
+   "source": "DancehallMag",
+   "sourceUrl": "https://www.dancehallmag.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.dancehallmag.com/2026/12/25/features/interviews/yung-miami-reveals-she-was-dropped-from-qc-as-she-unveils-new-solo-album.html",
+   "title": "Yung Miami Reveals She Was Dropped From QC as She Unveils New Solo Album",
+   "link": "https://www.dancehallmag.com/2026/12/25/features/interviews/yung-miami-reveals-she-was-dropped-from-qc-as-she-unveils-new-solo-album.html",
+   "summary": "Yung Miami has revealed that she was dropped from Quality Control during one of the most turbulent stretches of her life, a period in which a relationship ended, her group split and she became the target of relentless…",
+   "image": "https://www.dancehallmag.com/wp-content/uploads/2026/12/image-1603.png",
+   "date": "2026-12-25T13:00:00.000Z",
+   "source": "DancehallMag",
+   "sourceUrl": "https://www.dancehallmag.com",
+   "type": "news"
+  },
   {
    "id": "https://www.jamaicaobserver.com/2026/12/24/dancehall-artiste-tajji-challenges-octanes-account-songwriting-dispute/",
    "title": "Dancehall artiste Tajji challenges I-Octane’s account in songwriting dispute",
@@ -5361,149 +5504,6 @@
    "source": "DancehallMag",
    "sourceUrl": "https://www.dancehallmag.com",
    "type": "news"
-  },
-  {
-   "id": "https://www.dancehallmag.com/2026/12/06/music/the-best-dancehall-songs-of-1996-joyride-shocking-vibes-and-the-killers-big-year.html",
-   "title": "The Best Dancehall Songs of 1996: Joyride, Shocking Vibes and the Killer’s Big Year",
-   "link": "https://www.dancehallmag.com/2026/12/06/music/the-best-dancehall-songs-of-1996-joyride-shocking-vibes-and-the-killers-big-year.html",
-   "summary": "Picture a lawn in Kingston in 1996: the speaker boxes stacked high, the selector juggling the same handful of riddims all night, and two deejays, Beenie Man and Bounty Killer, trading blows for the title of king.",
-   "image": "https://www.dancehallmag.com/wp-content/uploads/2026/12/image-336.png",
-   "date": "2026-12-06T13:15:00.000Z",
-   "source": "DancehallMag",
-   "sourceUrl": "https://www.dancehallmag.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.dancehallmag.com/2026/12/06/music/the-best-dancehall-songs-of-1997.html",
-   "title": "The Best Dancehall Songs of 1997",
-   "link": "https://www.dancehallmag.com/2026/12/06/music/the-best-dancehall-songs-of-1997.html",
-   "summary": "Nineteen ninety-seven was the year dancehall stopped asking permission. Beenie Man and Bounty Killer were trading blows for the crown, Dave Kelly and Jeremy Harding were building riddims that sounded like the future…",
-   "image": "https://www.dancehallmag.com/wp-content/uploads/2026/12/image-329.png",
-   "date": "2026-12-06T13:15:00.000Z",
-   "source": "DancehallMag",
-   "sourceUrl": "https://www.dancehallmag.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.youtube.com/shorts/re7SKvZQmoo",
-   "title": "Capleton - Babylon So Evil (LIVE) at Irie Jam radio New York City",
-   "link": "https://www.youtube.com/shorts/re7SKvZQmoo",
-   "summary": "Capleton - Babylon So Evil (LIVE) 📍@iriejamradio #Itcc morning show with @syntycheclarke @djmadout @dahvedlevy New York City 🔥🔥🔥 Listen 🔈Babylon so Evil featuring @stephenmarley & @damianmarley on 💿 HEIGHTS OF…",
-   "image": "https://i3.ytimg.com/vi/re7SKvZQmoo/hqdefault.jpg",
-   "date": "2026-12-05T23:52:18.000Z",
-   "source": "Capleton",
-   "sourceUrl": "https://www.youtube.com/channel/UC-N0xFLnqpbufzwWI43-vmw",
-   "type": "artist"
-  },
-  {
-   "id": "https://www.youtube.com/shorts/loL4WkVockk",
-   "title": "What is significance of Capleton nickname “KING SHANGO”?",
-   "link": "https://www.youtube.com/shorts/loL4WkVockk",
-   "summary": "What is significance of Capleton nickname “KING SHANGO”?",
-   "image": "https://i1.ytimg.com/vi/loL4WkVockk/hqdefault.jpg",
-   "date": "2026-12-05T23:14:40.000Z",
-   "source": "Capleton",
-   "sourceUrl": "https://www.youtube.com/channel/UC-N0xFLnqpbufzwWI43-vmw",
-   "type": "artist"
-  },
-  {
-   "id": "https://reggaefestivalguide.com/berkeley-ca-new-years-eve-steel-pulse-nye-26-27-reggae-against-racism-tour/",
-   "title": "Berkeley, CA – New Year’s Eve: Steel Pulse NYE 26/27 Reggae Against Racism Tour",
-   "link": "https://reggaefestivalguide.com/berkeley-ca-new-years-eve-steel-pulse-nye-26-27-reggae-against-racism-tour/",
-   "summary": "Steel Pulse NYE 26/27 Reggae Against Racism Tour also Bayonics, Andrew Diamond, DJ Green B Ring in 2027 with Steel Pulse at The UC Theatre in Berkeley, California Reggae Against Racism Tour featuring Steel Pulse with…",
-   "image": "",
-   "date": "2026-12-05T16:31:52.000Z",
-   "source": "Reggae Festival Guide",
-   "sourceUrl": "https://reggaefestivalguide.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.youtube.com/shorts/c7YoxMKNNmA",
-   "title": "New Lila Ike Alert 🚨 #lilaike #reggae #newmusic #treasureselflove #deluxealbum",
-   "link": "https://www.youtube.com/shorts/c7YoxMKNNmA",
-   "summary": "",
-   "image": "https://i4.ytimg.com/vi/c7YoxMKNNmA/hqdefault.jpg",
-   "date": "2026-12-05T08:55:27.000Z",
-   "source": "Lila Iké",
-   "sourceUrl": "https://www.youtube.com/channel/UCvRaWMU2MGNC5lO85sdf7eA",
-   "type": "artist"
-  },
-  {
-   "id": "http://jamaica-gleaner.com/article/news/20261205/shot-crown-confident-reggae-girlz-ready-tackle-canada-hunt-first-concacaf",
-   "title": "SHOT AT CROWN - Confident Reggae Girlz ready to tackle Canada in hunt for first Concacaf title",
-   "link": "http://jamaica-gleaner.com/article/news/20261205/shot-crown-confident-reggae-girlz-ready-tackle-canada-hunt-first-concacaf",
-   "summary": "Ninety minutes and a powerhouse Canadian team stand between Jamaica’s Reggae Girlz and their first-ever Concacaf W Championship title today. Having already rewritten the nation’s football history with a statement 3-0…",
-   "image": "",
-   "date": "2026-12-05T06:06:33.000Z",
-   "source": "Jamaica Gleaner",
-   "sourceUrl": "https://jamaica-gleaner.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.youtube.com/shorts/FJc-dsNqLGU",
-   "title": "Capleton - Heights of Fire album available on cd, vinyl, cassette & all digital stores",
-   "link": "https://www.youtube.com/shorts/FJc-dsNqLGU",
-   "summary": "",
-   "image": "https://i3.ytimg.com/vi/FJc-dsNqLGU/hqdefault.jpg",
-   "date": "2026-12-04T21:10:08.000Z",
-   "source": "Capleton",
-   "sourceUrl": "https://www.youtube.com/channel/UC-N0xFLnqpbufzwWI43-vmw",
-   "type": "artist"
-  },
-  {
-   "id": "https://www.youtube.com/shorts/X70tkRawFzg",
-   "title": "Capleton - Happy Time",
-   "link": "https://www.youtube.com/shorts/X70tkRawFzg",
-   "summary": "",
-   "image": "https://i1.ytimg.com/vi/X70tkRawFzg/hqdefault.jpg",
-   "date": "2026-12-04T21:02:57.000Z",
-   "source": "Capleton",
-   "sourceUrl": "https://www.youtube.com/channel/UC-N0xFLnqpbufzwWI43-vmw",
-   "type": "artist"
-  },
-  {
-   "id": "https://www.youtube.com/shorts/ALPD1BDFmRs",
-   "title": "Capleton - That Day Will Come (Acapella) - OKAY AFRICA",
-   "link": "https://www.youtube.com/shorts/ALPD1BDFmRs",
-   "summary": "",
-   "image": "https://i2.ytimg.com/vi/ALPD1BDFmRs/hqdefault.jpg",
-   "date": "2026-12-04T21:00:42.000Z",
-   "source": "Capleton",
-   "sourceUrl": "https://www.youtube.com/channel/UC-N0xFLnqpbufzwWI43-vmw",
-   "type": "artist"
-  },
-  {
-   "id": "https://www.youtube.com/shorts/QacbTprMfKY",
-   "title": "Capleton message to the world",
-   "link": "https://www.youtube.com/shorts/QacbTprMfKY",
-   "summary": "",
-   "image": "https://i2.ytimg.com/vi/QacbTprMfKY/hqdefault.jpg",
-   "date": "2026-12-04T20:55:43.000Z",
-   "source": "Capleton",
-   "sourceUrl": "https://www.youtube.com/channel/UC-N0xFLnqpbufzwWI43-vmw",
-   "type": "artist"
-  },
-  {
-   "id": "https://www.youtube.com/shorts/0gyl_6xeyOA",
-   "title": "From weh day no regga enah spin 🔥🔥🔥 #fromwehday #newmusic #rebelmusic",
-   "link": "https://www.youtube.com/shorts/0gyl_6xeyOA",
-   "summary": "",
-   "image": "https://i1.ytimg.com/vi/0gyl_6xeyOA/hqdefault.jpg",
-   "date": "2026-12-04T17:00:17.000Z",
-   "source": "Kabaka Pyramid",
-   "sourceUrl": "https://www.youtube.com/channel/UCI4ftkrt4-lX__8PS5afdaQ",
-   "type": "artist"
-  },
-  {
-   "id": "https://www.youtube.com/watch?v=Dk9KL3oZrbk",
-   "title": "Lila Iké - Simple (Official Video)",
-   "link": "https://www.youtube.com/watch?v=Dk9KL3oZrbk",
-   "summary": "Lila Iké - Simple (Official Audio) From the album Treasure Self Love Deluxe Listen now: https://ineffable.to/treasureselflovedeluxe Produced by Ziah .Push In.Digg.Nation Collective & Wurl Iké Records under exclusive…",
-   "image": "https://i1.ytimg.com/vi/Dk9KL3oZrbk/hqdefault.jpg",
-   "date": "2026-12-04T15:00:08.000Z",
-   "source": "Lila Iké",
-   "sourceUrl": "https://www.youtube.com/channel/UCvRaWMU2MGNC5lO85sdf7eA",
-   "type": "artist"
   }
  ]
 }
