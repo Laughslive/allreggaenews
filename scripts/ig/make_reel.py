@@ -221,6 +221,7 @@ IG_ACCOUNTS = {
     "the slackers": "theslackersband",
 }
 MAX_IG_TAGS = 5
+OWN_ACCOUNTS = {"allf1_news", "allreggaenews", "livereggaemusic1", "laughslive1", "mikeleecomedy1"}
 EXTRA_HASHTAGS = ["#ReggaeMusic", "#Jamaica", "#Afrobeats", "#Dancehallmusic"]
 
 EVENT_HASHTAGS = [(r"sumfest", "#ReggaeSumfest"), (r"rebel salute", "#RebelSalute"), (r"grammy", "#Grammys"),
@@ -273,7 +274,7 @@ def ig_tags_for(*texts):
     for _, h in sorted(hits):
         if h not in out:
             out.append(h)
-    return out[:MAX_IG_TAGS]
+    return [h for h in out if h not in OWN_ACCOUNTS][:MAX_IG_TAGS]  # never tag our own accounts
 
 
 def five_hashtags(tags):
