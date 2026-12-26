@@ -208,6 +208,46 @@ def artist_of(text):
     return best
 
 
+# Instagram accounts tagged on a Reel only when that artist is named in the post (checked on Instagram, Dec 2026).
+IG_ACCOUNTS = {
+    "buju banton": "bujubanton", "beenie man": "kingbeenieman", "bounty killer": "grunggaadzilla", "shaggy": "direalshaggy",
+    "sean paul": "duttypaul", "koffee": "originalkoffee", "popcaan": "popcaanmusic", "shenseea": "shenseea",
+    "vybz kartel": "vybzkartel", "skillibeng": "skillibeng", "chronixx": "chronixxmusic", "protoje": "protoje",
+    "lila ike": "lilaike", "lila iké": "lilaike", "damian marley": "damianmarley", "stephen marley": "stephenmarley",
+    "ziggy marley": "ziggymarley", "skip marley": "skipmarley", "bob marley": "bobmarley", "kabaka pyramid": "kabakapyramid",
+    "mavado": "mavadogully", "dexta daps": "dextadaps", "morgan heritage": "morganheritage", "agent sasco": "agentsasco",
+    "capleton": "capletonmusic", "etana": "etanastrongone", "stick figure": "stickfiguremusic", "tyla": "tyla",
+    "iration": "iration", "matisyahu": "matisyahu", "the expendables": "theexpendables", "bumpin uglies": "bumpinugliesmusic",
+    "the slackers": "theslackersband",
+}
+MAX_IG_TAGS = 5
+EXTRA_HASHTAGS = ["#ReggaeMusic", "#Jamaica", "#Afrobeats", "#Dancehallmusic"]
+
+
+def ig_tags_for(*texts):
+    """Accounts for the artists actually named in the post, in the order they first appear."""
+    t = plain(" ".join(x or "" for x in texts))
+    hits = []
+    for name, handle in IG_ACCOUNTS.items():
+        m = re.search(r"(?<![a-z])" + re.escape(name) + r"(?![a-z])", t)
+        if m:
+            hits.append((m.start(), handle))
+    out = []
+    for _, h in sorted(hits):
+        if h not in out:
+            out.append(h)
+    return out[:MAX_IG_TAGS]
+
+
+def five_hashtags(tags):
+    """Exactly five hashtags: the given ones first, then fillers."""
+    out = []
+    for t in list(tags) + EXTRA_HASHTAGS:
+        if t and t.lower() not in [x.lower() for x in out]:
+            out.append(t)
+    return out[:5]
+
+
 STOP = set("the a an and or of to in on for at by with from as is are was be his her their after over into new says say".split())
 
 
@@ -448,7 +488,7 @@ def caption(story, cluster, p, summary):
     a = artist_of(story["title"])
     if a:
         tags.append("#" + re.sub(r"[^A-Za-z0-9]", "", a.title()))
-    lines += ["", " ".join(tags)]
+    lines += ["", " ".join(five_hashtags(tags))]
     return "\n".join(lines)
 
 
@@ -490,6 +530,7 @@ def main():
     manifest = {"id": post_id, "created": created, "type": "reel",
                 "video": f"{SITE}/ig/{post_id}/reel.mp4", "cover": f"{SITE}/ig/{post_id}/cover.jpg", "images": [],
                 "caption": caption(story, cluster, p, summary),
+                "user_tags": [{"username": h} for h in ig_tags_for(story["title"], summary)],
                 "story": {"id": story["id"], "title": story["title"], "source": story["source"], "link": story["link"],
                           "outlets": sorted({x["source"] for x in cluster}), "photo": p["file"] if p else None, "summary": summary}}
     json.dump(manifest, open(os.path.join(out_dir, "manifest.json"), "w"), ensure_ascii=False, indent=1)
