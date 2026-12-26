@@ -223,6 +223,43 @@ IG_ACCOUNTS = {
 MAX_IG_TAGS = 5
 EXTRA_HASHTAGS = ["#ReggaeMusic", "#Jamaica", "#Afrobeats", "#Dancehallmusic"]
 
+EVENT_HASHTAGS = [(r"sumfest", "#ReggaeSumfest"), (r"rebel salute", "#RebelSalute"), (r"grammy", "#Grammys"),
+                  (r"reggae month", "#ReggaeMonth"), (r"\bsting\b", "#Sting"), (r"carnival", "#Carnival"),
+                  (r"cali roots", "#CaliRoots"), (r"rototom", "#Rototom"), (r"\bmobo\b", "#MOBOAwards")]
+TOPIC_HASHTAGS = [(r"\b(album|ep|single|song|track|riddim|video|release[sd]?|drops?|premieres?)\b", "#NewMusic"),
+                  (r"\b(tour|concert|festival|show|performs?|performance|live)\b", "#LiveMusic"),
+                  (r"\bdancehall\b", "#Dancehall"), (r"\bafrobeats?\b", "#Afrobeats"), (r"\bsoca\b", "#Soca"),
+                  (r"\b(dub|sound ?system)\b", "#DubMusic"), (r"\b(jamaica|jamaican|kingston)\b", "#Jamaica")]
+GENERAL_HASHTAGS = ["#Reggae", "#ReggaeNews", "#ReggaeMusic", "#Dancehall"]
+
+
+def relevant_hashtags(*texts):
+    """Five hashtags picked for this post: the artists, event and topic it's about, then #Reggae."""
+    t = plain(" ".join(x or "" for x in texts))
+    found = []
+    for a in ARTISTS:
+        m = re.search(r"(?<![a-z])" + re.escape(a) + r"(?![a-z])", t)
+        if m and a != "marley":
+            found.append((m.start(), "#" + re.sub(r"[^A-Za-z0-9]", "", a.title())))
+    for pat, tag in EVENT_HASHTAGS:
+        m = re.search(pat, t)
+        if m:
+            found.append((m.start(), tag))
+    specific = []
+    for _, tag in sorted(found):
+        if tag.lower() not in [x.lower() for x in specific]:
+            specific.append(tag)
+    for pat, tag in TOPIC_HASHTAGS:
+        if re.search(pat, t) and tag not in specific:
+            specific.append(tag)
+    out = specific[:3] + ["#Reggae"]
+    for tag in specific[3:] + GENERAL_HASHTAGS:
+        if len(out) >= 5:
+            break
+        if tag.lower() not in [x.lower() for x in out]:
+            out.append(tag)
+    return out[:5]
+
 
 def ig_tags_for(*texts):
     """Accounts for the artists actually named in the post, in the order they first appear."""
@@ -484,11 +521,7 @@ def caption(story, cluster, p, summary):
     if p:
         lic = LICENSE_URL.get(p["license"], "")
         lines += ["", f"📷 {p['author']} via Wikimedia Commons, {p['license']} (cropped)" + (f" – {lic}" if lic else "")]
-    tags = ["#Reggae", "#Dancehall", "#ReggaeNews"]
-    a = artist_of(story["title"])
-    if a:
-        tags.append("#" + re.sub(r"[^A-Za-z0-9]", "", a.title()))
-    lines += ["", " ".join(five_hashtags(tags))]
+    lines += ["", " ".join(relevant_hashtags(story["title"], summary))]
     return "\n".join(lines)
 
 
