@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-30T20:47:58.186Z",
- "failed": [],
+ "updated": "2026-12-31T14:47:51.610Z",
+ "failed": [
+  "Daily Reggae"
+ ],
  "items": [
+  {
+   "id": "https://www.youtube.com/shorts/DFYHFjcIq3M",
+   "title": "Blessed holidays to you and yours! This song is my New Year’s resolution #reggae #lilaike #newmusic",
+   "link": "https://www.youtube.com/shorts/DFYHFjcIq3M",
+   "summary": "",
+   "image": "https://i1.ytimg.com/vi/DFYHFjcIq3M/hqdefault.jpg",
+   "date": "2026-12-31T14:43:00.000Z",
+   "source": "Lila Iké",
+   "sourceUrl": "https://www.youtube.com/channel/UCvRaWMU2MGNC5lO85sdf7eA",
+   "type": "artist"
+  },
+  {
+   "id": "https://www.dancehallmag.com/2026/12/31/news/masickas-def-jam-ties-remain-visible-amid-label-shake-up.html",
+   "title": "Masicka’s Def Jam ties remain visible amid label shake-up",
+   "link": "https://www.dancehallmag.com/2026/12/31/news/masickas-def-jam-ties-remain-visible-amid-label-shake-up.html",
+   "summary": "Def Jam’s executive offices are changing, but Masicka’s name remains attached to the label through his latest releases — with no verified announcement of a split identified in the public sources reviewed.",
+   "image": "https://www.dancehallmag.com/wp-content/uploads/2026/11/masicka-135.jpg",
+   "date": "2026-12-31T13:46:57.000Z",
+   "source": "DancehallMag",
+   "sourceUrl": "https://www.dancehallmag.com",
+   "type": "news"
+  },
   {
    "id": "https://www.dancehallmag.com/2026/12/30/news/kaylyn-spreads-her-wings-with-new-single-and-management.html",
    "title": "Kaylyn spreads her wings with new single and management",
@@ -5476,28 +5500,6 @@
    "summary": "Nicki Minaj got an unusual birthday present on December 8. As she turned 44, a federal judge in New York dismissed a former fan’s defamation lawsuit against her and her company, Pink Personality Inc.",
    "image": "https://www.dancehallmag.com/wp-content/uploads/2026/12/image-644.png",
    "date": "2026-12-10T13:30:00.000Z",
-   "source": "DancehallMag",
-   "sourceUrl": "https://www.dancehallmag.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.dancehallmag.com/2026/12/10/news/masickas-slip-slide-lands-at-no-89-on-billboards-100-best-songs-of-2026.html",
-   "title": "Masicka’s ‘Slip & Slide’ Lands at No. 89 on Billboard’s 100 Best Songs of 2026",
-   "link": "https://www.dancehallmag.com/2026/12/10/news/masickas-slip-slide-lands-at-no-89-on-billboards-100-best-songs-of-2026.html",
-   "summary": "A dancehall track built on a riddim stacked with Jamaican heavyweights has found its way onto one of the year’s most talked about music lists.",
-   "image": "https://www.dancehallmag.com/wp-content/uploads/2026/12/image-618.png",
-   "date": "2026-12-10T13:26:00.000Z",
-   "source": "DancehallMag",
-   "sourceUrl": "https://www.dancehallmag.com",
-   "type": "news"
-  },
-  {
-   "id": "https://www.dancehallmag.com/2026/12/10/news/sean-paul-afrojack-and-mario-lead-miamis-free-new-years-eve-countdown-at-bayfront-park.html",
-   "title": "Sean Paul, Afrojack and Mario Lead Miami’s Free New Year’s Eve Countdown at Bayfront Park",
-   "link": "https://www.dancehallmag.com/2026/12/10/news/sean-paul-afrojack-and-mario-lead-miamis-free-new-years-eve-countdown-at-bayfront-park.html",
-   "summary": "The priciest way to ring in 2027 at Bayfront Park costs $299, and only 300 people will get it.",
-   "image": "https://www.dancehallmag.com/wp-content/uploads/2026/12/image-620.png",
-   "date": "2026-12-10T13:22:00.000Z",
    "source": "DancehallMag",
    "sourceUrl": "https://www.dancehallmag.com",
    "type": "news"
