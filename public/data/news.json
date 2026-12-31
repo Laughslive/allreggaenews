@@ -1,7 +1,29 @@
 {
- "updated": "2026-12-31T16:47:56.718Z",
+ "updated": "2026-12-31T18:47:54.867Z",
  "failed": [],
  "items": [
+  {
+   "id": "https://www.jamaicaobserver.com/2026/12/31/remembering-reggae-and-caribbean-musics-greats-lost-in-2026/",
+   "title": "Remembering reggae and Caribbean music’s greats lost in 2026",
+   "link": "https://www.jamaicaobserver.com/2026/12/31/remembering-reggae-and-caribbean-musics-greats-lost-in-2026/",
+   "summary": "",
+   "image": "https://www.jamaicaobserver.com/jamaicaobserver/news/wp-content/uploads/sites/4/2026/12/WhatsApp-Image-2026-12-31-at-1.41.07-PM-1024x576.jpeg",
+   "date": "2026-12-31T18:44:12.000Z",
+   "source": "Jamaica Observer",
+   "sourceUrl": "https://www.jamaicaobserver.com",
+   "type": "news"
+  },
+  {
+   "id": "https://www.youtube.com/shorts/rVb88gR3RSs",
+   "title": "TRACK 3: Ting Loud ft MASICKA from PROTOJE album 'The Art Of Acceptance' out now",
+   "link": "https://www.youtube.com/shorts/rVb88gR3RSs",
+   "summary": "",
+   "image": "https://i3.ytimg.com/vi/rVb88gR3RSs/hqdefault.jpg",
+   "date": "2026-12-31T18:08:21.000Z",
+   "source": "Protoje",
+   "sourceUrl": "https://www.youtube.com/channel/UCYZo7CbLJjjfEOqYwknzzow",
+   "type": "artist"
+  },
   {
    "id": "https://www.youtube.com/shorts/DFYHFjcIq3M",
    "title": "Blessed holidays to you and yours! This song is my New Year’s resolution #reggae #lilaike #newmusic",
@@ -5479,28 +5501,6 @@
    "source": "Jamaica Observer",
    "sourceUrl": "https://www.jamaicaobserver.com",
    "type": "news"
-  },
-  {
-   "id": "https://thepier.org/jakob-nowell-on-the-future-of-sublime-i-dont-think-it-should-ever-stop/?utm_source=rss&utm_medium=rss&utm_campaign=jakob-nowell-on-the-future-of-sublime-i-dont-think-it-should-ever-stop",
-   "title": "Jakob Nowell on the Future of Sublime: “I Don’t Think It Should Ever Stop”",
-   "link": "https://thepier.org/jakob-nowell-on-the-future-of-sublime-i-dont-think-it-should-ever-stop/?utm_source=rss&utm_medium=rss&utm_campaign=jakob-nowell-on-the-future-of-sublime-i-dont-think-it-should-ever-stop",
-   "summary": "Jakob Nowell has no intention of letting Sublime’s story come to an end. During a recent interview with Seattle’s 99.9 KISW-FM ahead of the band’s performance at Unwrapped: An Acoustic … The post Jakob Nowell on the…",
-   "image": "http://thepier.org/wp-content/uploads/2025/11/Jakob-rec-e1764609024853-722x576.jpg",
-   "date": "2026-12-10T17:57:29.000Z",
-   "source": "The Pier",
-   "sourceUrl": "https://thepier.org",
-   "type": "news"
-  },
-  {
-   "id": "https://www.youtube.com/shorts/aL8a_N78xBk",
-   "title": "🏆 #pepperpot",
-   "link": "https://www.youtube.com/shorts/aL8a_N78xBk",
-   "summary": "",
-   "image": "https://i2.ytimg.com/vi/aL8a_N78xBk/hqdefault.jpg",
-   "date": "2026-12-10T16:14:19.000Z",
-   "source": "Masicka",
-   "sourceUrl": "https://www.youtube.com/channel/UCOSJVk71utzoCmRxzcfhM-A",
-   "type": "artist"
   }
  ]
 }
